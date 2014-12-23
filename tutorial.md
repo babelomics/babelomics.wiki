@@ -4,7 +4,7 @@
 
 In this site you can find tutorials, worked examples, exercises, publications, news and much more information about **Babelomics**formation.
 
-**Some rationale about the name...**
+####**Some rationale about the name...**
 
 This resource is named after the tale The Babel library, by the famous Argentinean writer [Jorge Luis Borges] (http://en.wikipedia.org/wiki/Jorge_Luis_Borges). In the tale an infinite library is described:
 
