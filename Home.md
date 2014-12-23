@@ -36,8 +36,7 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 * **[Functional profiling](wiki/Functional profiling)**.  Many options for the functional interpretation of the genomic data previously analyzed in the above sections. 
 
-* **[Utilities](wiki/Utilities)**.  Some utilities for the most common visualization of genomic row and analyzed data. [[graphs_displays_documentation| *See documentation*]]
-
+* **[Utilities](wiki/Utilities)**.  Some utilities for the most common visualization of genomic row and analyzed data. 
 
 ## Technical information
 
@@ -70,7 +69,3 @@ To report an error or suggestion, please contact us at: babelomics@cipf.es
 [_Babelomics: an integrative platform for the analysis of transcriptomics, proteomics and genomic data with advanced functional profiling._ 
 Medina I, Carbonell J, Pulido L, Madeira S, Goetz S, Conesa A, Tárraga J, Pascual-Montano A, Nogales-Cadenas R, Santoyo J, García-García F, Marbà M, Montaner D and Dopazo J. Nucl. Acids Res. (2010) 38 (suppl 2): W210-W213. doi: 10.1093/nar/gkq388](http://nar.oxfordjournals.org/content/38/suppl_2/W210.abstract?keytype=ref&ijkey=olqAJ07CghJfUdA)
 
-
-### Bibliography
-
-Find [[references|here]] a collection of references arranged by topics
