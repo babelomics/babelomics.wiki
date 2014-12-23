@@ -27,7 +27,7 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 
 
-##. Tool methods and WEB forms help
+## Tool methods and WEB forms help
 
 * *[[preprocessing_documentation| Preprocessing]]*: You can find in this menu all tools for data preprocessing, including microarray *normalization*, *id* conversion and gene *annotation*.
 
@@ -40,7 +40,7 @@ Homepage: http://babelomics.bioinfo.cipf.es
 * *[[graphs_displays_documentation| Utilities]]*: Some utilities for the most common visualization of genomic row and analyzed data. [[graphs_displays_documentation| *See documentation*]]
 
 
-##. Technical information
+## Technical information
 
 * *[[requirements|Requirements]]*: What do you need for using Babelomics 5.0? *[[requirements|See documentation]]*
 
