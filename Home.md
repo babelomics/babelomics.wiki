@@ -30,7 +30,7 @@ h3. Babelomics Resources
 
 
 
-h2. Web usage
+## Web usage
 
 * *[[upload_data_documentation| Upload Data]]*: This is the *unique data entry point* to Babelomics. All data files you will need to use in your analysis should be uploaded using this form. [[upload_data_documentation| *See documentation*]]
 
@@ -43,7 +43,7 @@ h2. Web usage
 
 
 
-h2. Tool methods and WEB forms help
+##. Tool methods and WEB forms help
 
 * *[[preprocessing_documentation| Preprocessing]]*: You can find in this menu all tools for data preprocessing, including microarray *normalization*, *id* conversion and gene *annotation*.
 
@@ -56,9 +56,9 @@ h2. Tool methods and WEB forms help
 * *[[graphs_displays_documentation| Utilities]]*: Some utilities for the most common visualization of genomic row and analyzed data. [[graphs_displays_documentation| *See documentation*]]
 
 
-h3. Technical information
+##. Technical information
 
-* *[[requirements|Requirements]]*: What do you need for using Babelomics 4.0? *[[requirements|See documentation]]*
+* *[[requirements|Requirements]]*: What do you need for using Babelomics 5.0? *[[requirements|See documentation]]*
 
 * *[[soft_ddbb_documentation| Software and databases used]]*: Here you will find information about the software and databases that have been used for building Babelomics. [[soft_ddbb_documentation| *See documentation*]]
 
@@ -66,16 +66,19 @@ h3. Technical information
 
 * Command Line Interface (CLI): _Work in progress_
 
-* Developers: History of the Babelomics 4.0 development [[sdk| SDK]]
+* Developers: History of the Babelomics 5.0 development [[sdk| SDK]]
 
-h3. Bibliography
 
-Find [[references|here]] a collection of references arranged by topics
  
-h3. Frequently asked questions
+## Frequently asked questions
 
 You can browse the most typical questions *[[faq|here]]*
 
+## Tutorial
+In the [Tutorial](wiki/tutorial) you will learn how to use Babelomics. Tutorial covers main functionalities such as:
+* User interface functionality.
+* Babelomics inputs and outputs.
+* Creating an account.
 
 ## Contact
 To report an error or suggestion, please contact us at: babelomics@cipf.es
@@ -84,3 +87,8 @@ To report an error or suggestion, please contact us at: babelomics@cipf.es
 
 [_Babelomics: an integrative platform for the analysis of transcriptomics, proteomics and genomic data with advanced functional profiling._ 
 Medina I, Carbonell J, Pulido L, Madeira S, Goetz S, Conesa A, Tárraga J, Pascual-Montano A, Nogales-Cadenas R, Santoyo J, García-García F, Marbà M, Montaner D and Dopazo J. Nucl. Acids Res. (2010) 38 (suppl 2): W210-W213. doi: 10.1093/nar/gkq388](http://nar.oxfordjournals.org/content/38/suppl_2/W210.abstract?keytype=ref&ijkey=olqAJ07CghJfUdA)
+
+
+### Bibliography
+
+Find [[references|here]] a collection of references arranged by topics
