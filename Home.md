@@ -12,3 +12,67 @@ In this release  **Babelomics** has integrated into a unique web application  ma
 * **Functional profiling**: functional enrichment and gene set enrichment analysis with functional terms (GO, KEGG, Biocarta, etc.), regulatory (Transfac, Jaspar, miRNAs, etc.), text-mining, derived bioentities, protein-protein interaction analysis.
 * **Integrative analysis**: Different variables can be related to each other (e.g. gene expression to gnomic copy number) and the results subjected to functional analysis.
 Homepage: http://babelomics.bioinfo.cipf.es
+
+
+{{>toc}}
+
+h3. Citing Babelomics
+
+To cite Babelomics 4.0 in publications please use the following article:
+
+_Medina I, Carbonell J, Pulido L, Madeira S, Goetz S, Conesa A, Tárraga J, Pascual-Montano A, Nogales-Cadenas R, Santoyo J, García F, Marbà M, Montaner D and Dopazo J (2010)._
+*Babelomics: an integrative platform for the analysis of transcriptomics, proteomics and genomic data with advanced functional profiling.*
+"Nucleic Acids Research (Web Server issue) ":http://nar.oxfordjournals.org/cgi/content/abstract/gkq388?ijkey=olqAJ07CghJfUdA&keytype=ref
+
+h3. Babelomics Resources
+
+* "Babelomics Tutorial":http://bioinfo.cipf.es/babelomicstutorial: A Wiki for detailed information of the web functionality and worked examples has been built "here":http://bioinfo.cipf.es/babelomicstutorial/
+
+
+
+h2. Web usage
+
+* *[[upload_data_documentation| Upload Data]]*: This is the *unique data entry point* to Babelomics. All data files you will need to use in your analysis should be uploaded using this form. [[upload_data_documentation| *See documentation*]]
+
+* *[[getting_started_documentation| Getting started]]*: Learn in 5 minutes how to upload and analyze a microarray experiment . [[getting_started_documentation| *See documentation*]]
+
+* *[[edit_samples_tutorial|How to edit dataset]]*: This form will allow you to modify uploaded data. You can, for instance, add new rows or columns to your numerical matrices.
+
+* *[[data_types|Data types]]*: See all data types that Babelomics deals with; either as input data or as a result output.
+
+
+
+
+h2. Tool methods and WEB forms help
+
+* *[[preprocessing_documentation| Preprocessing]]*: You can find in this menu all tools for data preprocessing, including microarray *normalization*, *id* conversion and gene *annotation*.
+
+* *[[expression_documentation| Expression]]*: Under this section you will find the tools for *gene expression* analysis including *differential gene expression*, *predictors* and *class discovery*.  These tools were previously developed in "GEPAS":http://www.gepas.org, now integrated into Babelomics.  [[expression_documentation| *See documentation*]]
+
+* *[[genomics_documentation| Genomic ]]*: Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs. [[genomics_documentation| *See documentation*]]
+
+* *[[Functional_profiling_documentation| Functional profiling ]]*:  Many options for the functional interpretation of the genomic data previously analyzed in the above sections. [[Functional_profiling_documentation| *See documentation*]]
+
+* *[[graphs_displays_documentation| Utilities]]*: Some utilities for the most common visualization of genomic row and analyzed data. [[graphs_displays_documentation| *See documentation*]]
+
+
+h3. Technical information
+
+* *[[requirements|Requirements]]*: What do you need for using Babelomics 4.0? *[[requirements|See documentation]]*
+
+* *[[soft_ddbb_documentation| Software and databases used]]*: Here you will find information about the software and databases that have been used for building Babelomics. [[soft_ddbb_documentation| *See documentation*]]
+
+* Web services: _Work in progress_
+
+* Command Line Interface (CLI): _Work in progress_
+
+* Developers: History of the Babelomics 4.0 development [[sdk| SDK]]
+
+h3. Bibliography
+
+Find [[references|here]] a collection of references arranged by topics
+ 
+h3. Frequently asked questions
+
+You can browse the most typical questions *[[faq|here]]*
+
