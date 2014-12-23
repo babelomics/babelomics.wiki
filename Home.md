@@ -16,7 +16,7 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 ## Web usage
 
-* **[Upload Data](wiki/upload_data_documentation)**: This is the *unique data entry point* to Babelomics. All data files you will need to use in your analysis should be uploaded using this form. [[upload_data_documentation| *See documentation*]]
+* **[Upload Data](wiki/Upload Data)**: This is the *unique data entry point* to Babelomics. All data files you will need to use in your analysis should be uploaded using this form. [[upload_data_documentation| *See documentation*]]
 
 * *[[getting_started_documentation| Getting started]]*: Learn in 5 minutes how to upload and analyze a microarray experiment . [[getting_started_documentation| *See documentation*]]
 
