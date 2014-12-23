@@ -14,22 +14,6 @@ In this release  **Babelomics** has integrated into a unique web application  ma
 Homepage: http://babelomics.bioinfo.cipf.es
 
 
-{{>toc}}
-
-h3. Citing Babelomics
-
-To cite Babelomics 4.0 in publications please use the following article:
-
-_Medina I, Carbonell J, Pulido L, Madeira S, Goetz S, Conesa A, Tárraga J, Pascual-Montano A, Nogales-Cadenas R, Santoyo J, García F, Marbà M, Montaner D and Dopazo J (2010)._
-*Babelomics: an integrative platform for the analysis of transcriptomics, proteomics and genomic data with advanced functional profiling.*
-"Nucleic Acids Research (Web Server issue) ":http://nar.oxfordjournals.org/cgi/content/abstract/gkq388?ijkey=olqAJ07CghJfUdA&keytype=ref
-
-h3. Babelomics Resources
-
-* "Babelomics Tutorial":http://bioinfo.cipf.es/babelomicstutorial: A Wiki for detailed information of the web functionality and worked examples has been built "here":http://bioinfo.cipf.es/babelomicstutorial/
-
-
-
 ## Web usage
 
 * *[[upload_data_documentation| Upload Data]]*: This is the *unique data entry point* to Babelomics. All data files you will need to use in your analysis should be uploaded using this form. [[upload_data_documentation| *See documentation*]]
