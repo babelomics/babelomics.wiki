@@ -1,4 +1,4 @@
-** Upload data documentation
+## Upload data documentation
 
 You should use this form to upload any datafile you want to analyze using Babelomics.
 
@@ -6,14 +6,14 @@ You will first select the file from you computer and next indicate the *type* of
 
 Several description fields can be attached to each of the files your are uploading. In particular a *Data name* is always *compulsory*.
 
-*** Menu bar button
+### Menu bar button
 
 By clicking un the _Upload button_ we can open the Web form for uploading and validate the data file:
 
 !babelomics4_menu_bar_arrow.jpeg!
 
 
-*** Data format selection
+### Data format selection
 
 In this new version of Babelomics you have to assign a tag or a set of _tags_ to any data, this meta information will be used for:
 
@@ -27,7 +27,7 @@ For selecting data _tags_ everything you hav to do is to click on 'select format
 
 
 
-*** Data info
+### Data info
 
 You can also add some extra information about your data
 
