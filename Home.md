@@ -16,9 +16,9 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 ## Web usage
 
-* **[Upload data](wiki/Upload Data)**. This is the *unique data entry point* to Babelomics. All data files you will need to use in your analysis should be uploaded using this form. [[upload_data_documentation| *See documentation*]]
+* **[Upload data](wiki/Upload Data)**. This is the *unique data entry point* to Babelomics. All data files you will need to use in your analysis should be uploaded using this form. 
 
-* **[Getting started](wiki/Getting started)**. Learn in 5 minutes how to upload and analyze a microarray experiment . [[getting_started_documentation| *See documentation*]]
+* **[Getting started](wiki/Getting started)**. Learn in 5 minutes how to upload and analyze your data.
 
 * **[How to edit your dataset](wiki/How to edit your dataset)**. This form will allow you to modify uploaded data. You can, for instance, add new rows or columns to your numerical matrices.
 
@@ -29,34 +29,33 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 ## Tool methods and WEB forms help
 
-* *[[preprocessing_documentation| Preprocessing]]*: You can find in this menu all tools for data preprocessing, including microarray *normalization*, *id* conversion and gene *annotation*.
+* **[Preprocessing](wiki/Preprocessing)**.You can find in this menu all tools for data preprocessing, including microarray *normalization*, *id* conversion and gene *annotation*.
 
-* *[[expression_documentation| Expression]]*: Under this section you will find the tools for *gene expression* analysis including *differential gene expression*, *predictors* and *class discovery*.  These tools were previously developed in "GEPAS":http://www.gepas.org, now integrated into Babelomics.  [[expression_documentation| *See documentation*]]
+* **[Expression](wiki/Expression)**. Under this section you will find the tools for *gene expression* analysis including *differential gene expression*, *predictors* and *class discovery*.  These tools were previously developed in "GEPAS":http://www.gepas.org, now integrated into Babelomics.  
 
-* *[[genomics_documentation| Genomic ]]*: Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs. [[genomics_documentation| *See documentation*]]
+* **[Genomics](wiki/Genomics)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs. 
 
-* *[[Functional_profiling_documentation| Functional profiling ]]*:  Many options for the functional interpretation of the genomic data previously analyzed in the above sections. [[Functional_profiling_documentation| *See documentation*]]
+* **[Functional profiling](wiki/Functional profiling)**.  Many options for the functional interpretation of the genomic data previously analyzed in the above sections. 
 
-* *[[graphs_displays_documentation| Utilities]]*: Some utilities for the most common visualization of genomic row and analyzed data. [[graphs_displays_documentation| *See documentation*]]
+* **[Utilities](wiki/Utilities)**.  Some utilities for the most common visualization of genomic row and analyzed data. [[graphs_displays_documentation| *See documentation*]]
 
 
 ## Technical information
 
-* *[[requirements|Requirements]]*: What do you need for using Babelomics 5.0? *[[requirements|See documentation]]*
+* **[Requirements](wiki/Requirements)**.  What do you need for using Babelomics 5.0? 
 
-* *[[soft_ddbb_documentation| Software and databases used]]*: Here you will find information about the software and databases that have been used for building Babelomics. [[soft_ddbb_documentation| *See documentation*]]
+* **[Software and databases used](wiki/Software and databases used)**. Here you will find information about the software and databases that have been used for building Babelomics.
 
 * Web services: _Work in progress_
 
 * Command Line Interface (CLI): _Work in progress_
 
-* Developers: History of the Babelomics 5.0 development [[sdk| SDK]]
-
+* Developers: History of the Babelomics 5.0 development  **[SDK](wiki/SDK)**.
 
  
 ## Frequently asked questions
 
-You can browse the most typical questions *[[faq|here]]*
+You can browse the most typical questions **[FAQ](wiki/FAQ)**. 
 
 ## Tutorial
 In the [Tutorial](wiki/tutorial) you will learn how to use Babelomics. Tutorial covers main functionalities such as:
