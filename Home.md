@@ -16,13 +16,13 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 ## Web usage
 
-* **[Upload Data](wiki/Upload Data)**: This is the *unique data entry point* to Babelomics. All data files you will need to use in your analysis should be uploaded using this form. [[upload_data_documentation| *See documentation*]]
+* **[Upload data](wiki/Upload Data)**. This is the *unique data entry point* to Babelomics. All data files you will need to use in your analysis should be uploaded using this form. [[upload_data_documentation| *See documentation*]]
 
-* *[[getting_started_documentation| Getting started]]*: Learn in 5 minutes how to upload and analyze a microarray experiment . [[getting_started_documentation| *See documentation*]]
+* **[Getting started](wiki/Getting started)**. Learn in 5 minutes how to upload and analyze a microarray experiment . [[getting_started_documentation| *See documentation*]]
 
-* *[[edit_samples_tutorial|How to edit dataset]]*: This form will allow you to modify uploaded data. You can, for instance, add new rows or columns to your numerical matrices.
+* **[How to edit your dataset](wiki/How to edit your dataset)**. This form will allow you to modify uploaded data. You can, for instance, add new rows or columns to your numerical matrices.
 
-* *[[data_types|Data types]]*: See all data types that Babelomics deals with; either as input data or as a result output.
+* **[Data types](wiki/Data types)**. See all data types that Babelomics deals with; either as input data or as a result output.
 
 
 
