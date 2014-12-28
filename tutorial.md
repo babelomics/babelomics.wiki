@@ -30,6 +30,7 @@ Such infinite library would contain any possible book, but also infinite non-sen
  * **[Normalize](wiki/genomics_normalize)**
  * **[Association analysis](wiki/genomics_association)**
  * **[Stratification](wiki/genomics_stratification)**
+
 **Variation**:
  * **[Burden test](wiki/genomics_burden_test)**
 
