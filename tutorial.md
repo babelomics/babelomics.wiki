@@ -36,12 +36,12 @@ Such infinite library would contain any possible book, but also infinite non-sen
 
 # Genomics
 **Array**:
- * **[Normalize](wiki/genomics_normalize)**
- * **[Association analysis](wiki/genomics_association)**
- * **[Stratification](wiki/genomics_stratification)**
+ * **[Normalization](wiki/Genomics Normalization)**
+ * **[Association analysis](wiki/Genomics Association)**
+ * **[Stratification](wiki/Genomics Stratification)**
 
 **Variation**:
- * **[Burden test](wiki/genomics_burden_test)**
+ * **[Burden test](wiki/Genomic Burden test)**
 
 # Functional
 
