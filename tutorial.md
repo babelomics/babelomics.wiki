@@ -24,4 +24,8 @@ Such infinite library would contain any possible book, but also infinite non-sen
 
 # Functional
 
-## 
+* **[GO Enrichment](wiki/GO Enrichment)**
+* **[Gene Set GO Enrichment](wiki/Gene Set GO Enrichment)**
+* **[Network Enrichment](wiki/Network Enrichment)**
+* **[Gene Set Network Enrichment](wiki/Gene Set Network Enrichment)**
+
