@@ -23,7 +23,16 @@ Such infinite library would contain any possible book, but also infinite non-sen
 * **[Preprocessing data matrix](wiki/Preprocessing data matrix)**
 
 # Expression
+**Array**:
+ * **[Differential Expression](wiki/Differential Expression for arrays)**
+ * **[Clustering](wiki/Clustering)**
+ * **[Predictors](wiki/Predictors)**
 
+**RNA-Seq**:
+ * **[Preprocessing](wiki/RNA-Seq preprocessing)**
+ * **[Differential Expression](wiki/Differential Expression for RNA-Seq)**
+ * **[Clustering](wiki/Clustering)**
+ * **[Predictors](wiki/Predictors)**
 
 # Genomics
 **Array**:
