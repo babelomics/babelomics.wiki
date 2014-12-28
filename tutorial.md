@@ -17,7 +17,7 @@ Such infinite library would contain any possible book, but also infinite non-sen
 
 
 # Processing
-* **[Edit your uploaded data](wiki/Edit your uploaded data)**
+* **[Editing data](wiki/Editing data)**
 * **[Microarray-One channel](wiki/Microarray_One channel)**
 * **[Microarray-Two channel](wiki/Microarray_Two channel)**
 * **[Preprocessing data matrix](wiki/Preprocessing data matrix)**
