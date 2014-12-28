@@ -1,6 +1,6 @@
 ## Babelomics 
 
-**Babelomics** is an integrated web-based suite of tools for the analysis of genomic data. It includes methods for _high throughput data preprocessing, normalization, clustering, differential gene expression_ and _class prediction_. **Babelomics** also implements a complete suite of web tools for advanced _functional profiling_ of transcriptomic, proteomic and genomic experiments. You can find here tools for _functional enrichment analysis_ of pre-selected sets of genes, such as **FatiGO** or _GSA_ methods.
+**Babelomics** is an integrated web-based suite of tools for the analysis of genomic data. It includes methods for _high throughput data preprocessing, normalization, clustering, differential gene expression_ and _class prediction_. **Babelomics** also implements a complete suite of web tools for advanced _functional profiling_ of transcriptomic, proteomic and genomic experiments. You can find here tools for  _GO Enrichment, Gene Set GO Enrichment, Network Enrichment_ and _Gene Set Network Enrichment_.
 
 In this site you can find tutorials, worked examples, exercises, publications, news and much more information about **Babelomics**.
 
