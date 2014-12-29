@@ -21,7 +21,7 @@ Another study that one can handle with our tools is a simple but potentially pow
 
 (  * taken from PLINK documentation in http://pngu.mgh.harvard.edu/~purcell/plink/ )
 
-* **[Detailed documentation](wiki/Genomics/SNP-stratification)**
+* **[Detailed documentation](wiki/Genomics/SNP stratification)**
 
 
 
