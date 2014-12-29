@@ -3,7 +3,7 @@
 ### Differential Expression
 **Babelomics**' set of tools for differential gene expression analysis allows us to adress **three** different _experimental contexts_ :
  
-1. **You can find genes differentially expressed in a class, between two or more classes.** 
+1. **You can find genes differentially expressed in one, between two or more than two classes.** 
 
 2. Another kind of data that you can handle with our tools are those concerned with differential **gene expression related to a continuous variable**. 
 
