@@ -1,7 +1,3 @@
-h1. SDK for development
-
-
-
 ## GIT repositories
 
 ## Development history
