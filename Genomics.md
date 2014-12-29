@@ -3,8 +3,6 @@ Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs.
 
 ## Arrays
 
-### Genotype analysis:
-
 [_Babelomics_](http://babelomics.bioinfo.cipf.es) set of tools for *Single Nucleotide Polymorphisms (SNP)* analysis can be found in the **Genomics** button of the **Tools** drop down menu. 
 
 This tool allows the study of *SNPs* applying microarray technology, and through **two** different analysis: Association Analysis based on SNPs and Genotype Stratification.
