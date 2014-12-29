@@ -2,7 +2,8 @@
 
 The purpose of this tool is to find out if the population is stratified in groups. To find out any evidence of population substructure (from this or any other analysis) can be incorporated in subsequent association tests via the specification of clusters. 
 
-We use *complete linkage agglomerative clustering*, based on pairwise identity-by-state (IBS) distance. In addition, some modifications are taken into account in the clustering process: a significant pairwise population concordance test for whether two individuals belong to the same population (i.e. do not merge clusters that contain significantly different individuals) and also cluster size restrictions (i.e. such that, with a cluster size of 2, for example, the subsequent association test would implicitly match every case with its nearest control, as long as the case and control do not show evidence of belonging to different populations).
+We use *complete linkage agglomerative clustering*, based on pairwise identity-by-state (IBS) distance. In addition, some modifications are taken into account in the clustering process: a significant pairwise population concordance test for whether two individuals belong to the same population (i.e. do not merge clusters that contain significantly different individuals) and also cluster size restrictions (i.e. such that, with a cluster size of 2, for example, the subsequent association test would implicitly match every case with its nearest control, as long as the case and control do not show evidence of belonging to different populations).  
+
 
 
 
