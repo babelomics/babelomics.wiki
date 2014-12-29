@@ -29,14 +29,14 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 ## Tool methods and WEB forms help
 
-* **[Preprocessing](wiki/Preprocessing)**.You can find in this menu all tools for data preprocessing, including microarray *normalization*, *id* conversion and gene *annotation*.
+* **[Processing](wiki/Processing)**.You can find in this menu all tools for data preprocessing, including microarray *normalization*, *id* conversion and gene *annotation*. Some utilities for the most common visualization of genomic row and analyzed data. 
 
 * **[Expression](wiki/Expression)**. Under this section you will find the tools for *gene expression* analysis including *differential gene expression*, *predictors* and *class discovery*.  
+
 * **[Genomics](wiki/Genomics)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs. 
 
-* **[Functional profiling](wiki/Functional profiling)**.  Many options for the functional interpretation of the genomic data previously analyzed in the above sections. 
 
-* **[Utilities](wiki/Utilities)**.  Some utilities for the most common visualization of genomic row and analyzed data. 
+* **[Functional](wiki/Functional)**.  Many options for the functional interpretation of the genomic data previously analyzed in the above sections. 
 
 ## Technical information
 
