@@ -27,7 +27,7 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 
 
-## Tool methods and WEB forms help
+## Main working areas:
 
 * **[Processing](wiki/Processing)**.You can find in this menu all tools for data preprocessing, including microarray *normalization*, *id* conversion and gene *annotation*. Some utilities for the most common visualization of genomic row and analyzed data. 
 
@@ -35,8 +35,21 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 * **[Genomics](wiki/Genomics)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs. 
 
-
 * **[Functional](wiki/Functional)**.  Many options for the functional interpretation of the genomic data previously analyzed in the above sections. 
+
+
+## Tutorial
+In the [tutorial](wiki/Tutorial) you will learn how to use Babelomics. Tutorial covers main functionalities such as:
+* User interface functionality.
+* Creating an account.
+* Tool methods and WEB forms (inputs, outputs)
+
+
+## Frequently asked questions
+
+You can browse the most typical questions **[FAQ](wiki/FAQ)**. 
+
+
 
 ## Technical information
 
@@ -51,15 +64,8 @@ Homepage: http://babelomics.bioinfo.cipf.es
 * Developers: History of the Babelomics 5   **[Software Development Kit](wiki/SDK)**.
 
  
-## Frequently asked questions
 
-You can browse the most typical questions **[FAQ](wiki/FAQ)**. 
 
-## Tutorial
-In the [tutorial](wiki/Tutorial) you will learn how to use Babelomics. Tutorial covers main functionalities such as:
-* User interface functionality.
-* Babelomics inputs and outputs.
-* Creating an account.
 
 ## Contact
 To report an error or suggestion, please contact us at: babelomics@cipf.es
@@ -68,4 +74,3 @@ To report an error or suggestion, please contact us at: babelomics@cipf.es
 
 [_Babelomics: an integrative platform for the analysis of transcriptomics, proteomics and genomic data with advanced functional profiling._ 
 Medina I, Carbonell J, Pulido L, Madeira S, Goetz S, Conesa A, Tárraga J, Pascual-Montano A, Nogales-Cadenas R, Santoyo J, García-García F, Marbà M, Montaner D and Dopazo J. Nucl. Acids Res. (2010) 38 (suppl 2): W210-W213. doi: 10.1093/nar/gkq388](http://nar.oxfordjournals.org/content/38/suppl_2/W210.abstract?keytype=ref&ijkey=olqAJ07CghJfUdA)
-
