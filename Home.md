@@ -27,7 +27,7 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 
 
-## Main working areas:
+## Main working areas
 
 * **[Processing](wiki/Processing)**.You can find in this menu all tools for data preprocessing, including microarray *normalization*, *id* conversion and gene *annotation*. Some utilities for the most common visualization of genomic row and analyzed data. 
 
@@ -42,7 +42,7 @@ Homepage: http://babelomics.bioinfo.cipf.es
 In the [tutorial](wiki/Tutorial) you will learn how to use Babelomics. Tutorial covers main functionalities such as:
 * User interface functionality.
 * Creating an account.
-* Tool methods and WEB forms (inputs, outputs)
+* WEB forms: methods, inputs, outputs.
 
 
 ## Frequently asked questions
