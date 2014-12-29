@@ -28,9 +28,8 @@ To set up the values of the following options:
 
 
 ###  Job
-
-** *Job name*. Give a short name to your analysis job
-** *Job description*. You can use this section to document further the characteristics of this analysis
+ * *Job name*. Give a short name to your analysis job
+ * *Job description*. You can use this section to document further the characteristics of this analysis
 
 Its aim is to help you identifying the analysis you are running and distinguishing between several analysis.
 To set the *name* is *mandatory* but you can leave the description empty if you do not want to use it.
@@ -55,8 +54,11 @@ This file contains the information about the stratification (clustering) process
 The three columns of the file are: _family ID_, _individual ID_ and _assigned cluster_.
 
 `     A 1 0`
+
      `B 1 1`
+
      `C 1 1`
+
      `D 1 2`
 
 
