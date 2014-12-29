@@ -20,7 +20,7 @@ Another study that one can handle with our tools is a simple but potentially pow
 
 (  * taken from PLINK documentation in http://pngu.mgh.harvard.edu/~purcell/plink/ )
 
-* **[Detailed documentation](wiki/Stratification Analysis Doc)**
+* **[Detailed documentation](wiki/SNP-stratification)**
 
 
 
