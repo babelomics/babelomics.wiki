@@ -38,7 +38,7 @@ Such infinite library would contain any possible book, but also infinite non-sen
 **Array**:
  * **[Normalization](wiki/Genomics Normalization)**
  * **[Association analysis](wiki/Genomics Association)**
- * **[Stratification](wiki/Genomics Stratification)**
+ * **[Stratification](wiki/SNP-stratification)**
 
 **Variation**:
  * **[Burden test](wiki/Genomic Burden test)**
