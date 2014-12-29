@@ -48,7 +48,7 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 * Command Line Interface (CLI): _Work in progress_
 
-* Developers: History of the Babelomics 5.0 development  **[SDK](wiki/SDK)**.
+* Developers: History of the Babelomics 5   **[Software Development Kit](wiki/SDK)**.
 
  
 ## Frequently asked questions
