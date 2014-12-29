@@ -55,11 +55,11 @@ The three columns of the file are: _family ID_, _individual ID_ and _assigned cl
 
 `     A 1 0`
 
-     `B 1 1`
+`     B 1 1`
 
-     `C 1 1`
+`     C 1 1`
 
-     `D 1 2`
+`     D 1 2`
 
 
 ### Other actions
