@@ -14,8 +14,8 @@ The basic association test is for a disease trait and is based on *comparing all
 
 * **[Detailed documentation](wiki/Association Analysis Doc)**
 * **[Detailed documentation](wiki/pru)**
+* **[Detailed documentation](/wiki/pru2)**
 
-(/wiki/pru2)
 
 ### Stratification
 
