@@ -56,7 +56,7 @@ Homepage: http://babelomics.bioinfo.cipf.es
 You can browse the most typical questions **[FAQ](wiki/FAQ)**. 
 
 ## Tutorial
-In the [Tutorial](wiki/tutorial) you will learn how to use Babelomics. Tutorial covers main functionalities such as:
+In the [tutorial](wiki/Tutorial) you will learn how to use Babelomics. Tutorial covers main functionalities such as:
 * User interface functionality.
 * Babelomics inputs and outputs.
 * Creating an account.
