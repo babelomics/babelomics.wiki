@@ -1,5 +1,4 @@
 ## Software
-[sds](http://docs.bioinfo.cipf.es/projects/babelomics/wiki/Soft_ddbb_documentation)
 Babelomics 5.0 has been mainly written in Java, but for some of the functionalities we have used [_R 3.1.2_](http://cran.r-project.org/) and [_Bioconductor 3.0_](http://www.bioconductor.org/), and also some external Java libraries.
 
 * For *Affymetrix Microarray normalization* "APT 1.12":http://www.affymetrix.com/partners_programs/programs/developer/tools/powertools.affx and "Affy 1.24":http://bioconductor.org/packages/2.5/bioc/html/affy.html packages are used. For the rest of *microarrays data normalization* we have used some homemade scripts build using "Limma":http://bioconductor.org/packages/2.5/bioc/html/limma.html 3.2.1 and "Biobase 2.6.0":http://bioconductor.org/packages/2.5/bioc/html/Biobase.html
