@@ -17,35 +17,35 @@ Such infinite library would contain any possible book, but also infinite non-sen
 
 
 # Processing
-* **[Editing data](wiki/Editing data)**
-* **[Microarray-One channel](wiki/Microarray_One channel)**
-* **[Microarray-Two channel](wiki/Microarray_Two channel)**
-* **[Preprocessing data matrix](wiki/Preprocessing data matrix)**
+* **[Editing data](Tutorial Editing data)**
+* **[Microarray-One channel](Tutorial Microarray_One channel)**
+* **[Microarray-Two channel](Tutorial Microarray_Two channel)**
+* **[Preprocessing data matrix](Tutorial Preprocessing data matrix)**
 
 # Expression
 **Array**:
- * **[Differential Expression](wiki/Differential Expression for arrays)**
- * **[Clustering](wiki/Clustering)**
- * **[Predictors](wiki/Predictors)**
+ * **[Differential Expression](Tutorial Differential Expression for arrays)**
+ * **[Clustering](Tutorial Clustering)**
+ * **[Predictors](Tutorial Predictors)**
 
 **RNA-Seq**:
- * **[Preprocessing](wiki/RNA-Seq preprocessing)**
- * **[Differential Expression](wiki/Differential Expression for RNA-Seq)**
- * **[Clustering](wiki/Clustering)**
- * **[Predictors](wiki/Predictors)**
+ * **[Preprocessing](Tutorial RNA-Seq preprocessing)**
+ * **[Differential Expression](Tutorial Differential Expression for RNA-Seq)**
+ * **[Clustering](Tutorial Clustering)**
+ * **[Predictors](Tutorial /Predictors)**
 
 # Genomics
 **Array**:
- * **[Normalization](wiki/Genomics Normalization)**
- * **[Association analysis](wiki/Genomics Association)**
- * **[Stratification](wiki/SNP-stratification)**
+ * **[Normalization](Tutorial Genomics Normalization)**
+ * **[Association analysis](Tutorial Association Analysis)**
+ * **[Stratification](Tutorial SNP Stratification)**
 
 **Variation**:
- * **[Burden test](wiki/Genomic Burden test)**
+ * **[Burden test](Tutorial Burden test)**
 
 # Functional
 
-* **[GO Enrichment](wiki/GO Enrichment)**
-* **[Gene Set GO Enrichment](wiki/Gene Set GO Enrichment)**
-* **[Network Enrichment](wiki/Network Enrichment)**
-* **[Gene Set Network Enrichment](wiki/Gene Set Network Enrichment)**
+* **[GO Enrichment](Tutorial GO Enrichment)**
+* **[Gene Set GO Enrichment](Tutorial Gene Set GO Enrichment)**
+* **[Network Enrichment](Tutorial Network Enrichment)**
+* **[Gene Set Network Enrichment](Tutorial Gene Set Network Enrichment)**
