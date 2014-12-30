@@ -16,7 +16,7 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 ## Web usage
 
-* **[Upload data](wiki/Upload Data)**. This is the *unique data entry point* to Babelomics. All data files you will need to use in your analysis should be uploaded using this form. 
+* **[Upload data](wiki/Web usage: upload data)**. This is the *unique data entry point* to Babelomics. All data files you will need to use in your analysis should be uploaded using this form. 
 
 * **[Getting started](wiki/Getting started)**. Learn in 5 minutes how to upload and analyze your data.
 
