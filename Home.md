@@ -18,11 +18,11 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 * **[Upload data](wiki/Web usage: upload data)**. This is the *unique data entry point* to Babelomics. All data files you will need to use in your analysis should be uploaded using this form. 
 
-* **[Getting started](wiki/Getting started)**. Learn in 5 minutes how to upload and analyze your data.
+* **[Getting started](wiki/Web usage: getting started)**. Learn in 5 minutes how to upload and analyze your data.
 
-* **[How to edit your dataset](wiki/How to edit your dataset)**. This form will allow you to modify uploaded data. You can, for instance, add new rows or columns to your numerical matrices.
+* **[How to edit your dataset](wiki/Web usage: how to edit your dataset)**. This form will allow you to modify uploaded data. You can, for instance, add new rows or columns to your numerical matrices.
 
-* **[Data types](wiki/Data types)**. See all data types that Babelomics deals with; either as input data or as a result output.
+* **[Data types](wiki/Web usage: data types)**. See all data types that Babelomics deals with; either as input data or as a result output.
 
 
 
