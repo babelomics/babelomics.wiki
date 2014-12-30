@@ -29,13 +29,13 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 ## Main working areas
 
-* **[Processing](wiki/main: Processing)**.You can find in this menu all tools for data preprocessing, including microarray *normalization*, *id* conversion and gene *annotation*. Some utilities for the most common visualization of genomic row and analyzed data. 
+* **[Processing](wiki/Main areas: Processing)**.You can find in this menu all tools for data preprocessing, including microarray *normalization*, *id* conversion and gene *annotation*. Some utilities for the most common visualization of genomic row and analyzed data. 
 
-* **[Expression](wiki/main: Expression)**. Under this section you will find the tools for *gene expression* analysis including *differential gene expression*, *predictors* and *class discovery*.  
+* **[Expression](wiki/Main areas: Expression)**. Under this section you will find the tools for *gene expression* analysis including *differential gene expression*, *predictors* and *class discovery*.  
 
-* **[Genomics](wiki/main: Genomics)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs. 
+* **[Genomics](wiki/Main areas: Genomics)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs. 
 
-* **[Functional](wiki/main: Functional)**.  Many options for the functional interpretation of the genomic data previously analyzed in the above sections. 
+* **[Functional](wiki/Main areas: Functional)**.  Many options for the functional interpretation of the genomic data previously analyzed in the above sections. 
 
 
 ## Tutorial
