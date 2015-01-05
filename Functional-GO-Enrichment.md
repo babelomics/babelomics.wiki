@@ -88,11 +88,14 @@ GO Enrichment gives the possibility of checking and removing duplicates existenc
 
      **Filter terms by keywords**
 
-Filter the database by one or more keywords, with the possibility of and and or boolean parameters. Only GO terms with a matching description to your criteria will be tested. Add children of selected terms: the GO terms selected and its children are tested.
+     Filter the database by one or more keywords, with the possibility of and and or boolean parameters. Only GO terms with a matching description to your criteria will be tested. Add children of selected terms: the GO terms selected and its children are tested.
 
-GO - molecular function: you can define a filter with the same parameters as described above in GO -biological process section.
-GO - cellular component: you can define a filter with the same parameters as described above in GO -biological process section.
-GOSlim GOA
+  * **GO - molecular function**: you can define a filter with the same parameters as described above in GO -biological process section.
+
+  * **GO - cellular component**: you can define a filter with the same parameters as described above in GO -biological process section.
+
+  * **GOSlim GOA**
+
 Filter terms by number of annotated ids in DB.
 
 Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. The filter can be applied in all the genome or in the user input ids.
