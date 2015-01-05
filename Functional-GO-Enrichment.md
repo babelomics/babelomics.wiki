@@ -75,13 +75,14 @@ GO Enrichment gives the possibility of checking and removing duplicates existenc
 
     **GO parameters**
 
-      Select annotation through ontology levels:
+      _Select annotation through ontology levels_:
 
-Propagate Annotation to upper levels: GO terms are made up with the genes directly annotated to them and also the ones annotated in children GO terms.
-Direct Annotation: GO terms are made up with the genes that are directly annotated to them, without any inheritance rule applied.
-Select GO levels analysis: range of selected levels of the ontology.
+        * Propagate Annotation to upper levels: GO terms are made up with the genes directly annotated to them and also the ones annotated in children GO terms.
+        * Direct Annotation: GO terms are made up with the genes that are directly annotated to them, without any inheritance rule applied.
 
-Filter terms by number of annotated ids in DB.
+      _Select GO levels analysis_: range of selected levels of the ontology.
+
+     **Filter terms by number of annotated ids in DB**.
 
 Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. The filter can be applied in all the genome or in the user input ids.
 
