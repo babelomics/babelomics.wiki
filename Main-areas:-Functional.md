@@ -2,7 +2,7 @@
 
 This is the conventional enrichment test. GO Enrichment takes two lists of genes (ideally a group of interest and the rest of the genes in the experiment, although any two groups, formed in any way, can be tested against each other) and convert them into two lists of annotations using the corresponding gene-annotation association table. Annotations can be GO terms, pathways (KEGG, Biocarta, reactome), regulatory annotations (TFBSs, miRNA targets, etc.) Then a Fisher's exact test for 2×2 contingency tables is used to check for significant over-representation of annotations in one of the sets with respect to the other one. Multiple test correction to account for the multiple hypothesis tested (one for each annotation) is applied.
 
-* **[Detailed information](Functional: GO Enrichment)**
+* **[Detailed information](Functional GO Enrichment)**
 
 ## Gene Set GO Enrichment
 
@@ -10,7 +10,7 @@ Gene set methods are much more sensitive than single enrichment methods in detec
 
 Here two methods have been implemented: a segmentation test and the logistic regression, which detect asymmetrical distributions of annotations within ranked lists of genes.
 
-* **[Detailed information](Functional: Gene Set GO Enrichment)**
+* **[Detailed information](Functional Gene Set GO Enrichment)**
 
 ## Network Enrichment
 
