@@ -20,7 +20,7 @@ The Network Enrichment tool introduces protein-protein interaction data into the
 
 - Evaluates the list’s cooperative behaviour as a functional module. Network Enrichment calculates the MCN, the minimum network that connects the proteins/genes in the list using or without using an external nodes (a non-listed protein) to connect nodes in the list. The topology of this network is evaluated by comparing distributions of node parameters of this MCN against a set of random MCNs with same size range. This approach is similar to other’s tools for functional enrichment analysis such as GO Enrichment with the difference of not having pre-annotated functional modules to evaluate, instead Network Enrichment has to build it, that is the MCN.
 
-* **[Detailed information](Functional: Network Enrichment)**
+* **[Detailed information](Functional Network Enrichment)**
 
 ## Gene Set Network Enrichment
 
@@ -30,4 +30,4 @@ The program also offers the option of defining seed genes. These seed genes are 
 
 Moreover, the result is presented in a network viewer box. Different layouts are possible that implement different algorithms for distributing the net components in different ways. Furthermore, different backgrounds, including different cell views over which the network can be represented.
 
-* **[Detailed information](Functional: Gene Set Network Enrichment)**
+* **[Detailed information](Functional Gene Set Network Enrichment)**
