@@ -96,31 +96,33 @@ GO Enrichment gives the possibility of checking and removing duplicates existenc
 
   * **GOSlim GOA**
 
-Filter terms by number of annotated ids in DB.
+    **Filter terms by number of annotated ids in DB**.
 
-Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. The filter can be applied in all the genome or in the user input ids.
+    Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. The filter can be applied in all the genome or in the user input ids.
 
-Interpro motifs: you can define a filter with the same parameters as described above in GOSlim GOA section.
-KEGG pathways:
-Filter terms by number of annotated ids in DB.
+  * **Interpro** motifs: you can define a filter with the same parameters as described above in GOSlim GOA section.
 
-Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. The filter can be applied in all the genome or in the user input ids.
+  * **KEGG pathways**:
 
-Filter terms by keywords
+     **Filter terms by number of annotated ids in DB.**
 
-Filter the database by one or more keywords, with the possibility of and and or boolean parameters. Only GO terms with a matching description to your criteria will be tested. Add children of selected terms: the GO terms selected and its children are tested.
+       Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. The filter can be applied in all the genome or in the user input ids.
 
-Reactome: you can define a filter with the same parameters as described above in GOSlim GOA section.
-BioCarta you can define a filter with the same parameters as described above in GOSlim GOA section.
-MicroRNA: you can define a filter with the same parameters as described above in GOSlim GOA section.
-Jaspar TFBS: you can define a filter with the same parameters as described above in GOSlim GOA section.
-ORegAnno: you can define a filter with the same parameters as described above in GOSlim GOA section.
-Your annotations: this is an useful option for users working on species that our database does not support or that want to use their own annotation.
+     **Filter terms by keywords**
+
+       Filter the database by one or more keywords, with the possibility of and and or boolean parameters. Only GO terms with a matching description to your criteria will be tested. Add children of selected terms: the GO terms selected and its children are tested.
+
+  * **Reactome*: you can define a filter with the same parameters as described above in GOSlim GOA section.
+  * **BioCarta** you can define a filter with the same parameters as described above in GOSlim GOA section.
+  * **MicroRNA**: you can define a filter with the same parameters as described above in GOSlim GOA section.
+  * **Jaspar TFBS**: you can define a filter with the same parameters as described above in GOSlim GOA section.
+  * **ORegAnno**: you can define a filter with the same parameters as described above in GOSlim GOA section.
+  * **Your annotations**: this is an useful option for users working on species that our database does not support or that want to use their own annotation.
 
 #### Job
 
-*Job name. Give a short name to your analysis job
-*Job description. You can use this section to document further the characteristics of this analysis
+* **Job name**. Give a short name to your analysis job
+* **Job description**. You can use this section to document further the characteristics of this analysis
 
 Its aim is to help you identifying the analysis you are running and distinguishing between several analysis.
 To set the name is mandatory but you can leave the description empty if you do not want to use it.
