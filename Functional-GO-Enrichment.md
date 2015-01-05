@@ -14,7 +14,7 @@ The GO Enrichment method (Al-Shahrour et al., 2004) was the first proposal for f
 1. GO Enrichment takes two lists of genes. Ideally a group of interest and the rest of the genes in the experiment, although any two groups formed in any way, can be tested against each other.
 2. These two lists are converted into two lists of functional terms using the corresponding gene or protein - term annotation table.
 3. Then a Fisher's exact test for 2×2 contingency tables is used to check for significant over-representation of functional terms in one of the lists with respect to the other one.
-4. Multiple testing correction to account for the multiple hypothesis tested (one for each functional term) is applied. FatiGO uses the FDR B&H method.
+4. Multiple testing correction to account for the multiple hypothesis tested (one for each functional term) is applied. GO Enrichment uses the FDR B&H method.
 
 ### Publications
 
@@ -29,21 +29,21 @@ The GO Enrichment method (Al-Shahrour et al., 2004) was the first proposal for f
 
 Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data.
 
-* Example1: motor vs apoptosis The two lists contain genes associated to motor and apoptosis processes. With this analysis we can compare the terms enriched in each list and see that the significant terms are clearly associated to their appropiate list.
+* Example1: **motor vs apoptosis** The two lists contain genes associated to motor and apoptosis processes. With this analysis we can compare the terms enriched in each list and see that the significant terms are clearly associated to their appropiate list.
 
 ### Define your comparison
 
 GO Enrichment offers three modes to define your comparison:
 
-- Id List vs Id List: computing functional enrichment analysis between two list of identifiers of interest.
-- Id List vs Rest of genome: computing functional enrichment analysis of a list of identifiers respect against the rest of the genome.
-- Id List vs Rest of ids contained in your annotations (complementary list): computing functional enrichment analysis of a list of identifiers against the complementary list of identifiers obtained from the annotation uploaded by the user in the databases section.
+- **Id List vs Id List**: computing functional enrichment analysis between two list of identifiers of interest.
+- **Id List vs Rest of genome**: computing functional enrichment analysis of a list of identifiers respect against the rest of the genome.
+- **Id List vs Rest of ids** contained in your annotations (complementary list): computing functional enrichment analysis of a list of identifiers against the complementary list of identifiers obtained from the annotation uploaded by the user in the databases section.
 
 ### Select your data
 
 Here you can select the dataset you want to analyse by single enrichment. You should have uploaded it previously using the Upload Menu in Babelomics and tagged it with the idlist data type.
 
-In case the Id List vs Id List has been chosen, the two lists must be selected. When the second list is the rest of the genome or the complementary list of your annotations, FatiGO will calculate the second list and the user must supply only the first one.
+In case the Id List vs Id List has been chosen, the two lists must be selected. When the second list is the rest of the genome or the complementary list of your annotations, GO Enrichment will calculate the second list and the user must supply only the first one.
 
 ### Options
 
@@ -114,8 +114,9 @@ Your annotations: this is an useful option for users working on species that our
 
 #### Job
 
-Job name. Give a short name to your analysis job
-Job description. You can use this section to document further the characteristics of this analysis
+*Job name. Give a short name to your analysis job
+*Job description. You can use this section to document further the characteristics of this analysis
+
 Its aim is to help you identifying the analysis you are running and distinguishing between several analysis.
 To set the name is mandatory but you can leave the description empty if you do not want to use it.
 
