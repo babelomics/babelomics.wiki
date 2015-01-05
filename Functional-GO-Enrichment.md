@@ -29,21 +29,21 @@ The GO Enrichment method (Al-Shahrour et al., 2004) was the first proposal for f
 
 Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data.
 
-* Example1: **motor vs apoptosis** The two lists contain genes associated to motor and apoptosis processes. With this analysis we can compare the terms enriched in each list and see that the significant terms are clearly associated to their appropiate list.
+* Example1: **motor _vs_ apoptosis** The two lists contain genes associated to motor and apoptosis processes. With this analysis we can compare the terms enriched in each list and see that the significant terms are clearly associated to their appropiate list.
 
 ### Define your comparison
 
 GO Enrichment offers three modes to define your comparison:
 
-- **Id List vs Id List**: computing functional enrichment analysis between two list of identifiers of interest.
+- **Id List _vs_ Id List**: computing functional enrichment analysis between two list of identifiers of interest.
 - **Id List vs Rest of genome**: computing functional enrichment analysis of a list of identifiers respect against the rest of the genome.
 - **Id List vs Rest of ids** contained in your annotations (complementary list): computing functional enrichment analysis of a list of identifiers against the complementary list of identifiers obtained from the annotation uploaded by the user in the databases section.
 
 ### Select your data
 
-Here you can select the dataset you want to analyse by single enrichment. You should have uploaded it previously using the Upload Menu in Babelomics and tagged it with the idlist data type.
+Here you can select the dataset you want to analyse by single enrichment. You should have uploaded it previously using the Upload Menu in Babelomics and tagged it with the **idlist** data type.
 
-In case the Id List vs Id List has been chosen, the two lists must be selected. When the second list is the rest of the genome or the complementary list of your annotations, GO Enrichment will calculate the second list and the user must supply only the first one.
+In case the Id List _vs_ Id List has been chosen, the two lists must be selected. When the second list is the rest of the genome or the complementary list of your annotations, GO Enrichment will calculate the second list and the user must supply only the first one.
 
 ### Options
 
