@@ -71,10 +71,11 @@ GO Enrichment gives the possibility of checking and removing duplicates existenc
 
 - **Databases**: databases available for the organism selected can be tested simultaneously and a specific filter option is provided for each one:
 
-GO - biological process:
-GO parameters
+  * **GO - biological process**:
 
-Select annotation through ontology levels:
+    **GO parameters**
+
+      Select annotation through ontology levels:
 
 Propagate Annotation to upper levels: GO terms are made up with the genes directly annotated to them and also the ones annotated in children GO terms.
 Direct Annotation: GO terms are made up with the genes that are directly annotated to them, without any inheritance rule applied.
