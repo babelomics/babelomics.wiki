@@ -12,7 +12,7 @@ In many cases this selection of genes is performed by multiple individual, gene-
 The GO Enrichment method (Al-Shahrour et al., 2004) was the first proposal for functional enrichment that took into account the multiple testing problem. GO Enrichment works as follows:
 
 1. GO Enrichment takes two lists of genes. Ideally a group of interest and the rest of the genes in the experiment, although any two groups formed in any way, can be tested against each other.
-2. These two lists are converted into two lists of functional terms using the corresponding gene or protein - term annotation table.
+2. These two lists are converted into two lists of functional terms using the corresponding _gene or protein - term_ annotation table.
 3. Then a Fisher's exact test for 2×2 contingency tables is used to check for significant over-representation of functional terms in one of the lists with respect to the other one.
 4. Multiple testing correction to account for the multiple hypothesis tested (one for each functional term) is applied. GO Enrichment uses the FDR B&H method.
 
@@ -37,7 +37,7 @@ GO Enrichment offers three modes to define your comparison:
 
 - **Id List _vs_ Id List**: computing functional enrichment analysis between two list of identifiers of interest.
 - **Id List _vs_ Rest of genome**: computing functional enrichment analysis of a list of identifiers respect against the rest of the genome.
-- **Id List _vs_ Rest of ids** contained in your annotations (complementary list): computing functional enrichment analysis of a list of identifiers against the complementary list of identifiers obtained from the annotation uploaded by the user in the databases section.
+- **Id List _vs_ Rest of ids** contained in your annotations (complementary list): computing functional enrichment analysis of a list of identifiers against the complementary list of identifiers obtained from the annotation uploaded by the user in the _databases_ section.
 
 ### Select your data
 
@@ -90,9 +90,9 @@ GO Enrichment gives the possibility of checking and removing duplicates existenc
 
      Filter the database by one or more keywords, with the possibility of and and or boolean parameters. Only GO terms with a matching description to your criteria will be tested. Add children of selected terms: the GO terms selected and its children are tested.
 
-  * **GO - molecular function**: you can define a filter with the same parameters as described above in GO -biological process section.
+  * **GO - molecular function**: you can define a filter with the same parameters as described above in _GO -biological process_ section.
 
-  * **GO - cellular component**: you can define a filter with the same parameters as described above in GO -biological process section.
+  * **GO - cellular component**: you can define a filter with the same parameters as described above in _GO -biological process_ section.
 
   * **GOSlim GOA**
 
@@ -100,7 +100,7 @@ GO Enrichment gives the possibility of checking and removing duplicates existenc
 
     Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. The filter can be applied in all the genome or in the user input ids.
 
-  * **Interpro** motifs: you can define a filter with the same parameters as described above in GOSlim GOA section.
+  * **Interpro** motifs: you can define a filter with the same parameters as described above in _GOSlim GOA_ section.
 
   * **KEGG pathways**:
 
@@ -112,11 +112,11 @@ GO Enrichment gives the possibility of checking and removing duplicates existenc
 
        Filter the database by one or more keywords, with the possibility of and and or boolean parameters. Only GO terms with a matching description to your criteria will be tested. Add children of selected terms: the GO terms selected and its children are tested.
 
-  * **Reactome**: you can define a filter with the same parameters as described above in GOSlim GOA section.
-  * **BioCarta** you can define a filter with the same parameters as described above in GOSlim GOA section.
-  * **MicroRNA**: you can define a filter with the same parameters as described above in GOSlim GOA section.
-  * **Jaspar TFBS**: you can define a filter with the same parameters as described above in GOSlim GOA section.
-  * **ORegAnno**: you can define a filter with the same parameters as described above in GOSlim GOA section.
+  * **Reactome**: you can define a filter with the same parameters as described above in _GOSlim GOA_ section.
+  * **BioCarta** you can define a filter with the same parameters as described above in _GOSlim GOA_ section.
+  * **MicroRNA**: you can define a filter with the same parameters as described above in _GOSlim GOA_ section.
+  * **Jaspar TFBS**: you can define a filter with the same parameters as described above in _GOSlim GOA_ section.
+  * **ORegAnno**: you can define a filter with the same parameters as described above in _GOSlim GOA_ section.
   * **Your annotations**: this is an useful option for users working on species that our database does not support or that want to use their own annotation.
 
 #### Job
@@ -125,11 +125,11 @@ GO Enrichment gives the possibility of checking and removing duplicates existenc
 * **Job description**. You can use this section to document further the characteristics of this analysis
 
 Its aim is to help you identifying the analysis you are running and distinguishing between several analysis.
-To set the name is mandatory but you can leave the description empty if you do not want to use it.
+To set the **name** is **mandatory** but you can leave the description empty if you do not want to use it.
 
 #### Run
 
-Once all options are set you can run the job. You may get some error message if some parameters are not properly set. If you do, just check the options you have chosen.
+Once all options are set you can run the job. You may get some **error** message if some parameters are not properly set. If you do, just check the options you have chosen.
 
 See Output results section for details on the result data format and plots.
 
@@ -150,8 +150,8 @@ In this section you will find a reminder of the parameters or settings you have 
 
   * **Duplicates management**
 
-  - **Number of duplicates**: number of duplicates and percentage.
-  - **Number of finally used ids**: number of finally used ids after removing duplicate identifiers.
+    - **Number of duplicates**: number of duplicates and percentage.
+    - **Number of finally used ids**: number of finally used ids after removing duplicate identifiers.
 
 ### Significant results
 
@@ -165,12 +165,12 @@ In this section you will find a reminder of the parameters or settings you have 
 
   In this section you will find, in case that a database has significant terms (depending on the p-value selected) a downloadable text file and a table both containing information about the significant terms, and a representation of the DAG in GO databases.
 The table originally sorted by the adjusted p-value can be sorted up and down by clicking in the column headings. In the bottom of the table the user can move within the various pages which the table has been broken down.
-    - **Term**: description and id of the term, you can follow the link to general databases as Ensembl or novo|seek or to more specific data related to the term in its original database, for instance the pathway plot of a KEGG pathway.
+    - **Term**: description and id of the term, you can follow the link to _general databases_ as Ensembl or novo|seek or to more specific data related to the term in its original database, for instance the pathway plot of a KEGG pathway.
     - **Term size**: number of identifiers in the input data annotated to this term.
     - **Term size (in genome)**: global size of the term in the whole genome.
     - **Term annotation % per list**: percentage of identifiers in each list annotated to the term respect to the total number of identifiers. The percentage is represented as a darker colour bar (red List1 and blue List2) meaning highlighting the list with higher percentage and lighter for the list with lower percentage.
     - **Annotated ids**: list identifiers annotated to this term. By clicking each of the the list of genes can be accessed through a pop-up window where each gene is connected to its accession in Ensembl.
-    - **Odds ratio (log e)**: the odds ratio is a way of comparing whether the probability of a certain event is the same for two groups, the sign of it will give us the idea of which of the lists is enriched in this term. When the log e (odds ratio) is positive the List1 is enriched in the term, when the log e (odds ratio) is negative the enrichment is related to List2.
+    - **Odds ratio (log e)**: the odds ratio is a way of comparing whether the probability of a certain event is the same for two groups, the sign of it will give us the idea of which of the lists is enriched in this term. When the _log e (odds ratio)_ is positive the List1 is enriched in the term, when the _log e (odds ratio)_ is negative the enrichment is related to List2.
     - **p-value**: unadjusted p-value from the Fisher's exact test.
     - **Adjusted p-value**: adjusted p-value from the Fisher's exact test, after correcting for multiple testing, using the FDR procedure of Benjamini & Hochberg. Keep in mind to use this p-value instead of the unadjusted one as GO Enrichment is performing a great number of test simultaneously and the error rate must be corrected.
 The representation of the DAG in GO databases analysis represents the GO terms coloured by the adjusted p-value of their enrichment in the lists, note that this feature will only create the DAG when up to 100 GO terms are significant.
@@ -190,7 +190,7 @@ A downloadable individual text file for each database provides results for all t
   * **List2 percentage**: percentage of identifiers of List2 annotated to the functional term.
   * **List1 positive ids**: list of identifiers in List1 annotated to this term.
   * **List2 positive ids**: list of identifiers in List2 annotated to this term.
-  * **Odds ratio (log e)**: the odds ratio is a way of comparing whether the probability of a certain event is the same for two groups, the sign of it will give us the idea of which of the lists is enriched in this term. When the log e (odds ratio) is positive the List1 is enriched in the term, when the log e (odds ratio) is negative the enrichment is related to List2.
+  * **Odds ratio (log e)**: the odds ratio is a way of comparing whether the probability of a certain event is the same for two groups, the sign of it will give us the idea of which of the lists is enriched in this term. When the _log e (odds ratio)_ is positive the List1 is enriched in the term, when the _log e (odds ratio)_ is negative the enrichment is related to List2.
   * **p-value**: unadjusted p-value from the Fisher's exact test.
   * **Adjusted p-value**: adjusted p-value from the Fisher's exact test, after correcting for multiple testing, using the FDR procedure of Benjamini & Hochberg. Keep in mind to use this p-value instead of the unadjusted one as GO Enrichment is performing a great number of test simultaneously and the error rate must be corrected.
 
