@@ -134,3 +134,71 @@ Once all options are set you can run the job. You may get some error message if 
 See Output results section for details on the result data format and plots.
 
 ## Output results
+
+### Input data
+
+In this section you will find a reminder of the parameters or settings you have used to run the analysis. Also the two lists analysed can be downloaded as a text file, even when the genome or your annotations comparison have been chosen.
+
+### Summary
+
+  * **Id annotations per DB**
+
+  A three-column table showing the number of genes annotated to each database in each list:
+   - **DB**: the name of the database chosen. Only the databases with at least one gene annotated in one of the lists will be analysed by GO Enrichment.
+   - **List1**: showing three elements. The number of genes in List1 annotated in the database over total number of genes remaining in List1 after the duplicates management. A percentage of genes in List1 annotated in the database. The ratio of annotations per identifier.
+   - **List2/Genome/Your annotations**: the same structure than the List1 explained above but applied to the List2, Genome or Your Annotations after the duplicates management.
+
+  * **Duplicates management**
+
+  - **Number of duplicates**: number of duplicates and percentage.
+  - **Number of finally used ids**: number of finally used ids after removing duplicate identifiers.
+
+### Significant results
+
+  * **Number of significant terms per DB**
+  
+  A three-column table showing the number of significant terms encountered after the functional analysis.
+   - **DB**: the name of the database analysed. Only the databases with at least one gene annotated in one of the lists are analysed by GO Enrichment.
+   - **Total number of significant terms**: number of significant terms highlighted in red if the test had positive results.
+
+  * **Table of significant terms per DB**
+
+  In this section you will find, in case that a database has significant terms (depending on the p-value selected) a downloadable text file and a table both containing information about the significant terms, and a representation of the DAG in GO databases.
+The table originally sorted by the adjusted p-value can be sorted up and down by clicking in the column headings. In the bottom of the table the user can move within the various pages which the table has been broken down.
+    - **Term**: description and id of the term, you can follow the link to general databases as Ensembl or novo|seek or to more specific data related to the term in its original database, for instance the pathway plot of a KEGG pathway.
+    - **Term size**: number of identifiers in the input data annotated to this term.
+    - **Term size (in genome)**: global size of the term in the whole genome.
+    - **Term annotation % per list**: percentage of identifiers in each list annotated to the term respect to the total number of identifiers. The percentage is represented as a darker colour bar (red List1 and blue List2) meaning highlighting the list with higher percentage and lighter for the list with lower percentage.
+    - **Annotated ids**: list identifiers annotated to this term. By clicking each of the the list of genes can be accessed through a pop-up window where each gene is connected to its accession in Ensembl.
+    - **Odds ratio (log e)**: the odds ratio is a way of comparing whether the probability of a certain event is the same for two groups, the sign of it will give us the idea of which of the lists is enriched in this term. When the log e (odds ratio) is positive the List1 is enriched in the term, when the log e (odds ratio) is negative the enrichment is related to List2.
+    - **p-value**: unadjusted p-value from the Fisher's exact test.
+    - **Adjusted p-value**: adjusted p-value from the Fisher's exact test, after correcting for multiple testing, using the FDR procedure of Benjamini & Hochberg. Keep in mind to use this p-value instead of the unadjusted one as GO Enrichment is performing a great number of test simultaneously and the error rate must be corrected.
+The representation of the DAG in GO databases analysis represents the GO terms coloured by the adjusted p-value of their enrichment in the lists, note that this feature will only create the DAG when up to 100 GO terms are significant.
+
+### All results
+
+A downloadable individual text file for each database provides results for all terms, the file has the same structure than the significant results one.
+
+  * **Term**: identifier of the term.
+  * **Term size**: number of identifiers in the input data annotated to this term.
+  * **Term size (in genome)**: global size of the term in the whole genome.
+  * **List1 positives**: number of identifiers of List1 annotated to the functional term.
+  * **List1 negatives**: number of identifiers of List1 not annotated to the functional term.
+  * **List1 percentage**: percentage of identifiers of List1 annotated to the functional term.
+  * **List2 positives**: number of identifiers of List2 annotated to the functional term.
+  * **List2 negatives**: number of identifiers of List2 not annotated to the functional term.
+  * **List2 percentage**: percentage of identifiers of List2 annotated to the functional term.
+  * **List1 positive ids**: list of identifiers in List1 annotated to this term.
+  * **List2 positive ids**: list of identifiers in List2 annotated to this term.
+  * **Odds ratio (log e)**: the odds ratio is a way of comparing whether the probability of a certain event is the same for two groups, the sign of it will give us the idea of which of the lists is enriched in this term. When the log e (odds ratio) is positive the List1 is enriched in the term, when the log e (odds ratio) is negative the enrichment is related to List2.
+  * **p-value**: unadjusted p-value from the Fisher's exact test.
+  * **Adjusted p-value**: adjusted p-value from the Fisher's exact test, after correcting for multiple testing, using the FDR procedure of Benjamini & Hochberg. Keep in mind to use this p-value instead of the unadjusted one as GO Enrichment is performing a great number of test simultaneously and the error rate must be corrected.
+
+### Annotation files
+
+A list of downloadable files containing the _identifier - functional term_ correspondence. If a gene is annotated to several labels, each of the annotations is listed in a separate line. These lists can be used as an input annotation file in the GO Enrichment Your Annotations mode.
+
+### Other actions
+
+* **Open input form**: GO Enrichment opens the input form with the same parameters that the user used for this experiment before. It is a feature to permit the re-running of the same experiment but varying some of the parameters of the experiment.
+* **Change p-value**: the p-value used to determine when a functional term is significant or not is highlighted and can be modified to make it more astringent or liberal. The default p-value is 0.05 but the user can change it and GO Enrichment will show the significant results according to the new p-value.
