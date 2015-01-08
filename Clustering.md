@@ -1,6 +1,8 @@
 ## Introduction
 
-![titulillo](images/clusgering.jpg)
+![titulillo](images/clustgering.jpg)
+
+
 
 
 These problems are approached with a family of methods generically called **clustering methods**. These methods use (implicitly or explicitly) **a distance function and an algorithm to join together these elements** that are more similar among them. Typically arrays are represented as matrices of data in which columns correspond to arrays and rows correspond to genes. 
