@@ -43,7 +43,7 @@ Once the counts data matrix has been created, and before addressing any further 
 
 * **Trimmed Means of M values (TMM)**: A correction factor is computed for the depth library, in order to correct the RNA composition bias. Although this method does not usually correct the gene length bias, the implementation of package NOISeq with this option is used to correct also this kind of bias. 
 
-**Babelomics** also allows us to run a test to know which one of the normalization methods is best fitted for our particular data. 
+**Babelomics** also allows us to run automatically the normalization method which is best fitted for our particular data. 
 
 
 * **[Detailed information](Preprocessing for RNA-Seq)**
