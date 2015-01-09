@@ -30,6 +30,14 @@ Typical examples of unsupervised problems would be the definition of the molecul
 ## RNA-Seq
 
 ### Preprocessing
+Once the counts data matrix has been created, and before addressing any further analysis (as gene differential expression), a normalization process may be necessary. Depending on the biases present in our data, a normalization method or other should be applied. In order to help us deciding the appropriate normalization method, **Babelomics** can show us a set of plots in which to check:
+* Gene length bias: The number of counts of the genes is proportional to the gene length. Habitually, longer genes accumulate a greater number of transcripts.
+* 
+
+
+
+
+
 * **[Detailed information](Preprocessing for RNA-Seq)**
 
 
