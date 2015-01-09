@@ -1,5 +1,7 @@
 ### RNA-Seq
 
+***
+
 
 ### Preprocessing
 Once the counts data matrix has been created, and before addressing any further analysis (as gene differential expression), a normalization process may be necessary. Depending on the biases present in our data, a normalization method or other should be applied. **Babelomics** allows us to correct three different kinds of biases:
