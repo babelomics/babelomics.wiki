@@ -5,7 +5,7 @@
 
 * If the gene length information of each of the genes is not available, TMM method is recommended.
 
-* If the gene length information is available, the diagnostic test for differences in RNA composition from the NOISeq package (*Tarazona et al.*) is applied. For data passing the test, RPKM method is recommended. For data failing the test, TMM method with gene length correction is recommended.
+* If the gene length information is available, the diagnostic test for differences in RNA composition from the NOISeq package (*Tarazona et al., 2011*) is applied. For data passing the test, RPKM method is recommended. For data failing the test, TMM method with gene length correction is recommended.
 
 
 ### References
