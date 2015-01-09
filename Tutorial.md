@@ -36,7 +36,6 @@ Such infinite library would contain any possible book, but also infinite non-sen
 
 # Genomics
 **Array**:
- * **[Normalization](Tutorial Genomics Normalization)**
  * **[Association analysis](Tutorial Association Analysis)**
  * **[Stratification](Tutorial SNP Stratification)**
 
