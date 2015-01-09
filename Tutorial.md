@@ -17,22 +17,22 @@ Such infinite library would contain any possible book, but also infinite non-sen
 
 
 # Processing
-* **[Editing data](Tutorial Editing data)**
+* **[Edit](Tutorial Editing data)**
 * **[Microarray-One channel](Tutorial Microarray_One channel)**
 * **[Microarray-Two channel](Tutorial Microarray_Two channel)**
-* **[Preprocessing data matrix](Tutorial Preprocessing data matrix)**
+* **[RNA-Seq](Tutorial RNA_Seq)**
+* **[Data matrix](Tutorial Preprocessing data matrix)**
 
 # Expression
 **Array**:
  * **[Differential Expression](Tutorial Differential Expression for arrays)**
- * **[Clustering](Tutorial Clustering)**
- * **[Predictors](Tutorial Predictors)**
 
 **RNA-Seq**:
- * **[Preprocessing](Tutorial RNA-Seq preprocessing)**
  * **[Differential Expression](Tutorial Differential Expression for RNA-Seq)**
+
+**Others**:
  * **[Clustering](Tutorial Clustering)**
- * **[Predictors](Tutorial /Predictors)**
+ * **[Predictors](Tutorial Predictors)**
 
 # Genomics
 **Array**:
