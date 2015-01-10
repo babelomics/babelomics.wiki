@@ -1,0 +1,23 @@
+## Methods
+
+### Gene set enrichment analysis
+
+Under a systems biology perspective, the simple functional enrichment analysis to understand the molecular basis of a genome-scale experiment is far away from being efficient.
+
+Methods inspired in systems biology can use lists of genes **ranked** by any biological criteria (e.g. differential expression when comparing cases and healthy controls, genes with different evolutionary rates, etc.) and directly search for the distribution of blocks of functionally related genes across it **without imposing any artificial threshold**. Any macroscopic observation that causes this ranked list of genes will be the consequence of **cooperative action** of genes arranged into functional classes, pathways, etc.
+
+Each functional class _responsible_ for the macroscopic observation will, consequently, be found in the **extremes** of the ranking with highest probability. The imposition of a threshold based on the rank values which does not take into account the cooperation among genes is thus avoided under this perspective. Systems biology inspired methods will directly search for groups of functionally related genes significantly cumulated in the extremes of these ranked lists of genes.
+
+### Gene set GO enrichment
+
+**Gene set GO enrichment** implements a segmentation test which checks for **asymmetrical distributions of biological labels** (GO, KEGG pathways, Interpro motifs, Swissprot keywords, microRNA, Transcription factor and cisRED cis-regulatory elements) associated to genes ranked in a list.
+
+Unique in this type of approaches, this test **only** needs the list of **ordered genes** and not the original data which generated the sorting. This means that can be applied to the study of the relationship of biological labels to any type of experiment whose outcome is a sorted list of genes. Genes sorted by differential expression between two experimental conditions can be studied, but also genes correlated to a clinical variable (such as the level of a metabolite) or even to survival. Moreover, other lists of genes ranked by any other experimental or theoretical criteria can be studied (e.g. genes arranged by physico-chemical properties, mutability, structural parameters, etc.) in order to understand whether there is some biological feature (among the labels used) which is related to the experimental parameter studied.
+
+We propose the use of such procedure to scan ordered lists of genes and understand the biological processes operating behind them. This procedure can be useful in situations in which it is not possible to obtain statistically significant differences based on the experimental measurements (low prevalence diseases, etc.).
+
+Gene set GO enrichment will work as follows:
+
+* Firstly **a list of genes is ordered using experimental information** on their differential expression, according to the phenotype studied in the experiment, or to other type of value (e.g. large-scale genotyping, evolutionary analysis, etc.). For example, genes can be ordered on the basis of their differential expression among two experimental conditions (e.g. pre and post drug administration, healthy versus diseased samples, etc.).
+* The second step involves the **study of the distribution of functional terms in different partitions of this list**. Using a fisher exact test to compare such partitions, FatiScan extracts significantly under- and over-represented functional terms in a set of genes.
+* Finally, **a table with the significant terms** obtained upon the application of the test can be used to detect significant asymmetrical distributions of genes, responsible for diverse biological processes, across the list.
