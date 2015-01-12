@@ -1,4 +1,4 @@
-## Arrays
+# Arrays
 
 ### Differential Expression
 **Babelomics**' set of tools for differential gene expression analysis allows us to adress **three** different _experimental contexts_ :
@@ -27,7 +27,7 @@ Typical examples of unsupervised problems would be the definition of the molecul
 
 
 
-## RNA-Seq
+# RNA-Seq
 
 
 ### Differential Expression
