@@ -38,8 +38,12 @@ Differential expression for RNA-Seq in **Babelomics** is only available for comp
 
 However, the pipeline allows us to include a normalization step to normalize the data when necessary. Available normalization methods are:
 
-* **TMM:** 
-* **Quantiles:** 
+* **Trimmed Means of M values (TMM)** (*Robinson et al. 2010*): A correction factor of the depth library is computed for each gene, in order to correct the RNA composition bias. 
+
+* **Quantiles** (*Bolstad 2001, Bolstad et al. 2003*): The method assumes that there is an underlying common distribution of intensities across all the samples, and forces the quantiles of each sample to have the same value. Therefore, all samples end up having a common distribution. 
+
+
+ 
 
 * **[Detailed information](Differential Expression for RNA-Seq)**
 
@@ -51,3 +55,19 @@ However, the pipeline allows us to include a normalization step to normalize the
 
 ### Predictors
 * **[Detailed information](Predictors)**
+
+
+### References
+
+***
+
+* Mortazavi A, Williams BA, McCue K, Schaeffer L, Wold B. Mapping and
+quantifying mammalian transcriptomes by RNA-Seq. Nat Methods. 2008
+Jul;5(7):621-8. doi: 10.1038/nmeth.1226. Epub 2008 May 30. PubMed PMID: 18516045.
+
+* Bolstad B, Probe Level Quantile Normalization of High Density Oligonucleotide Array Data. Unpublished manuscript. 2001. http://bmbolstad.com/stuff/qnorm.pdf
+
+* Bolstad BM, Irizarry RA, Astrand M, Speed TP. A comparison of normalization
+methods for high density oligonucleotide array data based on variance and bias.
+Bioinformatics. 2003 Jan 22;19(2):185-93. PubMed PMID: 12538238.
+
