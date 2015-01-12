@@ -32,7 +32,7 @@ Typical examples of unsupervised problems would be the definition of the molecul
 
 ### Differential Expression
 
-Differential expression for RNA-Seq in **Babelomics** is only available for comparing gene expression between two different cases. The pipeline uses the <limma> package (*Ritchie et al., 2015*) and includes the application of the **voom** function (*Law et al., 2014*). This function prepares the raw count data to be treated with the limma differential expression functions by estimating the mean-variance relationship and computing appropriate weights for each observation.
+Differential expression for RNA-Seq in **Babelomics** is only available for comparing gene expression between two different cases. The pipeline uses the `limma` package (*Ritchie et al., 2015*) and includes the application of the **voom** function (*Law et al., 2014*). This function prepares the raw count data to be treated with the limma differential expression functions by estimating the mean-variance relationship and computing appropriate weights for each observation.
 
 **IMPORTANT:** In this pipeline the input data must be raw counts. Data should NOT be normalized.
 
