@@ -57,7 +57,7 @@ However, **Babelomics**' pipeline allows us to include a normalization step to n
 * **[Detailed information](Predictors)**
 
 
-### References
+# References
 
 ***
 
