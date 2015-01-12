@@ -32,13 +32,13 @@ Typical examples of unsupervised problems would be the definition of the molecul
 
 ### Differential Expression
 
-Differential expression for RNA-Seq in **Babelomics** is only available for comparing gene expression between two different cases. The pipeline uses the `limma` package (*Ritchie et al., 2015*) and includes the application of the **voom** function (*Law et al., 2014*). This function prepares the raw count data to be treated with the limma differential expression functions by estimating the mean-variance relationship and computing appropriate weights for each observation.
+Differential expression for RNA-Seq in **Babelomics** is only available for comparing gene expression between two different cases. The pipeline uses the `limma` package (*Ritchie et al., 2015*) and includes the application of the `voom` function (*Law et al., 2014*). This function prepares the raw count data to be treated with the `limma` differential expression functions by estimating the mean-variance relationship and computing appropriate weights for each observation.
 
 **IMPORTANT:** In this pipeline the input data must be raw counts. Data should NOT be normalized.
 
 However, **Babelomics**' pipeline allows us to include a normalization step to normalize the data when necessary. Available normalization methods are:
 
-* **Trimmed Means of M values (TMM)** (*Robinson et al. 2010*): A correction factor of the depth library is computed for each gene, in order to correct the RNA composition bias. The implementation uses the <edgeR> package (*Robinson et al., 2009*).
+* **Trimmed Means of M values (TMM)** (*Robinson et al. 2010*): A correction factor of the depth library is computed for each gene, in order to correct the RNA composition bias. The implementation uses the `edgeR` package (*Robinson et al., 2009*).
 
 * **Quantiles** (*Bolstad 2001, Bolstad et al. 2003*): The method assumes that there is an underlying common distribution of intensities across all the samples, and forces the quantiles of each sample to have the same value. Therefore, all samples end up having a common distribution. 
 
