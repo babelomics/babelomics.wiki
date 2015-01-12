@@ -1,4 +1,4 @@
-### RNA-Seq
+# RNA-Seq
 
 ***
 
