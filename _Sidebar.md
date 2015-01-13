@@ -9,4 +9,4 @@ Home
 
 **Tutorials**
 
-* [Processing](wiki/Main areas: Processing)
+* **[Processing](wiki/Main areas: Processing)**
