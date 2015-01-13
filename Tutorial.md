@@ -25,17 +25,3 @@ Such infinite library would contain any possible book, but also infinite non-sen
 
 
 
-# Genomics
-**Array**:
- * **[Association analysis](Tutorial Association Analysis)**
- * **[Stratification](Tutorial SNP Stratification)**
-
-**Variation**:
- * **[Burden test](Tutorial Burden test)**
-
-# Functional
-
-* **[GO Enrichment](Tutorial GO Enrichment)**
-* **[Gene Set GO Enrichment](Tutorial Gene Set GO Enrichment)**
-* **[Network Enrichment](Tutorial Network Enrichment)**
-* **[Gene Set Network Enrichment](Tutorial Gene Set Network Enrichment)**
