@@ -34,7 +34,7 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 * **[Expression](wiki/Main areas: Expression)**. Under this section you will find the tools for *gene expression* analysis including *differential gene expression*, *predictors* and *class discovery*.  
 
-* **[Genomics](wiki/Main areas: Genomics)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs. 
+* **[[Genomics]]**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs. 
 
 * **[Cancer](wiki/Main areas: Cancer)**.  
 
