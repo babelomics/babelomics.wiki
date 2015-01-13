@@ -2,7 +2,7 @@
 
 **Babelomics** set of tools for *Single Nucleotide Polymorphisms (SNP)* analysis can be found in the **Genomic** button of the **Tools** drop down menu. 
 
-This tool allows the study of *SNPs* applying microarray technology, and through **two** different _analysis_ : Association Analysis based on SNPs and Genotype Stratification.  
+This tool allows the study of *SNPs* applying microarray technology, and through **two** different _analysis_: Association Analysis based on SNPs and Genotype Stratification.  
 
 
 
