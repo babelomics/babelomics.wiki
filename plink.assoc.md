@@ -14,20 +14,6 @@ The *plink.assoc* file contains the fields:
 
 *Example*: 
 
-|   | safd |          |   |   |
-|---|------|----------|---|---|
-|   |      | asdfasdf |   |   |
-|   |      |          |   |   |
-|   |      |          |   |   |
-
-
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
-
-
 
 | CHR |        SNP |        BP  | A1 |    F_A  |    F_U  | A2  |      CHISQ  |      P     |     OR    |
 |-----|:-----------|:-----------|:---|:--------|:--------|:----|:------------|:-----------|:---------:|
