@@ -10,6 +10,8 @@ We use *complete linkage agglomerative clustering*, based on pairwise identity-b
 ## B. Input form
 
 ### Data
+#### Data
+
 
 The data we need to work out with should be in a **compressed** archive containing two (a *ped* and a *map*) files. 
 **Babelomics** can read **.zip**, **.gz** and **.tar.gz** files but needs to be able to uncompressed data _without finding any folder structure_. 
