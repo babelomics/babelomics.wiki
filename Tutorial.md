@@ -16,7 +16,7 @@ Such infinite library would contain any possible book, but also infinite non-sen
 
 
 * **[Processing](Tutorial Processing)**
-* **[Processing](Tutorial Processing)**
+* **[Expression](Tutorial Expression)**
 * **[Genomics](Tutorial Genomics)**
 * **[Cancer](Tutorial Cancer)**
 * **[Functional](Tutorial Functional)**
@@ -24,16 +24,6 @@ Such infinite library would contain any possible book, but also infinite non-sen
 
 
 
-# Expression
-**Array**:
- * **[Differential Expression](Tutorial Differential Expression for arrays)**
-
-**RNA-Seq**:
- * **[Differential Expression](Tutorial Differential Expression for RNA-Seq)**
-
-**Others**:
- * **[Clustering](Tutorial Clustering)**
- * **[Predictors](Tutorial Predictors)**
 
 # Genomics
 **Array**:
