@@ -1,6 +1,6 @@
 ## Array
-****
-***
+
+
 
 
 **Babelomics** set of tools for *Single Nucleotide Polymorphisms (SNP)* analysis can be found in the **Genomic** button of the **Tools** drop down menu. 
