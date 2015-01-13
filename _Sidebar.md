@@ -6,7 +6,7 @@
 * **[[Data types]]**
 
 
-**Tutorials**
+**Tutorial**
 * **[[Processing]]**
 * **[[Expression]]**
 * **[[Genomics]]**
