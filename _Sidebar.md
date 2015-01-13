@@ -1,5 +1,5 @@
 **General** 
-* **[[Home]]
+* **[[Home]]**
 * **[Home](wiki/home)**
 * **[Upload data](Web usage: upload data)**
 * **[Getting started](Web usage: getting started)**
