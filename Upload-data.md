@@ -1,4 +1,4 @@
-## Upload data documentation
+## Upload data
 
 You should use this form to upload any datafile you want to analyze using Babelomics.
 
