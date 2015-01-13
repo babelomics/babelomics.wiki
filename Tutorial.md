@@ -15,13 +15,14 @@ _"The universe (which others call the Library) is composed of an indefinite and 
 Such infinite library would contain any possible book, but also infinite non-sense combinations of letters. Finding the real books among the pile of meaningless texts is an excellent metaphor of the challenge that constitutes the extraction information out of the flood of data in the post-genomic era. **Babelomics** offers different procedures to manage, analyze and interpret genomic data within the proper statistical frame.
 
 
+* **[Processing](Tutorial Processing)**
+* **[Processing](Tutorial Processing)**
+* **[Genomics](Tutorial Genomics)**
+* **[Cancer](Tutorial Cancer)**
+* **[Functional](Tutorial Functional)**
 
-# Processing
-* **[Edit](Tutorial Editing data)**
-* **[Microarray-One channel](Tutorial Microarray_One channel)**
-* **[Microarray-Two channel](Tutorial Microarray_Two channel)**
-* **[RNA-Seq](Tutorial RNA_Seq)**
-* **[Data matrix](Tutorial Preprocessing data matrix)**
+
+
 
 # Expression
 **Array**:
