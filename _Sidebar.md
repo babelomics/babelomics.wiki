@@ -1,6 +1,6 @@
 **General** 
 
-* **[Home](home)**
+* **[Home](wiki/home)**
 * **[Upload data](Web usage: upload data)**
 * **[Getting started](Web usage: getting started)**
 * **[How to edit your dataset](Web usage: how to edit your dataset)**
