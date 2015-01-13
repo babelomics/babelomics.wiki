@@ -1,7 +1,6 @@
 **General** 
 
-Home
-
+**[Home](wiki/home)**
 
 
 
