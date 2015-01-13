@@ -6,6 +6,10 @@
 * **[How to edit your dataset](wiki/Web usage: how to edit your dataset)**
 * **[Data types](wiki/Web usage: data types)**
 
-**Tutorials**
 
-* **[Processing](wiki/Main areas: Processing)**
+**Tutorials**
+* **[Processing](Tutorial Processing)**
+* **[Processing](Tutorial Processing)**
+* **[Genomics](Tutorial Genomics)**
+* **[Cancer](Tutorial Cancer)**
+* **[Functional](Tutorial Functional)**
