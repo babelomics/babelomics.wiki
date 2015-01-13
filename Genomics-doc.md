@@ -8,7 +8,7 @@ Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs.
 This tool allows the study of *SNPs* applying microarray technology, and through **two** different analysis: Association Analysis based on SNPs and Genotype Stratification.
 
 
-### Association Analysis
+#### Association Analysis
 
 The purpose of this set of tests is to study association between genetic markers and phenotype or traits.
 
@@ -20,7 +20,7 @@ The statistical determination of how associated the genotype and phenotype are, 
 * **[Detailed information](Association Analysis doc)**
 
 
-### Stratification
+#### Stratification
 
 Another study that one can handle with our tools is a simple but potentially powerful approach to population stratification.
 
@@ -34,4 +34,4 @@ Another study that one can handle with our tools is a simple but potentially pow
 
 ## Variation
 
-### Burden test
+#### Burden test
