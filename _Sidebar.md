@@ -1,10 +1,10 @@
 **General** 
 
 * **[Home](home)**
-* **[Upload data](wiki/Web usage: upload data)**
-* **[Getting started](wiki/Web usage: getting started)**
-* **[How to edit your dataset](wiki/Web usage: how to edit your dataset)**
-* **[Data types](wiki/Web usage: data types)**
+* **[Upload data](Web usage: upload data)**
+* **[Getting started](Web usage: getting started)**
+* **[How to edit your dataset](Web usage: how to edit your dataset)**
+* **[Data types](Web usage: data types)**
 
 
 **Tutorials**
