@@ -1,14 +1,14 @@
 **General** 
 * **[[Home]]**
-* **[Upload data](Web usage: upload data)**
-* **[Getting started](Web usage: getting started)**
-* **[How to edit your dataset](Web usage: how to edit your dataset)**
-* **[Data types](Web usage: data types)**
+* **[[Upload data]]**
+* **[[Getting started]]**
+* **[[How to edit your dataset]]**
+* **[[Data types]]
 
 
 **Tutorials**
-* **[Processing](Tutorial Processing)**
-* **[Expression](Tutorial Expression)**
-* **[Genomics](Tutorial Genomics)**
-* **[Cancer](Tutorial Cancer)**
-* **[Functional](Tutorial Functional)**
+* **[[Processing]]**
+* **[[Expression]]**
+* **[[Genomics]]**
+* **[[Cancer]]**
+* **[[Functional]]**
