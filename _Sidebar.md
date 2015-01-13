@@ -3,7 +3,7 @@
 * **[[Upload data]]**
 * **[[Getting started]]**
 * **[[How to edit your dataset]]**
-* **[[Data types]]
+* **[[Data types]]**
 
 
 **Tutorials**
