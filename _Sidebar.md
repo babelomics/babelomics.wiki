@@ -9,7 +9,7 @@
 
 **Tutorials**
 * **[Processing](Tutorial Processing)**
-* **[Processing](Tutorial Processing)**
+* **[Expression](Tutorial Expression)**
 * **[Genomics](Tutorial Genomics)**
 * **[Cancer](Tutorial Cancer)**
 * **[Functional](Tutorial Functional)**
