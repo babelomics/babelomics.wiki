@@ -1,4 +1,4 @@
-# Genomic documentation
+## Array
 
 h2. Genotype analysis:
 
@@ -20,6 +20,7 @@ Another study that one can handle with our tools is a simple but potentially pow
 *[[SNP_stratification_methods|Methods]]* - *[[SNP_stratification_input|Input form]]* - *[[SNP_stratification_output|Output results]]*
 
 
----
-
 (  * taken from PLINK documentation in [[http://pngu.mgh.harvard.edu/~purcell/plink/]] )
+
+
+## Variation
