@@ -39,7 +39,7 @@ Here you can load small datasets from our server. You can use them to run exampl
 #### Data
 
 The data we need to work out with should be in a **compressed** archive containing two (a *ped* and a *map*) files. PED and MAP files are plain text files; PED files contain genotype information (one person per row) and MAP files contain information on the name and position of the markers in the PED file. 
-[[Babelomics]] can read **.zip**, **.gz** and **.tar.gz** files but needs to be able to uncompressed data _without finding any folder structure_. 
+**Babelomics** can read **.zip**, **.gz** and **.tar.gz** files but needs to be able to uncompressed data _without finding any folder structure_. 
   
 There are two ways to choose data, one selecting from the *browse server* where one should have previously uploaded data, or secondly, directly uploading data clicking on the *Upload [genotype]* label and then selecting the data from its computer.
 
