@@ -37,6 +37,8 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 * **[Genomics](wiki/Main areas: Genomics)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs. 
 
+* **[Cancer](wiki/Main areas: Cancer)**.  
+
 * **[Functional](wiki/Main areas: Functional)**.  Many options for the functional interpretation of the genomic data previously analyzed in the above sections. 
 
 
