@@ -1,6 +1,6 @@
 ## Array
 
-"Babelomics":http://babelomics4.bioinfo.cipf.es set of tools for *Single Nucleotide Polymorphisms (SNP)* analysis can be found in the **Genomic** button of the **Tools** drop down menu. 
+**Babelomics** set of tools for *Single Nucleotide Polymorphisms (SNP)* analysis can be found in the **Genomic** button of the **Tools** drop down menu. 
 
 This tool allows the study of *SNPs* applying microarray technology, and through **two** different _analysis_ : Association Analysis based on SNPs and Genotype Stratification.
 
