@@ -64,4 +64,4 @@ Here you can set a _name_ and a _description_ for the analysis you are running. 
 Once all options are set you can run the job. You may get some **error** message if some parameters are not properly set. If you do, just check the options you have chosen.
 
 
-## C. Output form
+## C. Output results
