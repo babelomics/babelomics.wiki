@@ -10,7 +10,7 @@
 3. Other analysis that can be done is to explore **gene expression related to a survival time**.
 
 
-* **[Detailed information](Differential Expression for arrays)**
+* **[More information](Differential Expression for arrays)**
 
 
 ### Clustering
@@ -19,11 +19,11 @@ There are two classes of problems extensively addressed in the genomic data fiel
 Typical examples of unsupervised problems would be the definition of the molecular variability of a population of bacteria, or finding the groups of co-expressing genes. In none of these cases we know beforehand if we are going to find one unique group of homogeneous individuals or many groups, and we do not have an idea of how many individuals per group we are going to find (in case of discovering groups). This type of problems are known as **unsupervised or class discovery** problems.
 
 
-* **[Detailed information](Clustering)**
+* **[More information](Clustering)**
 
 
 ### Predictors
-* **[Detailed information](Predictors)**
+* **[More information](Predictors)**
 
 
 
@@ -45,16 +45,16 @@ However, **Babelomics**' pipeline allows us to include a normalization step to n
 
  
 
-* **[Detailed information](Differential Expression for RNA-Seq)**
+* **[More information](Differential Expression for RNA-Seq)**
 
 
 
 ### Clustering
-* **[Detailed information](Clustering)**
+* **[More information](Clustering)**
 
 
 ### Predictors
-* **[Detailed information](Predictors)**
+* **[More information](Predictors)**
 
 
 # References
