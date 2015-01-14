@@ -1,4 +1,11 @@
-# RNA-Seq
+##Edit
+
+
+##Microarray - One Channel
+
+##Microarray - Two Channels
+
+## RNA-Seq
 
 ***
 
@@ -39,3 +46,6 @@ PMCID: PMC2864565.
 * Mortazavi A, Williams BA, McCue K, Schaeffer L, Wold B. Mapping and
 quantifying mammalian transcriptomes by RNA-Seq. Nat Methods. 2008
 Jul;5(7):621-8. doi: 10.1038/nmeth.1226. Epub 2008 May 30. PubMed PMID: 18516045.
+
+
+##Data Matrix
