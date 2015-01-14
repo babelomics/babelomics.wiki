@@ -43,9 +43,9 @@ Before any meaningful analysis can be done using your genomic data, they will ne
 
 
 
-### References
 
-***
+## References
+
 
 * Robinson MD, Oshlack A. A scaling normalization method for differential
 expression analysis of RNA-seq data. Genome Biol. 2010;11(3):R25. doi:
