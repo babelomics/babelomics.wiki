@@ -8,12 +8,11 @@ Causes of non biological variation in microarray measurements include, of course
 
 The **goal** of normalization is to adjust for the effects that are due to variations in the technology rather than the biology.
 
-## RNA-Seq
 
-***
+* **[Detailed information](Preprocessing for microarrays)**
 
 
-### Normalization
+## RNA-Seq Normalization
 
 Once the counts data matrix has been created, and before addressing any further analysis, a normalization process may be necessary. For normalization of RNA-Seq data destined to differential expression, please see the section of Differential Expression for RNA-Seq in [Main areas: Expression](https://github.com/babelomics/babelomics/wiki/Main-areas:-Expression). 
 
@@ -37,7 +36,8 @@ Depending on the biases present in our data, a normalization method or other sho
 
 
 
-### References
+
+## References
 
 ***
 
