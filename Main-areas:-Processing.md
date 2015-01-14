@@ -9,7 +9,7 @@ Causes of non biological variation in microarray measurements include, of course
 The **goal** of normalization is to adjust for the effects that are due to variations in the technology rather than the biology.
 
 
-* **[Detailed information](Preprocessing for microarrays)**
+* **[More information](Preprocessing for microarrays)**
 
 
 ## RNA-Seq Normalization
@@ -32,12 +32,18 @@ Depending on the biases present in our data, a normalization method or other sho
 **Babelomics** also allows us to run automatically the normalization method which is best fitted for our particular data. 
 
 
-* **[Detailed information](Preprocessing for RNA-Seq)**
+* **[More information](Preprocessing for RNA-Seq)**
 
 
 
 
-## References
+
+##Data Matrix
+Before any meaningful analysis can be done using your genomic data, they will need to go under a thorough cleaning process. Data normalization is the paradigm of such data reshaping processes, but not the only one. Mathematical transformations of your data like taking logarithms, missing data imputation or gene ID conversion are among them. In general the purpose of this step is to reshape your data into a distribution which will be suitable in further steps of the analysis. Babelomics preprocessing tools allow you doing such data transformations.
+
+
+
+### References
 
 ***
 
@@ -50,6 +56,3 @@ PMCID: PMC2864565.
 quantifying mammalian transcriptomes by RNA-Seq. Nat Methods. 2008
 Jul;5(7):621-8. doi: 10.1038/nmeth.1226. Epub 2008 May 30. PubMed PMID: 18516045.
 
-
-##Data Matrix
-Before any meaningful analysis can be done using your genomic data, they will need to go under a thorough cleaning process. Data normalization is the paradigm of such data reshaping processes, but not the only one. Mathematical transformations of your data like taking logarithms, missing data imputation or gene ID conversion are among them. In general the purpose of this step is to reshape your data into a distribution which will be suitable in further steps of the analysis. Babelomics preprocessing tools allow you doing such data transformations.
