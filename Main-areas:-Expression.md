@@ -1,4 +1,4 @@
-# Arrays
+## Arrays
 
 ### Differential Expression
 **Babelomics**' set of tools for differential gene expression analysis allows us to adress **three** different _experimental contexts_ :
@@ -27,7 +27,7 @@ Typical examples of unsupervised problems would be the definition of the molecul
 
 
 
-# RNA-Seq
+## RNA-Seq
 
 
 ### Differential Expression
@@ -57,9 +57,8 @@ However, **Babelomics**' pipeline allows us to include a normalization step to n
 * **[More information](Predictors)**
 
 
-# References
+## References
 
-***
 
 * Bolstad B, Probe Level Quantile Normalization of High Density Oligonucleotide Array Data. Unpublished manuscript. 2001. http://bmbolstad.com/stuff/qnorm.pdf
 
