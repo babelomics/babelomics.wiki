@@ -1,4 +1,4 @@
-## Methods
+## A. Methods
 
 ### Gene set enrichment analysis
 
@@ -22,13 +22,13 @@ Gene set GO enrichment will work as follows:
 * The second step involves the **study of the distribution of functional terms in different partitions of this list**. Using a fisher exact test to compare such partitions, FatiScan extracts significantly under- and over-represented functional terms in a set of genes.
 * Finally, **a table with the significant terms** obtained upon the application of the test can be used to detect significant asymmetrical distributions of genes, responsible for diverse biological processes, across the list.
 
-# Input form
+## B. Input form
 
-## Online examples
+#### Online examples
 
 Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data.
 
-## Select your data
+#### Select your data
 
 In this section of the form you can select the data you want to analyze. Only data which are **tagged** as **Ranked ID** list can be analyzed in Babelomics Gene Set Analysis Tools.
 
@@ -36,7 +36,7 @@ Generally you will perform a Gene Set Analysis over some data you will have crea
 
 Otherwise, you may uploaded any **Ranked ID** list you want using the Upload Menu in Babelomics or you can follow the link "Or go to Upload Data form" and it will take you to the Upload Menu.
 
-## Options
+#### Options
 
 Select the test you want to use:
 
@@ -55,12 +55,13 @@ After selecting the **organism** you are studying, you will be able to choose am
 
 All databases can be filtered before the analysis following the **options** link.
 
-## Job
+#### Job
 
 Here you can set a _name_ and a _description_ for the analysis you are running. To set the **name** is **mandatory** but you can leave the description empty if you do not want to use it.
 
-## Run
+#### Run
 
 Once all options are set you can run the job. You may get some **error** message if some parameters are not properly set. If you do, just check the options you have chosen.
 
-# Output results
+
+## C. Output form
