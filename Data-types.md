@@ -1,5 +1,5 @@
 
-**Babelomics** has internally defined data types. Each file you upload to **Babelomics** or you generate using the software is tagged with one or more reserved words identifying such //data types//.
+**Babelomics** has internally defined data types. Each file you upload to **Babelomics** or you generate using the software is tagged with one or more reserved words identifying such *data types*.
 
 Data types are useful to avoid computation mistakes and also to help you doing a meaningful analysis. 
 
