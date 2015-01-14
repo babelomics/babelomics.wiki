@@ -41,7 +41,7 @@ Typical examples of unsupervised problems would be the definition of the molecul
 * **[More information](Clustering)**
 
 
-## C. Predictors
+## C. Class prediction
 * **[More information](Predictors)**
 
 
