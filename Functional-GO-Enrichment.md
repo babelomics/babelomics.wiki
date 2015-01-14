@@ -1,4 +1,4 @@
-## Methods
+## A. Methods
 
 ### Single enrichment analysis
 
@@ -23,15 +23,15 @@ The GO Enrichment method (Al-Shahrour et al., 2004) was the first proposal for f
 * Al-Shahrour, F., Minguez, P., Vaquerizas, J.M., Conde, L. & Dopazo, J. (2005). BABELOMICS: a suite of web-tools for functional annotation and analysis of group of genes in high-throughput experiments. Nucleic Acids Research, 33 (Web Server issue): W460-W464
 * Al-Shahrour, F., Díaz-Uriarte, R. & Dopazo, J. (2004). FatiGO: a web tool for finding significant associations of Gene Ontology terms with groups of genes. Bioinformatics 20: 578-580
 
-## Input form
+## B. Input form
 
-### Online examples
+#### Online examples
 
 Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data.
 
 * Example1: **motor _vs_ apoptosis** The two lists contain genes associated to motor and apoptosis processes. With this analysis we can compare the terms enriched in each list and see that the significant terms are clearly associated to their appropriate list.
 
-### Define your comparison
+#### Define your comparison
 
 GO Enrichment offers three modes to define your comparison:
 
@@ -39,7 +39,7 @@ GO Enrichment offers three modes to define your comparison:
 - **Id List _vs_ Rest of genome**: computing functional enrichment analysis of a list of identifiers respect against the rest of the genome.
 - **Id List _vs_ Rest of ids** contained in your annotations (complementary list): computing functional enrichment analysis of a list of identifiers against the complementary list of identifiers obtained from the annotation uploaded by the user in the _databases_ section.
 
-### Select your data
+#### Select your data
 
 Here you can select the dataset you want to analyse by single enrichment. You should have uploaded it previously using the Upload Menu in Babelomics and tagged it with the **idlist** data type.
 
@@ -112,11 +112,6 @@ GO Enrichment gives the possibility of checking and removing duplicates existenc
 
        Filter the database by one or more keywords, with the possibility of and and or boolean parameters. Only GO terms with a matching description to your criteria will be tested. Add children of selected terms: the GO terms selected and its children are tested.
 
-  * **Reactome**: you can define a filter with the same parameters as described above in _GOSlim GOA_ section.
-  * **BioCarta** you can define a filter with the same parameters as described above in _GOSlim GOA_ section.
-  * **MicroRNA**: you can define a filter with the same parameters as described above in _GOSlim GOA_ section.
-  * **Jaspar TFBS**: you can define a filter with the same parameters as described above in _GOSlim GOA_ section.
-  * **ORegAnno**: you can define a filter with the same parameters as described above in _GOSlim GOA_ section.
   * **Your annotations**: this is an useful option for users working on species that our database does not support or that want to use their own annotation.
 
 #### Job
