@@ -128,7 +128,7 @@ Once all options are set you can run the job. You may get some **error** message
 
 See Output results section for details on the result data format and plots.
 
-## Output results
+## C. Output results
 
 ### Input data
 
