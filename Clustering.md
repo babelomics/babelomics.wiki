@@ -1,6 +1,5 @@
 ## Introduction
 
-![titulillo](images/clustgering.jpg)
 
 ![titulillo](images/clustering/clustering_figure2.jpg)
 
