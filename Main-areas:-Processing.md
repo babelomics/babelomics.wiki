@@ -31,13 +31,3 @@ Before any meaningful analysis can be done using your genomic data, they will ne
 
 ## References
 
-
-* Robinson MD, Oshlack A. A scaling normalization method for differential
-expression analysis of RNA-seq data. Genome Biol. 2010;11(3):R25. doi:
-10.1186/gb-2010-11-3-r25. Epub 2010 Mar 2. PubMed PMID: 20196867; PubMed Central 
-PMCID: PMC2864565.
-
-* Mortazavi A, Williams BA, McCue K, Schaeffer L, Wold B. Mapping and
-quantifying mammalian transcriptomes by RNA-Seq. Nat Methods. 2008
-Jul;5(7):621-8. doi: 10.1038/nmeth.1226. Epub 2008 May 30. PubMed PMID: 18516045.
-
