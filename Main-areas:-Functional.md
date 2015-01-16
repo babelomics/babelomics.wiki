@@ -28,3 +28,5 @@ You have obtained a ranked list of proteins or genes ordered from some particula
 The program also offers the option of defining seed genes. These seed genes are genes known to be associated with the phenotype of interest and therefore you want to analyse the network relationship between you ranked list and them.
 
 Moreover, the result is presented in a network viewer box. Different layouts are possible that implement different algorithms for distributing the net components in different ways. Furthermore, different backgrounds, including different cell views over which the network can be represented.
+
+## References
