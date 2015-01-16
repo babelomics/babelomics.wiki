@@ -31,4 +31,14 @@ Depending on the biases present in our data, a normalization method or other sho
 
 ***
 
+* Mortazavi A, Williams BA, McCue K, Schaeffer L, Wold B. Mapping and
+quantifying mammalian transcriptomes by RNA-Seq. Nat Methods. 2008
+Jul;5(7):621-8. doi: 10.1038/nmeth.1226. Epub 2008 May 30. PubMed PMID: 18516045.
+
+
+* Robinson MD, Oshlack A. A scaling normalization method for differential
+expression analysis of RNA-seq data. Genome Biol. 2010;11(3):R25. doi:
+10.1186/gb-2010-11-3-r25. Epub 2010 Mar 2. PubMed PMID: 20196867; PubMed Central 
+PMCID: PMC2864565.
+
 * Tarazona S, Garcia-Alcalde F, Dopazo J, Ferrer A and Conesa A (2011). “Differential expression in RNA-seq: a matter of depth.” Genome research, 21(12), pp. 4436.
