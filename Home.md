@@ -48,6 +48,8 @@ In the **[tutorial](wiki/Tutorial)** you will learn how to use Babelomics. Tutor
 * WEB forms: methods, inputs, outputs.
 * Worked examples and exercises.
 
+![titulillo](images/babelomics_pipeline.png)
+
 
 
 
