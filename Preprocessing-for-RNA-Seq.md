@@ -18,7 +18,7 @@ Depending on the biases present in our data, a normalization method or other sho
 **Babelomics** also allows us to run automatically the normalization method which is best fitted for our particular data. 
 
 
-## Automatic optimal method
+### Automatic optimal method
 
 **Babelomics** allows us to compute automatically the normalization method which best fits our particular data. To determine the optimal method the following procedure is applied.
 
