@@ -64,3 +64,5 @@ The user's input parameters and the lists of genes as files.
 #### Summary
 
 * **Number of annotated genes per DB**: a two-column table showing the number of genes annotated to each database in your list.
+
+#### Significant results
