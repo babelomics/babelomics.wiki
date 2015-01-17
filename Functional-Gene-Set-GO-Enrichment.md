@@ -56,3 +56,11 @@ Once all options are set you can run the job. You may get some **error** message
 
 
 ## C. Output results
+
+#### Input data
+
+The user's input parameters and the lists of genes as files.
+
+#### Summary
+
+* **Number of annotated genes per DB**: a two-column table showing the number of genes annotated to each database in your list.
