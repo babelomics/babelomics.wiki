@@ -19,7 +19,7 @@ We propose the use of such procedure to scan ordered lists of genes and understa
 Gene set GO enrichment will work as follows:
 
 * Firstly **a list of genes is ordered using experimental information** on their differential expression, according to the phenotype studied in the experiment, or to other type of value (e.g. large-scale genotyping, evolutionary analysis, etc.). For example, genes can be ordered on the basis of their differential expression among two experimental conditions (e.g. pre and post drug administration, healthy versus diseased samples, etc.).
-* The second step involves the **study of the distribution of functional terms in different partitions of this list**. Using a fisher exact test to compare such partitions, FatiScan extracts significantly under- and over-represented functional terms in a set of genes.
+* The second step involves the **use of a logistic model to find association of each functional block with the high or low values of the ranked list**.
 * Finally, **a table with the significant terms** obtained upon the application of the test can be used to detect significant asymmetrical distributions of genes, responsible for diverse biological processes, across the list.
 
 ## B. Input form
@@ -37,17 +37,6 @@ Generally you will perform a Gene Set Analysis over some data you will have crea
 Otherwise, you may uploaded any **Ranked ID** list you want using the Upload Menu in Babelomics or you can follow the link "Or go to Upload Data form" and it will take you to the Upload Menu.
 
 Gene Set GO Enrichment gives the possibility of checking and removing duplicates existence in the ranked list.
-
-#### Options
-
-Select the test you want to use:
-
-* **Logistic model**: used logistic models to find association of each functional bloc with the high or low values of the ranked list.
-* **Segmentation test**: the classical Babelomics partitioning test. Uses a Fisher exact test over a collection of partitions of the ranked list of genes.
-
-See METHODS section for details on the algorithms.
-
-See RESULTS section for details on the result data format.
 
 ## Databases
 
@@ -67,4 +56,3 @@ Once all options are set you can run the job. You may get some **error** message
 
 
 ## C. Output results
-
