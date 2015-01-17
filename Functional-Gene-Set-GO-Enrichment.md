@@ -36,6 +36,8 @@ Generally you will perform a Gene Set Analysis over some data you will have crea
 
 Otherwise, you may uploaded any **Ranked ID** list you want using the Upload Menu in Babelomics or you can follow the link "Or go to Upload Data form" and it will take you to the Upload Menu.
 
+Gene Set GO Enrichment gives the possibility of checking and removing duplicates existence in the ranked list.
+
 #### Options
 
 Select the test you want to use:
@@ -65,3 +67,4 @@ Once all options are set you can run the job. You may get some **error** message
 
 
 ## C. Output results
+
