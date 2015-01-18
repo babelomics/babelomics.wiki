@@ -73,8 +73,8 @@ The user's input parameters and the lists of genes as files.
 
 * **Summary of significant terms**: a seven-column table showing the significant terms encountered after the functional analysis. The table can be sorted up and down by clicking in the column headings. In the bottom left part you have the total number of significant terms. In the bottom right part of the table the user can move from the various pages that the table has been broken down.
   - **Term** term name or identifier.
-  - **Term size**
-  - **Term size (in genome)**
+  - **Term size**  number of genes in each particular list.
+  - **Term size (in genome)** number of genes in the genome.
   - **Annotated genes** genes annotated to the functional term in each list. 
   - **Converged ids**
   - **lor**
@@ -83,5 +83,7 @@ The user's input parameters and the lists of genes as files.
 #### All results
 
 #### Annotation files
+
+A list of downloadable files containing the gene-functional term correspondence. If a gene is annotated to several labels, each of the annotations is listed in a separate line. If the list of genes submitted (List 1-above the partition point or List 2-below the partition point) contains genes annotated in each particular database an icon to download the file is shown, a text of No references found otherwise. These lists can be used as an input annotation file in the Gene Set GO enrichment Your Annotations mode.
 
 #### Other actions
