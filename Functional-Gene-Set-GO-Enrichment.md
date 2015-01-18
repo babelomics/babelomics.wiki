@@ -66,3 +66,9 @@ The user's input parameters and the lists of genes as files.
 * **Number of annotated genes per DB**: a two-column table showing the number of genes annotated to each database in your list.
 
 #### Significant results
+
+* **Number of significant terms per DB**: a three-column table showing the number of significant terms encountered after the functional analysis.
+  - **Index** number assigned to the database. Use this number as a reference to observe the results of the following Summary of significant terms table.
+  - **DB** the name of the database analysed. Only the databases with at least one gene annotated in one of the lists (above and below partition point) are analysed by FatiScan.
+  - **Total number of significant terms**. Highlighted in red if the test had positive results.
+  - Send to GOGraphViewer resend the significant terms to the GOGraphViewer tool to visualize the terms in the correspondent sub-ontology tree. The significant terms are shown as octagons.
