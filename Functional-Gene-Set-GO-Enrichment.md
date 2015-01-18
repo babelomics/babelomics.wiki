@@ -74,13 +74,15 @@ The user's input parameters and the lists of genes as files.
 * **Summary of significant terms**: a seven-column table showing the significant terms encountered after the functional analysis. The table can be sorted up and down by clicking in the column headings. In the bottom left part you have the total number of significant terms. In the bottom right part of the table the user can move from the various pages that the table has been broken down.
   - **Term** term name or identifier.
   - **Term size**  number of genes in each particular list.
-  - **Term size (in genome)** number of genes in the genome.
+  - **Term size (in genome)** number of genes in the whole genome.
   - **Annotated genes** genes annotated to the functional term in each list. 
   - **Converged ids**
   - **lor**
   - **Adjusted p-value** adjusted p-value from the logistic regression.
 
 #### All results
+
+A downloadable individual text file for each database provides results for all terms, the file has the same structure than the significant results one.
 
 #### Annotation files
 
