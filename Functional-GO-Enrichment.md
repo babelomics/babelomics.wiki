@@ -178,5 +178,4 @@ A list of downloadable files containing the _identifier - functional term_ corre
 
 ### Other actions
 
-* **Open input form**: GO Enrichment opens the input form with the same parameters that the user used for this experiment before. It is a feature to permit the re-running of the same experiment but varying some of the parameters of the experiment.
 * **Change p-value**: the p-value used to determine when a functional term is significant or not is highlighted and can be modified to make it more astringent or liberal. The default p-value is 0.05 but the user can change it and GO Enrichment will show the significant results according to the new p-value.
