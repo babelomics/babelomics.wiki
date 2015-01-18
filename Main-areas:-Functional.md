@@ -15,7 +15,7 @@ This is the conventional enrichment test. GO Enrichment takes two lists of genes
 
 Gene set methods are much more sensitive than single enrichment methods in detecting gene sets (defined as sets of genes with a common annotation) with a collective behaviour in a genomic experiment. These methods very efficiently detect gene sets (annotations) that are consistently associated to high or low values in a ranked list of genes. 
 
-Here two methods have been implemented: a segmentation test and the logistic regression, which detects asymmetrical distributions of annotations within ranked lists of genes.
+Here a logistic regression method has been implemented, which detects asymmetrical distributions of annotations within ranked lists of genes.
 
 ### References
 
