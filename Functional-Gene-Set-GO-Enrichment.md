@@ -68,5 +68,5 @@ The user's input parameters and the lists of genes as files.
 #### Significant results
 
 * **Number of significant terms per DB**: a three-column table showing the number of significant terms encountered after the functional analysis.
-  - **DB** the name of the database analysed. Only the databases with at least one gene annotated in one of the lists (above and below partition point) are analysed by FatiScan.
+  - **DB** the name of the database analysed. Only the databases with at least one gene annotated in one of the lists (above and below partition point) are analysed.
   - **Total number of significant terms**. Highlighted in red if the test had positive results.
