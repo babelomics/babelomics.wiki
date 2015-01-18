@@ -75,7 +75,7 @@ The user's input parameters and the lists of genes as files.
   - **Term** term name or identifier.
   - **Term size**
   - **Term size (in genome)**
-  - **Annotated genes**
+  - **Annotated genes** genes annotated to the functional term in each list. 
   - **Converged ids**
   - **lor**
   - **Adjusted p-value** adjusted p-value from the logistic regression.
