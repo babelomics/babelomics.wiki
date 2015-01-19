@@ -12,12 +12,15 @@ The basic association test is for a disease trait and is based on **comparing al
 * **[Methods - Input form - Output results](Tutorial SNP Association Analysis)** 
 
 
-## References 
+#### References 
 * [[http://pngu.mgh.harvard.edu/~purcell/plink/]] PLINK documentation
 
 
 
 ## Variation
+
+#### References 
+
 
 
 
