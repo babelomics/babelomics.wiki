@@ -1,3 +1,16 @@
+## Clustering
+There are two classes of problems extensively addressed in the genomic data field: **supervised** and **unsupervised** problems.  We talk about **unsupervised** problems when we do not know beforehand (or it is not part of our hypothesis) the structure of classes that our data set has. 
+
+Typical examples of unsupervised problems would be the definition of the molecular variability of a population of bacteria, or finding the groups of co-expressing genes. In none of these cases we know beforehand if we are going to find one unique group of homogeneous individuals or many groups, and we do not have an idea of how many individuals per group we are going to find (in case of discovering groups). This type of problems are known as **unsupervised or class discovery** problems.
+
+
+* **[More information](Clustering)**
+
+
+## Class prediction
+* **[More information](Predictors)**
+
+
 ## Differential Expression
 
 #### Arrays
@@ -20,29 +33,11 @@ Differential expression for RNA-Seq in **Babelomics** is only available for comp
 
 **IMPORTANT:** In this pipeline the input data must be raw counts. Data should NOT be normalized.
 
-However, **Babelomics**' pipeline allows us to include a normalization step to normalize the data when necessary. Available normalization methods are:
-
-* **Trimmed Means of M values (TMM)** (*Robinson et al. 2010*): A correction factor of the depth library is computed for each gene, in order to correct the RNA composition bias. The implementation uses the `edgeR` package (*Robinson et al., 2009*).
-
-* **Quantiles** (*Bolstad 2001, Bolstad et al. 2003*): The method assumes that there is an underlying common distribution of intensities across all the samples, and forces the quantiles of each sample to have the same value. Therefore, all samples end up having a common distribution. 
-
+However, **Babelomics**' pipeline allows us to include a normalization step to normalize the data when necessary. 
 
 
 * **[More information](Differential Expression for RNA-Seq)**
 
-
-
-## Clustering
-There are two classes of problems extensively addressed in the genomic data field: **supervised** and **unsupervised** problems.  We talk about **unsupervised** problems when we do not know beforehand (or it is not part of our hypothesis) the structure of classes that our data set has. 
-
-Typical examples of unsupervised problems would be the definition of the molecular variability of a population of bacteria, or finding the groups of co-expressing genes. In none of these cases we know beforehand if we are going to find one unique group of homogeneous individuals or many groups, and we do not have an idea of how many individuals per group we are going to find (in case of discovering groups). This type of problems are known as **unsupervised or class discovery** problems.
-
-
-* **[More information](Clustering)**
-
-
-## Class prediction
-* **[More information](Predictors)**
 
 
 
