@@ -1,6 +1,6 @@
 ## Edit
 
-* **[Methods - Input form - Output results](Tutorial Edit)** 
+* **[Starting](Tutorial Edit)** 
 
 
 ## Microarray - One channel normalization
