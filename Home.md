@@ -39,15 +39,15 @@ Such infinite library would contain any possible book, but also infinite non-sen
 
 ## Main working areas
 
-* **[Processing](wiki/Main areas: Processing)**.You can find in this menu all tools for data preprocessing, including microarray *normalization*, *id* conversion and gene *annotation*. Some utilities for the most common visualization of genomic row and analyzed data. 
+* **[Processing](wiki/Main areas: Processing)**. You can find in this menu all tools for data preprocessing (transformations, missing value imputation, merging replicates...), microarray and RNA-seq *normalization*. From here you can edit variables for your uploaded data.
 
-* **[Expression](wiki/Main areas: Expression)**. Under this section you will find the tools for *gene expression* analysis including *differential gene expression*, *predictors* and *class discovery*.  
+* **[Expression](wiki/Main areas: Expression)**. Under this section you will find the tools for *gene expression* analysis including *differential gene expression* (RNA-Seq and microarrays data), *predictors* and *class discovery*.  
 
-* **[Genomics](wiki/Genomics doc)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs. 
+* **[Genomics](wiki/Genomics doc)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs.  Also there is an approach to evaluate rare variants in Association Studies.
 
 * **[Cancer](wiki/Main areas: Cancer)**.  
 
-* **[Functional](wiki/Main areas: Functional)**.  Many options for the functional interpretation of the genomic data previously analyzed in the above sections. 
+* **[Functional](wiki/Main areas: Functional)**.  Different options for the functional interpretation of the genomic data previously analyzed in the above sections. 
 
 
 ## Tutorial
