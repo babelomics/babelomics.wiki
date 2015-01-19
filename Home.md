@@ -4,14 +4,6 @@ Welcome to the **Babelomics** wiki!
 
 **Babelomics** has been extensively re-engineered and now it includes the use of web services and HMTL5 technology features, a new user interface with persistent sessions and a new extended database of gene identifiers. Babelomics is available at http://www.babelomics.org 
 
-In this release  **Babelomics** has integrated into a unique web application  many new features and improvements:
-* **Data input**: import and quality control for the most common RNA-Seq and microarray formats.
-* **Normalization and base calling**: for RNA-Seq data and the most common expression, tiling and SNP microarrays (Affymetrix and Agilent).
-* **Transcriptomics**: diverse analysis options that include well established as well as novel algorithms for normalization, gene selection, class prediction and clustering.
-* **Genomics**:  several approaches for association, TDT.
-* **Functional profiling**: functional enrichment and gene set enrichment analysis with functional terms (Gene Ontology, KEGG pathways, RECON pathways, etc.) and  protein-protein interaction analysis.
-* **Integrative analysis**: Different variables can be related to each other (e.g. gene expression to genomic copy number) and the results subjected to functional analysis.
-Homepage: http://babelomics.bioinfo.cipf.es
 
 ####**Some rationale about the name...**
 
