@@ -1,6 +1,7 @@
-## A. Input form
+#### INPUT
+Input data should be a raw counts matrix upload as the data type *expression data matrix*. See data types [here](Data Types).
 
-#### Online examples
+##### Online examples
 
 Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data.
 
