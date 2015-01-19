@@ -4,7 +4,9 @@ We present a tool for preprocessing microarray gene expression or SNP data. The 
 The normal preprocessing steps include: 
       
 ### 1. Scale Logarithmic transformations
-Microarray data is usually evaluated by looking at ratios. This can be the ratio between two conditions on the same array, or the ratio between the absolute values from single-dye experiments. By doing this, systematic errors of the spot are divided away. However, although ratios provide an intuitive measure of expression changes, they have the disadvantage of treating up and down regulated genes differently. Genes upregulated by a factor of 2 have an expression ratio of 2, whereas those downregulated by the same factor have and expression ratio of 0.5. This will result in a graph where the upregulated genes have a much wider range than the downregulated genes. The result of a log transformation is that positively skewed data is transformed into a more symmetrical data distribution around 0 (usually creating a normal division). This means that a graph is created where up- and downregulated genes are treated in similar fashion, both using a similar part of the graph.
+Microarray data is usually evaluated by looking at ratios. This can be the ratio between two conditions on the same array, or the ratio between the absolute values from single-dye experiments. By doing this, systematic errors of the spot are divided away. However, although ratios provide an intuitive measure of expression changes, they have the disadvantage of treating up and down regulated genes differently.
+
+Genes upregulated by a factor of 2 have an expression ratio of 2, whereas those downregulated by the same factor have and expression ratio of 0.5. This will result in a graph where the upregulated genes have a much wider range than the downregulated genes. The result of a log transformation is that positively skewed data is transformed into a more symmetrical data distribution around 0 (usually creating a normal division). This means that a graph is created where up- and downregulated genes are treated in similar fashion, both using a similar part of the graph.
 
 
 ### 2.  Replicate handling
