@@ -47,24 +47,9 @@ The pipeline uses the `limma` package (*Ritchie et al., 2015*) and includes the 
 ## References
 
 
-* Bolstad B, Probe Level Quantile Normalization of High Density Oligonucleotide Array Data. Unpublished manuscript. 2001. http://bmbolstad.com/stuff/qnorm.pdf
-
-* Bolstad BM, Irizarry RA, Astrand M, Speed TP. A comparison of normalization
-methods for high density oligonucleotide array data based on variance and bias.
-Bioinformatics. 2003 Jan 22;19(2):185-93. PubMed PMID: 12538238.
-
 * Law CW, Chen Y, Shi W, Smyth GK. voom: Precision weights unlock linear model
 analysis tools for RNA-seq read counts. Genome Biol. 2014 Feb 3;15(2):R29. doi:
 10.1186/gb-2014-15-2-r29. PubMed PMID: 24485249; PubMed Central PMCID:
 PMC4053721.
 
-* Mortazavi A, Williams BA, McCue K, Schaeffer L, Wold B. Mapping and
-quantifying mammalian transcriptomes by RNA-Seq. Nat Methods. 2008
-Jul;5(7):621-8. doi: 10.1038/nmeth.1226. Epub 2008 May 30. PubMed PMID: 18516045.
-
 * Ritchie ME, Phipson B, Wu D, Hu Y, Law CW, Shi W, and Smyth GK. limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Research. 2015; 43 (accepted 6 January 2015).
-
-* Robinson MD, McCarthy DJ, Smyth GK. edgeR: a Bioconductor package for
-differential expression analysis of digital gene expression data. Bioinformatics.
-2010 Jan 1;26(1):139-40. doi: 10.1093/bioinformatics/btp616. Epub 2009 Nov 11.
-PubMed PMID: 19910308; PubMed Central PMCID: PMC2796818.
