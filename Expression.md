@@ -39,7 +39,7 @@ The differential expression tool for RNA-Seq in **Babelomics** allows us to comp
 
 **INPUT** 
 
-Input data should be a raw counts matrix upload as the data type //expression data matrix//.
+Input data should be a raw counts matrix upload as the data type *expression data matrix*. See data types [here](Data Types).
 
 **STEPS**
 
@@ -47,7 +47,7 @@ Input data should be a raw counts matrix upload as the data type //expression da
 2. If desired, select normalization method. Available normalization methods can be reviewed [here](Differential Expression for RNA-Seq). We recommend to use a normalization method.
 3. Select multiple test-correction method. This is the method used by R to adjust the p-values.
 4. Select the value of the adjusted p-value. 
-5. Select the output folder. **Use a different folder for each job. **
+5. Select the output folder. **REMEMBER: Use a different folder for each job.**
 6. Choose job name and specify a description for the job if desired.
 7. Press Run button.
 
