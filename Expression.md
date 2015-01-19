@@ -37,7 +37,15 @@ When performing an experiment with different conditions, scientists are expectin
 
 The differential expression tool for RNA-Seq in **Babelomics** allows us to compare the expression of a genetic feature (gene, transcript, etc.) between two different cases. 
 
-The pipeline uses the `limma` package (*Ritchie et al., 2015*) and includes the application of the `voom` function (*Law et al., 2014*). This function prepares the raw count data to be treated with the `limma` differential expression functions by estimating the mean-variance relationship and computing appropriate weights for each observation.
+**IMPORTANT:** Input data must be raw counts. Data should NOT be normalized.
+
+1. Choose data set of **raw counts** among the data sets you have already upload to your personal user folder. 
+2. If desired, select normalization method. Available normalization methods can be reviewed [here](Differential Expression for RNA-Seq). We recommend to use a normalization method.
+3. Select multiple test-correction method. This is the method used by R to adjust the p-values.
+4. Select the value of the adjusted p-value. 
+5. Select the output folder. **REMEMBER:** Use a different folder for each job. 
+6. Choose job name and specify a description for the job if desired.
+7. Press Run button.
 
 * **[Methods - Input form - Output results](Tutorial Differential Expression for RNA-Seq)** 
 
