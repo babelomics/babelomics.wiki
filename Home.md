@@ -45,7 +45,7 @@ Such infinite library would contain any possible book, but also infinite non-sen
 
 * **[Genomics](wiki/Genomics doc)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs.  Also there is an approach to evaluate rare variants in Association Studies.
 
-* **[Cancer](wiki/Main areas: Cancer)**.  
+* **[Cancer](wiki/Main areas: Cancer)**.  Two different approaches to exploit the feature that mutations in cancer genes.  
 
 * **[Functional](wiki/Main areas: Functional)**.  Different options for the functional interpretation of the genomic data previously analyzed in the above sections. 
 
