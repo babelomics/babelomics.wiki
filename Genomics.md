@@ -9,7 +9,7 @@ This tool allows the study of *SNPs* applying microarray technology through  dif
 
 The purpose of this set of tests is to study association between genetic markers and phenotype or traits.
 
-* **[Methods - Input form - Output results](Tutorial SNP Association Analysis)** 
+* **[Starting](Tutorial SNP Association Analysis)** 
 
 
 #### References 
