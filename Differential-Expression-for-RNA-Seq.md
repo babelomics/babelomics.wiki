@@ -1,3 +1,8 @@
+
+**IMPORTANT:** In this pipeline the input data must be raw counts. Data should NOT be normalized.
+
+However, **Babelomics**' pipeline allows us to include a normalization step to normalize the data when necessary. 
+
 Available normalization methods are:
 
 * **Trimmed Means of M values (TMM)** (*Robinson et al. 2010*): A correction factor of the depth library is computed for each gene, in order to correct the RNA composition bias. The implementation uses the `edgeR` package (*Robinson et al., 2009*).
