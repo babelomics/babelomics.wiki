@@ -13,8 +13,12 @@ Typical examples of unsupervised problems would be the definition of the molecul
 
 ## Differential Expression
 
+When performing an experiment with different conditions, scientists are expecting to determine the changes occurring in the cells at the expression level of genes or transcripts. This is achieved by searching for differentially expressed genetic features, that is, features with levels of expression significantly different.
+
+**Babelomics** allows us to perform differential expression analyses for Microarray and RNA-Seq data. 
+
 #### Arrays
-**Babelomics**' set of tools for differential gene expression analysis allows us to adress **three** different _experimental contexts_ :
+**Babelomics**' set of tools for differential gene expression analysis for microarrays allows us to adress **three** different _experimental contexts_ :
  
 1. **You can find genes differentially expressed in one, between two or more than two classes.** 
 
@@ -29,11 +33,7 @@ Typical examples of unsupervised problems would be the definition of the molecul
 
 ####  RNA-Seq
 
-Differential expression for RNA-Seq in **Babelomics** is only available for comparing gene expression between two different cases. The pipeline uses the `limma` package (*Ritchie et al., 2015*) and includes the application of the `voom` function (*Law et al., 2014*). This function prepares the raw count data to be treated with the `limma` differential expression functions by estimating the mean-variance relationship and computing appropriate weights for each observation.
-
-**IMPORTANT:** In this pipeline the input data must be raw counts. Data should NOT be normalized.
-
-However, **Babelomics**' pipeline allows us to include a normalization step to normalize the data when necessary. 
+The differential expression tool for RNA-Seq in **Babelomics** allows us to compare the expression of a genetic feature (gene, transcript, etc.) between two different cases. The pipeline uses the `limma` package (*Ritchie et al., 2015*) and includes the application of the `voom` function (*Law et al., 2014*). This function prepares the raw count data to be treated with the `limma` differential expression functions by estimating the mean-variance relationship and computing appropriate weights for each observation.
 
 
 * **[More information](Differential Expression for RNA-Seq)**
