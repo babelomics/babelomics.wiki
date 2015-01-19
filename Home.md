@@ -26,7 +26,7 @@ Such infinite library would contain any possible book, but also infinite non-sen
 ## Web usage
 
 
-* **[[Upload]]**. This is the   *data entry point* to Babelomics. Also it is possible to upload data in any analysis from **Select your data** button. 
+* **[[Upload]]**. This is the   *data entry point* to Babelomics. Also it is possible to upload data in any analysis from *Select your data* button. 
 
 * **[[Getting started]]**. Learn in 5 minutes how to upload and analyze your data.
 
