@@ -9,6 +9,20 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
 Babelomics defines and uses different data type for internal usage and validation:
 
    * **Microarray raw data**
-   * **Expresion data matrix**
-   * **ID lists**
-   * **Newick format**
+   * **Data matrix**:
+     * Expression
+     * SNP
+   * **ID lists**:
+     * Gene
+     * Transcript
+     * Protein
+     * SNP   
+     * Functional terms
+     * Ranked
+   * **Annotation**: Gene vs anotation
+   * **Other**:
+     * Newick
+     * Interaction
+     * PED_MAPzipped
+     * PLINK association
+     * VCF 4.0 
