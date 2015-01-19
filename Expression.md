@@ -40,6 +40,7 @@ The differential expression tool for RNA-Seq in **Babelomics** allows us to comp
 **IMPORTANT:** Input data must be raw counts. Data should NOT be normalized.
 
 **STEPS**
+
 1. Choose data set of **raw counts** among the data sets you have already upload to your personal user folder. 
 2. If desired, select normalization method. Available normalization methods can be reviewed [here](Differential Expression for RNA-Seq). We recommend to use a normalization method.
 3. Select multiple test-correction method. This is the method used by R to adjust the p-values.
