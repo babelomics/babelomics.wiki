@@ -1,4 +1,4 @@
-## B. Input form
+## A. Input form
 
 #### Online examples
 
@@ -86,7 +86,7 @@ Once all options are set you can run the job. You may get some **error** message
 
 See Output results section for details on the result data format and plots.
 
-## C. Output results
+## B. Output results
 
 ### Input data
 
