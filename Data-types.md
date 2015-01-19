@@ -9,11 +9,11 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
 Babelomics defines and uses different data type for internal usage and validation:
 
    * **Microarray raw data**:
-     *One channel:
+     * One channel:
           * Affymetrix
           * Agilent
           * Genepix
-     *Two channels:
+     * Two channels:
           * Agilent
           * Genepix
    * **Data matrix**:
