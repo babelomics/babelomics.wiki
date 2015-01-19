@@ -7,6 +7,12 @@ Here you can load small datasets from our server. You can use them to run exampl
 
 * Example1: **motor _vs_ apoptosis** The two lists contain genes associated to motor and apoptosis processes. With this analysis we can compare the terms enriched in each list and see that the significant terms are clearly associated to their appropriate list.
 
+#### STEPS
+
+1.  Define your comparison
+2.  Select your data
+
+
 #### Define your comparison
 
 GO Enrichment offers three modes to define your comparison:
@@ -87,7 +93,13 @@ Once all options are set you can run the job. You may get some **error** message
 
 See Output results section for details on the result data format and plots.
 
-## B. Output results
+
+
+
+
+***
+
+#### OUTPUT
 
 ### Input data
 
