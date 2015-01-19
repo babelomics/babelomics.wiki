@@ -28,7 +28,7 @@ When performing an experiment with different conditions, scientists are expectin
 3. Other analysis that can be done is to explore **gene expression related to a survival time**.
 
 
-* **[Methods - Input form - Output results](Tutorial Differential Expression for arrays))** 
+* **[Methods - Input form - Output results](Tutorial Differential Expression for arrays)** 
 
 
 
@@ -39,7 +39,7 @@ The differential expression tool for RNA-Seq in **Babelomics** allows us to comp
 
 The pipeline uses the `limma` package (*Ritchie et al., 2015*) and includes the application of the `voom` function (*Law et al., 2014*). This function prepares the raw count data to be treated with the `limma` differential expression functions by estimating the mean-variance relationship and computing appropriate weights for each observation.
 
-* **[Methods - Input form - Output results](Tutorial Differential Expression for RNA-Seq))** 
+* **[Methods - Input form - Output results](Tutorial Differential Expression for RNA-Seq)** 
 
 
 
