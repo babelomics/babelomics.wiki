@@ -8,7 +8,14 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
 
 Babelomics defines and uses different data type for internal usage and validation:
 
-   * **Microarray raw data**
+   * **Microarray raw data**:
+     *One channel:
+          * Affymetrix
+          * Agilent
+          * Genepix
+     *Two channels:
+          * Agilent
+          * Genepix
    * **Data matrix**:
      * Expression
      * SNP
@@ -19,7 +26,8 @@ Babelomics defines and uses different data type for internal usage and validatio
      * SNP   
      * Functional terms
      * Ranked
-   * **Annotation**: Gene vs anotation
+   * **Annotation**:
+     * Gene vs anotation
    * **Other**:
      * Newick
      * Interaction
