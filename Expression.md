@@ -3,13 +3,13 @@ There are two classes of problems extensively addressed in the genomic data fiel
 
 Typical examples of unsupervised problems would be the definition of the molecular variability of a population of bacteria, or finding the groups of co-expressing genes. In none of these cases we know beforehand if we are going to find one unique group of homogeneous individuals or many groups, and we do not have an idea of how many individuals per group we are going to find (in case of discovering groups). This type of problems are known as **unsupervised or class discovery** problems.
 
-* **[Methods - Input form - Output results](Tutorial Clustering)** 
+* **[Starting](Tutorial Clustering)** 
 
 
 
 ## Class prediction
 
-* **[Methods - Input form - Output results](Tutorial Class prediction)** 
+* **[Starting](Tutorial Class prediction)** 
 
 
 ## Differential Expression
@@ -28,7 +28,7 @@ When performing an experiment with different conditions, scientists are expectin
 3. Other analysis that can be done is to explore **gene expression related to a survival time**.
 
 
-* **[Methods - Input form - Output results](Tutorial Differential Expression for arrays)** 
+* **[Starting](Tutorial Differential Expression for arrays)** 
 
 
 
