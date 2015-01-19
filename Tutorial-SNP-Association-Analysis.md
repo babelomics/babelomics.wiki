@@ -1,4 +1,4 @@
-## A. Methods
+
 
 
 ## B. Input form
