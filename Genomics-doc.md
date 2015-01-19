@@ -17,7 +17,7 @@ In general, the idea of population association studies is to identify patterns o
 The statistical determination of how associated the genotype and phenotype are, it can be analysed with different tests that we propose in this section, where the use of one test or other principally depends on the type of incoming data. 
 
 
-* **[Detailed information](Association Analysis doc)**
+* **[More information](Association Analysis doc)**
 
 
 
@@ -25,6 +25,7 @@ The statistical determination of how associated the genotype and phenotype are, 
 
 #### Burden test
 
+* **[More information](Burden test)**
 
 
 ## References
