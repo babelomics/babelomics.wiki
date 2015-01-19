@@ -3,12 +3,13 @@ There are two classes of problems extensively addressed in the genomic data fiel
 
 Typical examples of unsupervised problems would be the definition of the molecular variability of a population of bacteria, or finding the groups of co-expressing genes. In none of these cases we know beforehand if we are going to find one unique group of homogeneous individuals or many groups, and we do not have an idea of how many individuals per group we are going to find (in case of discovering groups). This type of problems are known as **unsupervised or class discovery** problems.
 
+* **[Methods - Input form - Output results](Tutorial Clustering)** 
 
-* **[More information](Clustering)**
 
 
 ## Class prediction
-* **[More information](Predictors)**
+
+* **[Methods - Input form - Output results](Tutorial Class prediction)** 
 
 
 ## Differential Expression
@@ -27,7 +28,8 @@ When performing an experiment with different conditions, scientists are expectin
 3. Other analysis that can be done is to explore **gene expression related to a survival time**.
 
 
-* **[More information](Differential Expression for arrays)**
+* **[Methods - Input form - Output results](Tutorial Differential Expression for arrays))** 
+
 
 
 
@@ -37,8 +39,8 @@ The differential expression tool for RNA-Seq in **Babelomics** allows us to comp
 
 The pipeline uses the `limma` package (*Ritchie et al., 2015*) and includes the application of the `voom` function (*Law et al., 2014*). This function prepares the raw count data to be treated with the `limma` differential expression functions by estimating the mean-variance relationship and computing appropriate weights for each observation.
 
+* **[Methods - Input form - Output results](Tutorial Differential Expression for RNA-Seq))** 
 
-* **[More information](Differential Expression for RNA-Seq)**
 
 
 
@@ -47,9 +49,3 @@ The pipeline uses the `limma` package (*Ritchie et al., 2015*) and includes the 
 ## References
 
 
-* Law CW, Chen Y, Shi W, Smyth GK. voom: Precision weights unlock linear model
-analysis tools for RNA-seq read counts. Genome Biol. 2014 Feb 3;15(2):R29. doi:
-10.1186/gb-2014-15-2-r29. PubMed PMID: 24485249; PubMed Central PMCID:
-PMC4053721.
-
-* Ritchie ME, Phipson B, Wu D, Hu Y, Law CW, Shi W, and Smyth GK. limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Research. 2015; 43 (accepted 6 January 2015).
