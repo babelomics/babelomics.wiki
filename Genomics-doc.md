@@ -10,7 +10,7 @@ This tool allows the study of *SNPs* applying microarray technology, and through
 
 #### Association Analysis
 
-The purpose of this set of tests is to study association between genetic markers and phenotype or traits.
+The basic association test is for a disease trait and is based on **comparing allele frequencies between cases and controls** (empirical p-values are available). Also implemented are the Chi-square case/control association test, Fisher's exact test, Linear, Logistic regression and TDT test (only for family-based analysis). As well some modifications are implemented as the SNP filtering on the basis of minor allele frequency.
 
 In general, the idea of population association studies is to identify patterns of polymorphisms that vary systematically between individuals with different disease states and could therefore represent the effects of risk-enhancing or protective alleles.
 
@@ -18,14 +18,6 @@ The statistical determination of how associated the genotype and phenotype are, 
 
 
 * **[Detailed information](Association Analysis doc)**
-
-
-#### Stratification
-
-Another study that one can handle with our tools is a simple but potentially powerful approach to population stratification.
-
-*Complete linkage agglomerative clustering* is applied, based on pairwise identity-by-state (IBS) distance. In addition, some modifications are taken into account in the clustering process: a significant pairwise population concordance test for whether two individuals belong to the same population (i.e. do not merge clusters that contain significantly different individuals) and also cluster size restrictions (i.e. such that, with a cluster size of 2, for example, the subsequent association test would implicitly match every case with its nearest control, as long as the case and control do not show evidence of belonging to different populations). * 
-
 
 
 
