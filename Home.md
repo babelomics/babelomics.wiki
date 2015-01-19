@@ -67,11 +67,7 @@ You can browse the most typical questions **[FAQ](wiki/FAQ)**.
 
 * **[Software and databases used](wiki/Software and databases used)**. Here you will find information about the software and databases that have been used for building Babelomics.
 
-* Web services: _Work in progress_
 
-* Command Line Interface (CLI): _Work in progress_
-
-* Developers: History of the Babelomics 5   **[Software Development Kit](wiki/SDK)**.
 
  
 
