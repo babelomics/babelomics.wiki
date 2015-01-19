@@ -28,6 +28,6 @@ We will use this test only for family-based association (eg. trios) testing for 
 
 
 
-### References 
+#### References 
 
 Spielman R.S., McGinnis R.E., Ewens W.J. (1993) "Transmission test for linkage disequilibrium: the insulin gene region and insulin-dependent diabetes mellitus (IDDM)". Am J Hum Genet. 1993 March; 52(3): 506–516. 
