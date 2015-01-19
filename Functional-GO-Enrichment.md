@@ -1,5 +1,5 @@
 #### INPUT
-Input data should be a raw counts matrix upload as the data type *expression data matrix*. See data types [here](Data Types).
+Input data should be a raw counts matrix upload as the data type *ID list*. See data types [here](Data Types).
 
 ##### Online examples
 
