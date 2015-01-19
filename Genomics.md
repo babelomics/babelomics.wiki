@@ -2,8 +2,7 @@
 
 **Babelomics** set of tools for *Single Nucleotide Polymorphisms (SNP)* analysis can be found in the **Genomic** button of the **Tools** drop down menu. 
 
-This tool allows the study of *SNPs* applying microarray technology, and through **two** different _analysis_: Association Analysis based on SNPs and Genotype Stratification.  
-
+This tool allows the study of *SNPs* applying microarray technology through  different approaches for *Association Analysis* based on SNPs.  
 
 
 #### Association Analysis
@@ -13,7 +12,8 @@ The basic association test is for a disease trait and is based on **comparing al
 * **[Methods - Input form - Output results](Tutorial SNP Association Analysis)** 
 
 
-
+## References 
+* [[http://pngu.mgh.harvard.edu/~purcell/plink/]] PLINK documentation
 
 
 
@@ -21,6 +21,5 @@ The basic association test is for a disease trait and is based on **comparing al
 
 
 
-## References 
-* [[http://pngu.mgh.harvard.edu/~purcell/plink/]] PLINK documentation
+
 
