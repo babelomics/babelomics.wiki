@@ -6,7 +6,7 @@
 You cannot use all data files within all **Babelomics** tools. Only certain data types can be selected from within each tool, those for which the tool or method has been devised for.
 
 
-**Babelomics** defines and uses different **format types** for internal usage and validation:
+**Babelomics** defines and uses different *format types* for internal usage and validation:
 
    * **Microarray raw data**:
      * One channel:
