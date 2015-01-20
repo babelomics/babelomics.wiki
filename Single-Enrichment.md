@@ -1,4 +1,4 @@
-#### INPUT
+#### INPUT 
 Input data should be a raw counts matrix upload as the data type *ID list*. See data types [here](Data Types).
 
 ##### Online examples
@@ -17,38 +17,16 @@ Example1: **motor _vs_ apoptosis** The two lists contain genes associated to mot
 7.  Press *Launch job* button.
 
 
+#### OUTPUT 
 
 
-
-
-#### Select your data
-
-
-
-### Options
-
-
-
-
-#### Job
-
-* **Job name**. Give a short name to your analysis job
-* **Job description**. You can use this section to document further the characteristics of this analysis
-
-Its aim is to help you identifying the analysis you are running and distinguishing between several analysis.
-To set the **name** is **mandatory** but you can leave the description empty if you do not want to use it.
-
-#### Run
-
-Once all options are set you can run the job. You may get some **error** message if some parameters are not properly set. If you do, just check the options you have chosen.
-
-See Output results section for details on the result data format and plots.
 
 
 
 
 
 ***
+
 
 #### OUTPUT
 
