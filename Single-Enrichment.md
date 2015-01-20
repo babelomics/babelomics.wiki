@@ -1,11 +1,11 @@
-#### INPUT
+#### INPUT 
 Input data should be a raw counts matrix upload as the data type *ID list*. See data types [here](Data Types).
 
 ##### Online examples
 
 Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data.
 
-* Example1: **motor _vs_ apoptosis** The two lists contain genes associated to motor and apoptosis processes. With this analysis we can compare the terms enriched in each list and see that the significant terms are clearly associated to their appropriate list.
+Example1: **motor _vs_ apoptosis** The two lists contain genes associated to motor and apoptosis processes. With this analysis we can compare the terms enriched in each list and see that the significant terms are clearly associated to their appropriate list.
 
 #### STEPS
 
@@ -13,73 +13,20 @@ Here you can load small datasets from our server. You can use them to run exampl
 2.  [Select your data] (Single Enrichment. Select your data)
 3.  [Choose options about Fisher test and removing duplicates](Single Enrichment. Options)
 4.  [Select databases](Single Enrichment. Databases)
-5.  Select the output folder. **REMEMBER: Use a different folder for each job.**
-6.  Choose job name and specify a description for the job if desired.
+5.  [Fill information job] (Single Enrichment. Fill information job)
 7.  Press *Launch job* button.
 
 
+#### OUTPUT 
 
 
-
-
-#### Select your data
-
-
-
-### Options
-
-
-
-#### Databases
-- **Organism**: select in a wide range of species your organism of interest.
-
-- **Databases**: databases available for the organism selected can be tested simultaneously and a specific filter option is provided for each one:
-
-  * **GO - biological process**:
-
-    **Filter terms by number of annotated ids in DB**.
-
-    Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. The filter can be applied in all the genome or in the user input ids.
-
-  * **GO - molecular function**: you can define a filter with the same parameters as described above in _GO -biological process_ section.
-
-  * **GO - cellular component**: you can define a filter with the same parameters as described above in _GO -biological process_ section.
-
-  * **GOSlim GOA**
-
-    **Filter terms by number of annotated ids in DB**.
-
-    Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. The filter can be applied in all the genome or in the user input ids.
-
-  * **Interpro** motifs: you can define a filter with the same parameters as described above in _GOSlim GOA_ section.
-
-  * **KEGG pathways**:
-
-     **Filter terms by number of annotated ids in DB.**
-
-       Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. The filter can be applied in all the genome or in the user input ids.
-
-  * **Your annotations**: this is an useful option for users working on species that our database does not support or that want to use their own annotation.
-
-#### Job
-
-* **Job name**. Give a short name to your analysis job
-* **Job description**. You can use this section to document further the characteristics of this analysis
-
-Its aim is to help you identifying the analysis you are running and distinguishing between several analysis.
-To set the **name** is **mandatory** but you can leave the description empty if you do not want to use it.
-
-#### Run
-
-Once all options are set you can run the job. You may get some **error** message if some parameters are not properly set. If you do, just check the options you have chosen.
-
-See Output results section for details on the result data format and plots.
 
 
 
 
 
 ***
+
 
 #### OUTPUT
 
