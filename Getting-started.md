@@ -1,1 +1,0 @@
-Depending on the kind of data, we suggest different analysis pipelines:
