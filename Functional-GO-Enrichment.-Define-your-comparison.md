@@ -4,4 +4,4 @@ GO Enrichment offers two modes to define your comparison:
 2. **Id List _vs_ Rest of genome**: computing functional enrichment analysis of a list of identifiers respect against the rest of the genome.
 
 
-* **[Go back](Functional GO Enrichment)** 
+**[GO BACK](Functional GO Enrichment)** 
