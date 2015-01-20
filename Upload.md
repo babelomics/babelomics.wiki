@@ -5,7 +5,7 @@ Follow the following steps to upload your data file to **Babelomics**.
 
 **1-** Select the *Upload* button in the upper bar of the **Babelomics** web. Your workspace folder will appear.
 
-[[images/data_upload/babelomics5_upload_bar.png|height=50px]]
+[[images/data_upload/babelomics5_upload_bar.png]]
 
 **2-** Select the folder in which you want to upload your data by navigating through your folders.
 
