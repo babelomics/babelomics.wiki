@@ -1,10 +1,10 @@
 **INPUT** 
 
-Input data should be a raw counts matrix upload as the data type *expression data matrix*. See data types [here](Data Types).
+Input data should be a raw counts matrix upload as the data type *expression data matrix*. See data types [here](Data Types). It should have been edited in the **Edit** tool to include a categorical attribute with two different cases.
 
 **STEPS**
 
-1. Choose data set of **raw counts** among the data sets you have already upload to your personal user folder. Data should NOT be normalized. 
+1. Choose data set of **raw counts** among the data sets you have already upload and edited to your personal user folder. Data should NOT be normalized, the file should have been edited. 
 2. If desired, select normalization method. Available normalization methods can be reviewed [here](Differential Expression for RNA-Seq). We recommend to use a normalization method.
 3. Select multiple test-correction method. This is the method used by R to adjust the p-values.
 4. Select the value of the adjusted p-value. 
