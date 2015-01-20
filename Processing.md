@@ -3,6 +3,11 @@
 * **[Input form - Steps - Output results](Tutorial Edit)** 
 
 
+## RNA-Seq Normalization
+
+
+
+
 ## Microarray - One channel normalization
 
 * **[Input form - Steps - Output results](Tutorial Microarray one channel normalization)** 
