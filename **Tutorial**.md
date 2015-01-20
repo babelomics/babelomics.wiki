@@ -3,7 +3,7 @@
 
 In this site you can find tutorials, worked examples, exercises, publications, news and much more information about **Babelomics**.
 
-## Overview
+## Overview and pipelines
 
 The general pipeline of **Babelomics** can be easily visualized in this graphic:
 
