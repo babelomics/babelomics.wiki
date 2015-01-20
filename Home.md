@@ -15,19 +15,6 @@ _"The universe (which others call the Library) is composed of an indefinite and 
 Such infinite library would contain any possible book, but also infinite non-sense combinations of letters. Finding the real books among the pile of meaningless texts is an excellent metaphor of the challenge that constitutes the extraction information out of the flood of data in the post-genomic era. **Babelomics** offers different procedures to manage, analyze and interpret genomic data within the proper statistical frame.
 
 
-## Web usage
-
-
-* **[[Upload]]**. This is the   *data entry point* to Babelomics. Also it is possible to upload data in any analysis from *Select your data* button. 
-
-* **[[Pipelines]]**. Check available **Babelomics** pipelines depending on your data type.
-
-* **[[How to edit your dataset]]**. This form will allow you to modify uploaded data. You can, for instance, add new rows or columns to your numerical matrices.
-
-* **[[Data types]]**. See all data types that Babelomics deals with; either as input data or as a result output.
-
-
-
 
 ## Main working areas
 
