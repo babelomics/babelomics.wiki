@@ -15,23 +15,14 @@ _"The universe (which others call the Library) is composed of an indefinite and 
 Such infinite library would contain any possible book, but also infinite non-sense combinations of letters. Finding the real books among the pile of meaningless texts is an excellent metaphor of the challenge that constitutes the extraction information out of the flood of data in the post-genomic era. **Babelomics** offers different procedures to manage, analyze and interpret genomic data within the proper statistical frame.
 
 
-## Web usage
-
-
-* **[[Upload]]**. This is the   *data entry point* to Babelomics. Also it is possible to upload data in any analysis from *Select your data* button. 
-
-* **[[Getting started]]**. Learn in 5 minutes how to upload and analyze your data.
-
-* **[[How to edit your dataset]]**. This form will allow you to modify uploaded data. You can, for instance, add new rows or columns to your numerical matrices.
-
-* **[[Data types]]**. See all data types that Babelomics deals with; either as input data or as a result output.
-
-
-
 
 ## Main working areas
 
-* **[Processing](wiki/Main areas: Processing)**. You can find in this menu all tools for data preprocessing (transformations, missing value imputation, merging replicates...), microarray and RNA-seq *normalization*. From here you can edit variables for your uploaded data.
+The general pipeline of the **Babelomics** main working areas can be easily visualized in this graphic:
+
+[[images/babelomics_pipeline.png|height=500px]]
+
+* **[Processing](wiki/Main areas. Processing)**. You can find in this menu all tools for data preprocessing (transformations, missing value imputation, merging replicates...), microarray and RNA-seq *normalization*. From here you can edit variables for your uploaded data.
 
 * **[Expression](wiki/Main areas: Expression)**. Under this section you will find the tools for *gene expression* analysis including *differential gene expression* (RNA-Seq and microarrays data), *predictors* and *class discovery*.  
 
@@ -48,10 +39,6 @@ In the **[tutorial](wiki/Tutorial)** you will learn how to use Babelomics. Tutor
 * Creating an account.
 * WEB forms: methods, inputs, outputs.
 * Worked examples and exercises.
-
-The general pipeline of **Babelomics** can be easily visualized in this graphic:
-
-[[images/babelomics_pipeline.png|height=500px]]
 
 
 

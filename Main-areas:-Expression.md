@@ -8,7 +8,10 @@ Typical examples of unsupervised problems would be the definition of the molecul
 
 
 ## Class prediction
-* **[More information](Predictors)**
+Supervised learning is the machine learning task of inferring a function from labeled training data. 
+This tool builds prediction rules and allows using them for further sample classification. An example:  we have two groups of samples relates to control and lung cancer people. We want to build a predictor based on the expression (or other response variable) and  classify new samples as control or lung cancer. 
+
+* **[More information](Class prediction)**
 
 
 ## Differential Expression

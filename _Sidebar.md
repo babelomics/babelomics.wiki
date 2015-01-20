@@ -1,14 +1,16 @@
-**General** 
-* **[[Home]]**
-* **[[Upload data]]**
-* **[[Getting started]]**
-* **[[How to edit your dataset]]**
-* **[[Data types]]**
+**[General](Home)** 
+* **[[Main working areas]]**
+* **[FAQ](wiki/FAQ)**
+* **[[Technical Info]]**
 
 
-**Tutorial**
-* **[[Processing]]**
-* **[[Expression]]**
-* **[[Genomics]]**
-* **[[Cancer]]**
-* **[[Functional]]**
+**[[Tutorial]]**
+* **[[Overview and pipelines]]** 
+* **[[Web usage]]**
+* **[[Web tools]]**
+ * **[[Processing]]**
+ * **[[Expression]]**
+ * **[[Genomics]]**
+ * **[[Cancer]]**
+ * **[[Functional]]**
+
