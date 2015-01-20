@@ -37,9 +37,6 @@ When performing an experiment with different conditions, scientists are expectin
 
 The differential expression tool for RNA-Seq in **Babelomics** allows us to compare the expression of a genetic feature (gene, transcript, etc.) between two different cases. 
 
-**INPUT** 
-
-Input data should be a raw counts matrix upload as the data type *expression data matrix*. See data types [here](Data Types).
 
 * **[Input form - Steps - Output results](Tutorial Differential Expression for RNA-Seq)** 
 
