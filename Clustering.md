@@ -2,9 +2,9 @@
 
 These problems are approached with a family of methods generically called **clustering methods**. These methods use (implicitly or explicitly) **a distance function and an algorithm to join together these elements** that are more similar among them. Typically arrays are represented as matrices of data in which columns correspond to arrays and rows correspond to genes. See Figure 1. 
 
-<p align="center">
 ![clust1](images/clustering/clustering_figure1.jpg)
-</p>
+
+[[images/clustering/clustering_figure1.jpg|height=500]]
 
 
 Common **distance functions** usually estimate the **similarity among elements** (that can be rows, and then we will be clustering genes or columns and then we will be clustering arrays) by using all the elements of the vectors in the comparison. **Important**: if we are clustering genes, all the experiments are supposed to have the same importance and should contribute equally to the result of the distance function. Conversely, if we are clustering arrays we must remember that many of the genes could be displaying irrelevant trends, which might have nothing to do with any reasonable biological hypothesis we can have in mind. And this is specially true in the case of "uncontrolled" samples such as patients, samples from nature, etc.
@@ -13,12 +13,13 @@ Common **distance functions** usually estimate the **similarity among elements**
 ### Gene expression patterns 
 A **gene expression pattern** (or profile) is a list of **expression data** for a gene along a number of different **experimental conditions** and would correspond to a row in the representation (Figure 2). 
 
-{{:images:clustering:clustering_figure2.jpg |Figure 2 }}
+![clust2](images/clustering/clustering_figure2.jpg)
+
 
 ## Scale Transformation 
 In many cases a **log transformation** of the gene expression profiles is necessary. If one is working with expression ratios, the patterns will appear in an **asymmetrical scale**: over-expressions will have values between 1 and infinite while over-repressions will be between 1 and 0. **In order to give the same weight to both over-expressions and over-repressions we need to transform the scale** (Figure 3). The most common function used for this task is the **log-transformation**. Check the [[preprocessing|preprocessing section]] of this tutorial for this type of transformation.
 
-{{:images:clustering:clustering_figure3.jpg |Figure 3 }}
+![clust3](images/clustering/clustering_figure3.jpg)
 
 ###  Distance functions 
 
@@ -100,4 +101,3 @@ Interesting revisions can be found in: D’haeseler (2005) and Handl et al. (200
   * Moreau Y., De Smet F., Thijs G., Marchal K., and De Moor B( 2002) Functional Bioinformatics of microarray data: from expression to regulation. Proceedings of the IEEE, 90(11):1722–1743  
   * Sneath, P. and Sokal, R. (1973) Numerical Taxonomy. W. H. Freeman, San Francisco
   * Mathavan S, Lee SGP, Mak A, Miller LD, Murthy KRK, et al. (2005) Transcriptome Analysis of Zebrafish Embryogenesis Using Microarrays. PLoS Genet 1(2): e29.
-
