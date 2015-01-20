@@ -1,18 +1,18 @@
-## GO Enrichment
+## Single Enrichment
 
-This is the conventional enrichment test. GO Enrichment takes two lists of genes (ideally a group of interest and the rest of the genes in the experiment, although any two groups formed in any way can be tested against each other) and convert them into two lists of annotations using the corresponding gene-annotation association table. Annotations can be GO terms, pathways (KEGG, Biocarta, Reactome), regulatory annotations (TFBSs, miRNA targets, etc.). Then, a Fisher's exact test for 2×2 contingency tables is used to check for significant over-representation of annotations in one of the sets with respect to the other one. Multiple test correction to account for the multiple hypothesis tested (one for each annotation) is applied.
+This is the conventional enrichment test. Single Enrichment compares two lists of genes, usually a group of genes which are significant in a given test that are compared to the rest of the genes in the experiment, although any two groups formed in any way can be tested against each other. These gene lists are transformed to two lists of annotations using the corresponding gene-annotation association table. Annotations are functional terms, such as GO terms, Interpro, etc. Then, a Fisher's exact test for 2×2 contingency tables is used to check for significant over-representation of annotations in one of the sets with respect to the other one. Multiple test correction to account for the multiple hypothesis tested (one for each annotation) is applied.
 
-* **[Methods - Input form - Output results](Functional GO Enrichment)** 
-
-
-## Gene Set GO Enrichment
-
-Gene set methods are much more sensitive than single enrichment methods in detecting gene sets (defined as sets of genes with a common annotation) with a collective behaviour in a genomic experiment. These methods very efficiently detect gene sets (annotations) that are consistently associated to high or low values in a ranked list of genes. 
-
-Here two methods have been implemented: a segmentation test and the logistic regression, which detects asymmetrical distributions of annotations within ranked lists of genes.
+* **[Input form - Steps - Output results](Functional GO Enrichment)** 
 
 
-* **[Methods - Input form - Output results](Functional Gene Set GO Enrichment)**
+## Gene Set Enrichment
+
+Gene set methods are much more sensitive than single enrichment methods in detecting gene sets (defined as sets of genes with a common annotation) with a collective behaviour in a genomic experiment. These methods very efficiently detect gene sets (functional annotations) that are consistently associated to high or low values in a ranked list of genes. 
+
+Here the logistic regression, which detects asymmetrical distributions of annotations within ranked lists of genes, is used.
+
+
+* **[Input form - Steps - Output results](Functional Gene Set GO Enrichment)**
 
 ## Network Enrichment
 
@@ -22,7 +22,7 @@ The Network Enrichment tool introduces protein-protein interaction data into the
 
 - Evaluates the list’s cooperative behaviour as a functional module. Network Enrichment calculates the MCN, the minimum network that connects the proteins/genes in the list using or without using an external nodes (a non-listed protein) to connect nodes in the list. The topology of this network is evaluated by comparing distributions of node parameters of this MCN against a set of random MCNs with same size range. This approach is similar to other’s tools for functional enrichment analysis such as GO Enrichment with the difference of not having pre-annotated functional modules to evaluate, instead Network Enrichment has to build it, that is the MCN.
 
-* **[Methods - Input form - Output results](Functional Network Enrichment)**
+* **[Input form - Steps - Output results](Functional Network Enrichment)**
 
 ## Gene Set Network Enrichment
 
@@ -32,4 +32,4 @@ The program also offers the option of defining seed genes. These seed genes are 
 
 Moreover, the result is presented in a network viewer box. Different layouts are possible that implement different algorithms for distributing the net components in different ways. Furthermore, different backgrounds, including different cell views over which the network can be represented.
 
-* **[Methods - Input form - Output results](Functional Gene Set Network Enrichment)**
+* **[Input form - Steps - Output results](Functional Gene Set Network Enrichment)**

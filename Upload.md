@@ -1,5 +1,3 @@
-## Upload data
-
 You should use this form to upload any datafile you want to analyze using Babelomics.
 
 You will first select the file from you computer and next indicate the *type* of data tags that you are uploading. Knowing this assumed type, Babelomics performs several format validations to make sure that everything is correct. In this way Babelomics avoids future computational errors when analyzing the data. More interestingly, having all data files classified by their type, Babelomics will know which of them you can use in each step of your analysis.

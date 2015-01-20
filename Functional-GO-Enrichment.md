@@ -1,35 +1,17 @@
-## A. Methods
+#### INPUT
+Input data should be a raw counts matrix upload as the data type *ID list*. See data types [here](Data Types).
 
-### Single enrichment analysis
-
-The functional interpretation of genomic data is usually performed by studying the enrichment of any type of biologically relevant annotation in the genes or proteins selected by the experiment with respect to the corresponding distribution of the annotation in the background, typically the rest of genes or proteins in the genome. 
-
-Single enrichment analysis is less sensitive than gene set analysis and it is reccommended only in situations in which the genes are selected in the experiment in a categorical way (for example, because they are present in amplified or deleted regions or they are targets of regulatory factors, etc.).
-In many cases this selection of genes is performed by multiple individual, gene-wise tests. This testing strategy is quite conservative and produces, at the end, a loss of testing power in the whole procedure because a large number of false negatives are sacrificed in order to preserve a low ratio of false positives.
-
-### GO Enrichment method
-
-The GO Enrichment method (Al-Shahrour et al., 2004) was the first proposal for functional enrichment that took into account the multiple testing problem. GO Enrichment works as follows:
-
-1. GO Enrichment takes two lists of genes. Ideally a group of interest and the rest of the genes in the experiment, although any two groups formed in any way, can be tested against each other.
-2. These two lists are converted into two lists of functional terms using the corresponding _gene or protein - term_ annotation table.
-3. Then a Fisher's exact test for 2×2 contingency tables is used to check for significant over-representation of functional terms in one of the lists with respect to the other one.
-4. Multiple testing correction to account for the multiple hypothesis tested (one for each functional term) is applied. GO Enrichment uses the FDR B&H method.
-
-### Publications
-
-* Al-Shahrour, F., Minguez, P., Tárraga, J., Medina, I., Alloza, E., Montaner, D., & Dopazo, J. (2007). FatiGO+: a functional profiling tool for genomic data. Integration of functional annotation, regulatory motifs and interaction data with microarray experiments. Nucleic Acids Research 35 (Web Server issue): W91-96
-* Al-Shahrour, F., Minguez, P., Tárraga, J., Montaner, D., Alloza, E., Vaquerizas, J.MM., Conde, L., Blaschke, C., Vera, J. & Dopazo, J. (2006). BABELOMICS: a systems biology perspective in the functional annotation of genome-scale experiments. Nucleic Acids Research (Web Server issue) 34: W472-W476
-* Al-Shahrour, F., Minguez, P., Vaquerizas, J.M., Conde, L. & Dopazo, J. (2005). BABELOMICS: a suite of web-tools for functional annotation and analysis of group of genes in high-throughput experiments. Nucleic Acids Research, 33 (Web Server issue): W460-W464
-* Al-Shahrour, F., Díaz-Uriarte, R. & Dopazo, J. (2004). FatiGO: a web tool for finding significant associations of Gene Ontology terms with groups of genes. Bioinformatics 20: 578-580
-
-## B. Input form
-
-#### Online examples
+##### Online examples
 
 Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data.
 
 * Example1: **motor _vs_ apoptosis** The two lists contain genes associated to motor and apoptosis processes. With this analysis we can compare the terms enriched in each list and see that the significant terms are clearly associated to their appropriate list.
+
+#### STEPS
+
+1.  Define your comparison
+2.  Select your data
+
 
 #### Define your comparison
 
@@ -73,22 +55,9 @@ GO Enrichment gives the possibility of checking and removing duplicates existenc
 
   * **GO - biological process**:
 
-    **GO parameters**
+    **Filter terms by number of annotated ids in DB**.
 
-      _Select annotation through ontology levels_:
-
-       - _Propagate Annotation to upper levels_: GO terms are made up with the genes directly annotated to them and also the ones annotated in children GO terms.
-       - _Direct Annotation_: GO terms are made up with the genes that are directly annotated to them, without any inheritance rule applied.
-
-     _Select GO levels analysis_: range of selected levels of the ontology.
-
-     **Filter terms by number of annotated ids in DB**.
-
-     Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. The filter can be applied in all the genome or in the user input ids.
-
-     **Filter terms by keywords**
-
-     Filter the database by one or more keywords, with the possibility of and and or boolean parameters. Only GO terms with a matching description to your criteria will be tested. Add children of selected terms: the GO terms selected and its children are tested.
+    Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. The filter can be applied in all the genome or in the user input ids.
 
   * **GO - molecular function**: you can define a filter with the same parameters as described above in _GO -biological process_ section.
 
@@ -108,10 +77,6 @@ GO Enrichment gives the possibility of checking and removing duplicates existenc
 
        Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. The filter can be applied in all the genome or in the user input ids.
 
-     **Filter terms by keywords**
-
-       Filter the database by one or more keywords, with the possibility of and and or boolean parameters. Only GO terms with a matching description to your criteria will be tested. Add children of selected terms: the GO terms selected and its children are tested.
-
   * **Your annotations**: this is an useful option for users working on species that our database does not support or that want to use their own annotation.
 
 #### Job
@@ -128,7 +93,13 @@ Once all options are set you can run the job. You may get some **error** message
 
 See Output results section for details on the result data format and plots.
 
-## C. Output results
+
+
+
+
+***
+
+#### OUTPUT
 
 ### Input data
 
@@ -195,5 +166,4 @@ A list of downloadable files containing the _identifier - functional term_ corre
 
 ### Other actions
 
-* **Open input form**: GO Enrichment opens the input form with the same parameters that the user used for this experiment before. It is a feature to permit the re-running of the same experiment but varying some of the parameters of the experiment.
 * **Change p-value**: the p-value used to determine when a functional term is significant or not is highlighted and can be modified to make it more astringent or liberal. The default p-value is 0.05 but the user can change it and GO Enrichment will show the significant results according to the new p-value.

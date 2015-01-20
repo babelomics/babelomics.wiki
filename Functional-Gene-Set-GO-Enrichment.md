@@ -19,7 +19,7 @@ We propose the use of such procedure to scan ordered lists of genes and understa
 Gene set GO enrichment will work as follows:
 
 * Firstly **a list of genes is ordered using experimental information** on their differential expression, according to the phenotype studied in the experiment, or to other type of value (e.g. large-scale genotyping, evolutionary analysis, etc.). For example, genes can be ordered on the basis of their differential expression among two experimental conditions (e.g. pre and post drug administration, healthy versus diseased samples, etc.).
-* The second step involves the **study of the distribution of functional terms in different partitions of this list**. Using a fisher exact test to compare such partitions, FatiScan extracts significantly under- and over-represented functional terms in a set of genes.
+* The second step involves the **use of a logistic model to find the association of each functional block with the high or low values of the ranked list**.
 * Finally, **a table with the significant terms** obtained upon the application of the test can be used to detect significant asymmetrical distributions of genes, responsible for diverse biological processes, across the list.
 
 ## B. Input form
@@ -36,16 +36,7 @@ Generally you will perform a Gene Set Analysis over some data you will have crea
 
 Otherwise, you may uploaded any **Ranked ID** list you want using the Upload Menu in Babelomics or you can follow the link "Or go to Upload Data form" and it will take you to the Upload Menu.
 
-#### Options
-
-Select the test you want to use:
-
-* **Logistic model**: used logistic models to find association of each functional bloc with the high or low values of the ranked list.
-* **Segmentation test**: the classical Babelomics partitioning test. Uses a Fisher exact test over a collection of partitions of the ranked list of genes.
-
-See METHODS section for details on the algorithms.
-
-See RESULTS section for details on the result data format.
+Gene Set GO Enrichment gives the possibility of checking and removing duplicates existence in the ranked list.
 
 ## Databases
 
@@ -65,3 +56,38 @@ Once all options are set you can run the job. You may get some **error** message
 
 
 ## C. Output results
+
+#### Input data
+
+The user's input parameters and the lists of genes as files.
+
+#### Summary
+
+* **Number of annotated genes per DB**: a two-column table showing the number of genes annotated to each database in your list.
+
+#### Significant results
+
+* **Number of significant terms per DB**: a three-column table showing the number of significant terms encountered after the functional analysis.
+  - **DB** the name of the database analysed. Only the databases with at least one gene annotated in one of the lists (above and below partition point) are analysed.
+  - **Total number of significant terms**. Highlighted in red if the test had positive results.
+
+* **Summary of significant terms**: a seven-column table showing the significant terms encountered after the functional analysis. The table can be sorted up and down by clicking in the column headings. In the bottom left part you have the total number of significant terms. In the bottom right part of the table the user can move from the various pages that the table has been broken down.
+  - **Term** term name or identifier.
+  - **Term size**  number of genes in each particular list.
+  - **Term size (in genome)** number of genes in the whole genome.
+  - **Annotated genes** genes annotated to the functional term in each list. 
+  - **Converged ids**
+  - **lor**
+  - **Adjusted p-value** adjusted p-value from the logistic regression.
+
+#### All results
+
+A downloadable individual text file for each database provides results for all terms, the file has the same structure than the significant results one.
+
+#### Annotation files
+
+A list of downloadable files containing the gene-functional term correspondence. If a gene is annotated to several labels, each of the annotations is listed in a separate line. If the list of genes submitted (List 1-above the partition point or List 2-below the partition point) contains genes annotated in each particular database an icon to download the file is shown, a text of No references found otherwise. These lists can be used as an input annotation file in the Gene Set GO enrichment Your Annotations mode.
+
+#### Other actions
+
+* **Change p-value**: the p-value used to determine when a functional term is significant or not is highlighted and can be modified to make it more astringent or liberal. The default p-value is 0.05 but the user can change it and GO Enrichment will show the significant results according to the new p-value.

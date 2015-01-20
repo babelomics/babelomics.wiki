@@ -1,23 +1,24 @@
 Welcome to the **Babelomics** wiki!
 
-**Babelomics** is an integrative platform for the analysis of transcriptomics, proteomics and genomic data with advanced functional profiling. This new version of Babelomics integrates primary (normalization, calls, etc.) and secondary (signatures, predictors, associations, TDTs, clustering, etc.) analysis tools within an environment that allows relating genomic data and/or interpreting them by means of different functional enrichment or gene set methods. Such interpretation is made not only using functional definitions (GO, KEGG, Biocarta, etc.) but also regulatory information (from Transfac, Jaspar, etc.) and other levels of regulation such as miRNA-mediated interference, protein-protein interactions...
+**Babelomics** is an integrative platform for the analysis of Transcriptomics, Proteomics and Genomics data with advanced functional profiling. This new version of Babelomics integrates primary (normalization, calls, etc.) and secondary (signatures, predictors, associations, TDTs, clustering, etc.) analysis tools within an environment that allows relating genomic data and/or interpreting them by means of different functional enrichment or gene set methods. Such interpretation is made  using functional definitions (GO, KEGG, etc.), protein-protein interactions...
 
-**Babelomics** has been extensively re-engineered and now it includes the use of web services and Web 2.0 technology features, a new user interface with persistent sessions and a new extended database of gene identifiers. Babelomics is available at http://www.babelomics.org 
+**Babelomics** has been extensively re-engineered and now it includes the use of web services and HMTL5 technology features, a new user interface with persistent sessions and a new extended database of gene identifiers. Babelomics is available at http://www.babelomics.org 
 
-In this release  **Babelomics** has integrated into a unique web application  many new features and improvements:
-* **Data input**: import and quality control for the most common RNA-Seq and microarray formats
-* **Normalization and base calling**: for RNA-Seq data and the most common expression, tiling and SNP microarrays (Affymetrix and Agilent).
-* **Transcriptomics**: diverse analysis options that include well established as well as novel algorithms for normalization, gene selection, class prediction and clustering.
-* **Genotyping**: stratification analysis, association, TDT.
-* **Functional profiling**: functional enrichment and gene set enrichment analysis with functional terms (GO, KEGG, Biocarta, etc.), regulatory (Transfac, Jaspar, miRNAs, etc.), protein-protein interaction analysis.
-* **Integrative analysis**: Different variables can be related to each other (e.g. gene expression to genomic copy number) and the results subjected to functional analysis.
-Homepage: http://babelomics.bioinfo.cipf.es
+
+####**Some rationale about the name...**
+
+This resource is named after the tale The Babel library, by the famous Argentinean writer [Jorge Luis Borges] (http://en.wikipedia.org/wiki/Jorge_Luis_Borges). In the tale an infinite library is described:
+
+_"The universe (which others call the Library) is composed of an indefinite and perhaps infinite number of hexagonal galleries... There are five shelves for each of the hexagon's walls; each shelf contains thirty-five books of uniform format; each book is of four hundred and ten pages; each page, of forty lines, each line, of some eighty letters which are black in color."_ 
+
+
+Such infinite library would contain any possible book, but also infinite non-sense combinations of letters. Finding the real books among the pile of meaningless texts is an excellent metaphor of the challenge that constitutes the extraction information out of the flood of data in the post-genomic era. **Babelomics** offers different procedures to manage, analyze and interpret genomic data within the proper statistical frame.
 
 
 ## Web usage
 
 
-* **[[Upload data]]**. This is the *unique data entry point* to Babelomics. All data files you will need to use in your analysis should be uploaded using this form. 
+* **[[Upload]]**. This is the   *data entry point* to Babelomics. Also it is possible to upload data in any analysis from *Select your data* button. 
 
 * **[[Getting started]]**. Learn in 5 minutes how to upload and analyze your data.
 
@@ -30,15 +31,15 @@ Homepage: http://babelomics.bioinfo.cipf.es
 
 ## Main working areas
 
-* **[Processing](wiki/Main areas: Processing)**.You can find in this menu all tools for data preprocessing, including microarray *normalization*, *id* conversion and gene *annotation*. Some utilities for the most common visualization of genomic row and analyzed data. 
+* **[Processing](wiki/Main areas: Processing)**. You can find in this menu all tools for data preprocessing (transformations, missing value imputation, merging replicates...), microarray and RNA-seq *normalization*. From here you can edit variables for your uploaded data.
 
-* **[Expression](wiki/Main areas: Expression)**. Under this section you will find the tools for *gene expression* analysis including *differential gene expression*, *predictors* and *class discovery*.  
+* **[Expression](wiki/Main areas: Expression)**. Under this section you will find the tools for *gene expression* analysis including *differential gene expression* (RNA-Seq and microarrays data), *predictors* and *class discovery*.  
 
-* **[Genomics](wiki/Genomics doc)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs. 
+* **[Genomics](wiki/Genomics doc)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs.  Also there is an approach to evaluate rare variants in Association Studies.
 
-* **[Cancer](wiki/Main areas: Cancer)**.  
+* **[Cancer](wiki/Main areas: Cancer)**.  Two different approaches to exploit the feature that mutations in cancer genes.  
 
-* **[Functional](wiki/Main areas: Functional)**.  Many options for the functional interpretation of the genomic data previously analyzed in the above sections. 
+* **[Functional](wiki/Main areas: Functional)**.  Different options for the functional interpretation of the genomic data previously analyzed in the above sections. 
 
 
 ## Tutorial
@@ -66,11 +67,7 @@ You can browse the most typical questions **[FAQ](wiki/FAQ)**.
 
 * **[Software and databases used](wiki/Software and databases used)**. Here you will find information about the software and databases that have been used for building Babelomics.
 
-* Web services: _Work in progress_
 
-* Command Line Interface (CLI): _Work in progress_
-
-* Developers: History of the Babelomics 5   **[Software Development Kit](wiki/SDK)**.
 
  
 
