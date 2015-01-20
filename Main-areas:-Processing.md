@@ -6,7 +6,7 @@
 ##Microarray Normalization
 DNA microarray technologies allow for the simultaneous measurement of thousands of genomic features, such as gene expression, copy number variation or SNP variant. The accuracy and reproducibility of microarray measurements has been extensively validated in the past years. Despite that, in the measurements of any microarray set, there are always _technological artifacts_ that may hide the true biological signal. Such possible distortion of the microarray measurements may produce signal _effects_ **within** each arrays but also **across** different arrays in the set.
 
-Causes of non biological variation in microarray measurements include, of course, differences in the sample preparation and the hybridization process, but also, [dye_bias](dye biases), [cross-hybridization](cross and scanner differences.
+Causes of non biological variation in microarray measurements include, of course, differences in the sample preparation and the hybridization process, but also, [dye bias](dye bias), [cross-hybridization](cross hybridization) and scanner differences.
 
 The **goal** of normalization is to adjust for the effects that are due to variations in the technology rather than the biology.
 
