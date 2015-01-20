@@ -2,7 +2,7 @@
 
 This is the conventional enrichment test. Single Enrichment compares two lists of genes, usually a group of genes which are significant in a given test that are compared to the rest of the genes in the experiment, although any two groups formed in any way can be tested against each other. These gene lists are transformed to two lists of annotations using the corresponding gene-annotation association table. Annotations are functional terms, such as GO terms, Interpro, etc. Then, a Fisher's exact test for 2×2 contingency tables is used to check for significant over-representation of annotations in one of the sets with respect to the other one. Multiple test correction to account for the multiple hypothesis tested (one for each annotation) is applied.
 
-* **[Input form - Steps - Output results](Functional GO Enrichment)** 
+* **[Input form - Steps - Output results](Single Enrichment)** 
 
 
 ## Gene Set Enrichment
