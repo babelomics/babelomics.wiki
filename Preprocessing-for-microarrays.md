@@ -12,7 +12,7 @@ What this hypothesis basically //imply// in statistical terms is that, if there 
 Thus seems clear that, in some point of the normalization process, **all** the arrays in the dataset must be treated together. The //general rule// of microarray data processing is to **normalize together** all the microarrays that are going to be **analyzed together** later.
 
 
-====== Two-color versus single-channel hybridization ======
+## Two-color versus single-channel hybridization 
 
 Originally, microarrays where used under the **two color** schema of a **competitive hybridization**. Here, two biological samples labeled with different fluorescent //dyes//, are hybridized into the same array slide. The //attachment// of the genomic material to the glass keeps the **proportion** of the molecular concentrations in the samples. Thus, the intensities measured in the two channels represent the abundance of molecules in one sample **relative** to the other one.
 
@@ -21,7 +21,7 @@ Generally in two color studies, the logarithm of the ratio of the two intensity 
 Many microarray applications still use this two color approach but also, some newer microarray technologies are hybridized using a **single channel** protocol. They use only one type of dye to label each sample which is hybridized on its own in the array. In this approach, each microarray yields intensity measurements that represent **absolute** abundance of molecules for a unique biological sample.
 
 
-====== Microarray Platforms ======
+## Microarray Platforms 
 
 There are many different microarray **//platforms//** or //manufacturers//. Each of them uses its own technology and design to build up its microarrays and suggests different hybridization protocols. Hence, microarrays from different platforms have particularities that will need to be taken into account by the normalization algorithms.
 
@@ -42,19 +42,13 @@ In [[Babelomics]] (as in general microarray contexts) we consider such files to 
 
 
 
-
-
-
-
-
-
-====== Normalization Steps ======
+## Normalization Steps 
 
 There are four general steps to be followed in microarray data preprocessing. Not all of them may be necessary in all contexts; for instance the Within Array Correction is not necessary, even meaningful in one color arrays.
 
 This steps are described below in a particular order which is useful to understand what has to be done when normalizing microarray data. But indeed, mots methodologies or algorithms have an effect in several of them.
 
-===== Background Correction =====
+### Background Correction 
 
 The aim of this step is to correct for what is usually known as the //background effect//. That is, any source of technical variation reflected in an **spatial** pattern of the intensity measurements.
 
@@ -66,7 +60,7 @@ Some array platforms like [[Agilent]] or other spotted arrays scanned using [[Ge
 
 [[Affymetrix]] arrays design do not have a [[background]] estimate for each probe but instead a mismatch probe ([[MM]]) or set of probes to correct for [[cross-hybridization]] or [[cross-hybridization|non-specific binding]]. Background correction algorithms may take advantage of such features in their action to do background correction.
 
-===== Within Array Correction =====
+###  Within Array Correction 
 
 In **two color** microarray technologies, two biological samples, each of them labeled with a different //dye//, are hybridized into the same chip. Ideally, the ratios of the two intensities are representative of the ratio concentration of the genes in both samples. 
 
@@ -78,7 +72,7 @@ After **log ratio** transformation the **M-values** should have a distribution *
 
 
 
-===== Between Array Scaling =====
+###  Between Array Scaling
 
 In this step measurements from all microarray are rescaled into a unique final distribution. This is necessary in order to get data from different samples **calibrated** one to each other. Otherwise any analysis done will be meaningless.
 
@@ -87,7 +81,7 @@ Generally a //consensus// distribution is defined from the dataset and then, dat
 If wee succeed to remove [[dye_bias|die bias]] in two color arrays, then, all array median values should be centered in zero. Then the only thing that the Between Array Scaling will do is to standardize their variabilities.
 
 
-===== Summarization =====
+### Summarization 
 
 This is the final step (at least conceptually) in the pre-processing of microarray data. 
 
@@ -99,7 +93,7 @@ Also in this final step **control** spots in the array will be removed so only b
 
 A good example to show that the steps above mentioned are not always performed in the described order will be to say that, generally, //control// spots are remooved at the very beginning of the analysis, even before background correction so they do not influence further transformation of the data.
 
-====== Normalization Output ======
+### Normalization Output 
 
 [[Babelomics]] stores normalized intensity measurements from **all** arrays into a **unique** [[Babelomics_expression_data|normalized data matrix]]. In this matrix **genes** are arranged by **rows** and **arrays** (or experiments) are ordered in **columns**.
 
