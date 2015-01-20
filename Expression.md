@@ -41,6 +41,8 @@ The differential expression tool for RNA-Seq in **Babelomics** allows us to comp
 
 Input data should be a raw counts matrix upload as the data type *expression data matrix*. See data types [here](Data Types).
 
+* **[Input form - Steps - Output results](Tutorial Differential Expression for RNA-Seq)** 
+
 **STEPS**
 
 1. Choose data set of **raw counts** among the data sets you have already upload to your personal user folder. Data should NOT be normalized. 
