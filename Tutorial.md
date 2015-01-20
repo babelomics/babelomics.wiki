@@ -30,8 +30,8 @@ Other specific pipelines depending on the type of the input data are available. 
 
 ## Web Tools
 
-* **[[Processing]]**
-* **[[Expression]]**
+* **[[Processing]]**. Includes the Edit tool, the normalization of expression array and RNA-Seq data and the pre-processing of other kind of biological data.
+* **[[Expression]]**. 
 * **[[Genomics]]**
 * **[[Cancer]]**
 * **[[Functional]]**
