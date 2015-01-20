@@ -18,17 +18,15 @@ Here you can load small datasets from our server. You can use them to run exampl
 
 
 #### OUTPUT 
+- [Input data] (Single Enrichment. Input data)
+- [Summary] (Single Enrichment. Summary)
+- [Significant results] (Single Enrichment. Significant results)
+- [All results] (Single Enrichment. All results)
+- [Annotation files] (Single Enrichment. Annotation files)
+- [Other actions] (Single Enrichment. Other actions)
 
 
 
-
-
-
-
-***
-
-
-#### OUTPUT
 
 ### Input data
 
