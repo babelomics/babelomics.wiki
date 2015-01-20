@@ -7,7 +7,7 @@
 **[[Tutorial]]**
 * **[[Overview and pipelines]]** 
 * **[[Web usage]]**
-* **Web tools**
+* **[[Web tools]]**
  * **[[Processing]]**
  * **[[Expression]]**
  * **[[Genomics]]**
