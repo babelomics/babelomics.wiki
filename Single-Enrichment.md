@@ -4,7 +4,7 @@ Input data should be a raw counts matrix upload as the data type *ID list*. See 
 **Online examples**.  Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data.
 
 **Example1**: *motor _vs_ apoptosis*. The two lists contain genes associated to motor and apoptosis processes. With this analysis we can compare the terms enriched in each list and see that the significant terms are clearly associated to their appropriate list.
-<br><br>
+<br>
 #### STEPS
 
 1.  [Define your comparison] (Single Enrichment. Define your comparison)
@@ -14,7 +14,7 @@ Input data should be a raw counts matrix upload as the data type *ID list*. See 
 5.  [Fill information job] (Single Enrichment. Fill information job)
 7.  Press *Launch job* button.
 
-<br><br>
+<br>
 #### OUTPUT 
 - [Input data] (Single Enrichment. Input data)
 - [Summary] (Single Enrichment. Summary)
