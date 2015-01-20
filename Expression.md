@@ -3,13 +3,13 @@ There are two classes of problems extensively addressed in the genomic data fiel
 
 Typical examples of unsupervised problems would be the definition of the molecular variability of a population of bacteria, or finding the groups of co-expressing genes. In none of these cases we know beforehand if we are going to find one unique group of homogeneous individuals or many groups, and we do not have an idea of how many individuals per group we are going to find (in case of discovering groups). This type of problems are known as **unsupervised or class discovery** problems.
 
-* **[Input form - steps - Output results](Tutorial Clustering)** 
+* **[Input form - Steps - Output results](Tutorial Clustering)** 
 
 
 
 ## Class prediction
 
-* **[Starting](Tutorial Class prediction)** 
+* **[Input form - Steps - Output results](Tutorial Class prediction)** 
 
 
 ## Differential Expression
@@ -28,7 +28,7 @@ When performing an experiment with different conditions, scientists are expectin
 3. Other analysis that can be done is to explore **gene expression related to a survival time**.
 
 
-* **[Starting](Tutorial Differential Expression for arrays)** 
+* **[Input form - Steps - Output results](Tutorial Differential Expression for arrays)** 
 
 
 
@@ -57,7 +57,6 @@ Input data should be a raw counts matrix upload as the data type *expression dat
 * Voom graphics: MDS plot and mean-variance relation output by the `voom` function. 
 * diffexp_Sig_results.txt: Text file containing the name, statistic, p-value and adjusted p-value of each significantly differentially expressed feature. 
 * Heatmap: Heatmap of the significantly differentially expressed features. A maximum of 100 features are included in the heatmap. If there are more than 100 differentially expressed genes, the 100 more significant are selected, conserving the proportion of up- and down-regulated genes present in the set of differentially expressed genes. 
-
 
 
 
