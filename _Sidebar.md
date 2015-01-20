@@ -1,6 +1,6 @@
 **[General](Home)** 
 * **[[Main working areas]]**
-* **[[FAQ]]**
+* **[FAQ](wiki/FAQ)**
 * **[[Technical Info]]**
 
 
