@@ -13,7 +13,7 @@ We present **Babelomics** pipelines for microarray, RNA-Seq, arrays of SNPs, VCF
 
 ### SNPs arrays
 
-[[images/pipelines/babelomics_pipeline_snp.png|height=150px]]
+[[images/pipelines/babelomics_pipeline_snp.png|height=150px,align=center]]
 
 ### VCF
 
