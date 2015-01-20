@@ -14,6 +14,8 @@ A **gene expression pattern** (or profile) is a list of **expression data** for 
 ![clust2](images/clustering/clustering_figure2.jpg)
 
 
+[Processing](wiki/Main areas. Processing)
+
 ## Scale Transformation 
 In many cases a **log transformation** of the gene expression profiles is necessary. If one is working with expression ratios, the patterns will appear in an **asymmetrical scale**: over-expressions will have values between 1 and infinite while over-repressions will be between 1 and 0. **In order to give the same weight to both over-expressions and over-repressions we need to transform the scale** (Figure 3). The most common function used for this task is the **log-transformation**. Check the [[preprocessing|preprocessing section]] of this tutorial for this type of transformation.
 
