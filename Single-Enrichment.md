@@ -13,8 +13,7 @@ Here you can load small datasets from our server. You can use them to run exampl
 2.  [Select your data] (Single Enrichment. Select your data)
 3.  [Choose options about Fisher test and removing duplicates](Single Enrichment. Options)
 4.  [Select databases](Single Enrichment. Databases)
-5.  Select the output folder. **REMEMBER: Use a different folder for each job.**
-6.  Choose job name and specify a description for the job if desired.
+5.  [Fill information job] (Single Enrichment. Fill information job)
 7.  Press *Launch job* button.
 
 
