@@ -13,7 +13,6 @@ Input data should be a raw counts matrix upload as the data type *ID list*. See 
 4.  [Select databases](Single Enrichment. Databases)
 5.  [Fill information job] (Single Enrichment. Fill information job)
 7.  Press *Launch job* button.
-
 <br>
 #### OUTPUT 
 - [Input data] (Single Enrichment. Input data)
