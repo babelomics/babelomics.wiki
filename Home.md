@@ -28,6 +28,10 @@ Such infinite library would contain any possible book, but also infinite non-sen
 
 * **[Functional](wiki/Main areas: Functional)**.  Different options for the functional interpretation of the genomic data previously analyzed in the above sections. 
 
+The general pipeline of the **Babelomics** main working areas can be easily visualized in this graphic:
+
+[[images/babelomics_pipeline.png|height=500px]]
+
 
 ## Tutorial
 In the **[tutorial](wiki/Tutorial)** you will learn how to use Babelomics. Tutorial covers main functionalities such as:
@@ -35,10 +39,6 @@ In the **[tutorial](wiki/Tutorial)** you will learn how to use Babelomics. Tutor
 * Creating an account.
 * WEB forms: methods, inputs, outputs.
 * Worked examples and exercises.
-
-The general pipeline of **Babelomics** can be easily visualized in this graphic:
-
-[[images/babelomics_pipeline.png|height=500px]]
 
 
 
