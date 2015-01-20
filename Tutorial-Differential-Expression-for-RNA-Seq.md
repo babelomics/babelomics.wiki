@@ -1,6 +1,6 @@
 **INPUT** 
 
-Input data should be a **raw counts matrix** upload as the data type *expression data matrix*. See data types [here](Data Types). It should have been edited in the **Edit** tool to include a **categorical attribute with two different cases**.
+Input data should be a **raw counts matrix** upload as the data type *expression data matrix*. See data types [here](Data Types). It should have been edited in the *Edit* tool to include a **categorical attribute with two different cases**.
 
 **STEPS**
 
