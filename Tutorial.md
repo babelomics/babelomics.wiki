@@ -9,10 +9,8 @@ The general pipeline of **Babelomics** can be easily visualized in this graphic:
 
 [[images/babelomics_pipeline.png|height=500px]]
 
-
-## Pipelines
-
-Check available **Babelomics** [[Pipelines]] depending on your data type.
+Other specific pipelines depending on the type of the input data are available.
+Check available **Babelomics** [Pipelines](pipelines) depending on your data type.
 
 
 ## Web usage
