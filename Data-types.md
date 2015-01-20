@@ -18,7 +18,6 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
           * Genepix
    * **Data matrix**:
      * Expression
-     * SNP
    * **ID lists**:
      * Gene
      * Transcript
@@ -29,8 +28,6 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
    * **Annotation**:
      * Gene vs anotation
    * **Other**:
-     * Newick
      * Interaction
      * PED_MAPzipped
-     * PLINK association
      * VCF 4.0 
