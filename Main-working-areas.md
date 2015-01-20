@@ -10,5 +10,5 @@ The general pipeline of the **Babelomics** main working areas can be easily visu
 
 * **[Cancer](Main areas: Cancer)**.  Two different approaches to exploit the feature that mutations in cancer genes.  
 
-* **[Functional](wiki/Main areas: Functional)**.  Different options for the functional interpretation of the genomic data previously analyzed in the above sections. 
+* **[Functional](Main areas: Functional)**.  Different options for the functional interpretation of the genomic data previously analyzed in the above sections. 
 
