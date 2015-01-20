@@ -8,10 +8,9 @@
 * **[[Pipelines]]** 
 * **[[Web usage]]**
 * **Web tools**
-
-* * **[[Processing]]**
-* * **[[Expression]]**
-* * **[[Genomics]]**
-* * **[[Cancer]]**
-* * **[[Functional]]**
+ * **[[Processing]]**
+ * **[[Expression]]**
+ * **[[Genomics]]**
+ * **[[Cancer]]**
+ * **[[Functional]]**
 
