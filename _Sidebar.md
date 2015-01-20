@@ -1,14 +1,10 @@
 **[General](Home)** 
-* **[[Home]]**
 * **[[Main working areas]]**
-
-* **[[Upload data]]**
-* **[[Getting started]]**
-* **[[How to edit your dataset]]**
-* **[[Data types]]**
+* **[[FAQ]]**
+* **[[Technical Info]]**
 
 
-**Tutorial**
+**[[Tutorial]]**
 * **[[Pipelines]]** 
 * **[[Web usages]]**
 
