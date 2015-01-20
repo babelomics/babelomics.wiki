@@ -22,7 +22,7 @@ The general pipeline of the **Babelomics** main working areas can be easily visu
 
 [[images/babelomics_pipeline.png|height=500px]]
 
-* **[Processing](wiki/Main areas. Processing)**. You can find in this menu all tools for data preprocessing (transformations, missing value imputation, merging replicates...), microarray and RNA-seq *normalization*. From here you can edit variables for your uploaded data.
+* **[Processing](Main areas. Processing)**. You can find in this menu all tools for data preprocessing (transformations, missing value imputation, merging replicates...), microarray and RNA-seq *normalization*. From here you can edit variables for your uploaded data.
 
 * **[Expression](wiki/Main areas: Expression)**. Under this section you will find the tools for *gene expression* analysis including *differential gene expression* (RNA-Seq and microarrays data), *predictors* and *class discovery*.  
 
