@@ -20,7 +20,7 @@ Such infinite library would contain any possible book, but also infinite non-sen
 
 * **[[Upload]]**. This is the   *data entry point* to Babelomics. Also it is possible to upload data in any analysis from *Select your data* button. 
 
-* **[[Pipelines]]**. Learn in 5 minutes how to upload and analyze your data.
+* **[[Pipelines]]**. Check available **Babelomics** pipelines depending on your data type.
 
 * **[[How to edit your dataset]]**. This form will allow you to modify uploaded data. You can, for instance, add new rows or columns to your numerical matrices.
 
