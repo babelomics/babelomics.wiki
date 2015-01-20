@@ -1,5 +1,7 @@
 **[General](Home)** 
 * **[[Home]]**
+* **[[Main working areas]]**
+
 * **[[Upload data]]**
 * **[[Getting started]]**
 * **[[How to edit your dataset]]**
