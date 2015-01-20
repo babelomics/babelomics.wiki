@@ -1,4 +1,4 @@
-**General** 
+**[General](Home)** 
 * **[[Home]]**
 * **[[Upload data]]**
 * **[[Getting started]]**
