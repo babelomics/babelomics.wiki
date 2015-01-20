@@ -1,0 +1,1 @@
+Cross-hybridization or non specific hybridization occurs when gene transcripts hybridize to probes or spots in the array which where not designed for them. The consequence is that the intensity measurements in those spots is higher than what would corresponds to the concentration of the transcripts associated to them.
