@@ -9,17 +9,21 @@ Here you can load small datasets from our server. You can use them to run exampl
 
 #### STEPS
 
-1.  Define your comparison
+1.  [Define your comparison] (FGOE Define your comparison)
 2.  Select your data
+
+1. Choose data set of **raw counts** among the data sets you have already upload to your personal user folder. Data should NOT be normalized. 
+2. If desired, select normalization method. Available normalization methods can be reviewed [here](Differential Expression for RNA-Seq). We recommend to use a normalization method.
+3. Select multiple test-correction method. This is the method used by R to adjust the p-values.
+4. Select the value of the adjusted p-value. 
+5. Select the output folder. **REMEMBER: Use a different folder for each job.**
+6. Choose job name and specify a description for the job if desired.
+7. Press Run button.
 
 
 #### Define your comparison
 
-GO Enrichment offers three modes to define your comparison:
 
-- **Id List _vs_ Id List**: computing functional enrichment analysis between two list of identifiers of interest.
-- **Id List _vs_ Rest of genome**: computing functional enrichment analysis of a list of identifiers respect against the rest of the genome.
-- **Id List _vs_ Rest of ids** contained in your annotations (complementary list): computing functional enrichment analysis of a list of identifiers against the complementary list of identifiers obtained from the annotation uploaded by the user in the _databases_ section.
 
 #### Select your data
 
