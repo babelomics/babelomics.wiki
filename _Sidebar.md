@@ -6,7 +6,7 @@
 
 **[[Tutorial]]**
 * **[[Pipelines]]** 
-* **[[Web usages]]**
+* **[[Web usage]]**
 
 
 * **[[Processing]]**
