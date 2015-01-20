@@ -9,7 +9,7 @@ Here you can load small datasets from our server. You can use them to run exampl
 
 #### STEPS
 
-1.  [Define your comparison] (Functional GO Enrichment. Define your comparison)
+1.  [Define your comparison] (Single Enrichment. Define your comparison)
 2.  Select your data
 
 1. Choose data set of **raw counts** among the data sets you have already upload to your personal user folder. Data should NOT be normalized. 
