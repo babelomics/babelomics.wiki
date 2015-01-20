@@ -11,24 +11,7 @@ We present **Babelomics** pipelines for expression array, RNA-Seq, SNPs array, V
 
 * [[Expression array pipeline]]
 * [[RNA-Seq pipeline]]
-
-
-### Microarray
-
-
-### RNA-Seq
-
-[[images/pipelines/babelomics_pipeline_rna.png|height=450px]]
-
-### SNPs arrays
-
-[[images/pipelines/babelomics_pipeline_snp.png|height=150px]]
-
-### VCF
-
-[[images/pipelines/babelomics_pipeline_vcf.png|height=400px]]
-
-### Other biological data
-
-[[images/pipelines/babelomics_pipeline_other.png|height=400px]]
+* [[SNPs array pipeline]]
+* [[VCF file pipeline]]
+* [[Other biological data]]
 
