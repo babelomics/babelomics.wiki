@@ -1,9 +1,10 @@
 This is the first step of every analysis pipeline.
 You should use this form to upload any datafile you want to analyze using Babelomics.
+
 Follow the following steps to upload your data file to **Babelomics**.
 
 
-**1-** Select the *Upload* button in the upper bar of the **Babelomics** web. Your workspace folder will appear.
+**1-** Either select the *Upload* button in the upper bar of the **Babelomics** web or the *Select your data* option of each **Babelomics** tool. Your workspace folder will appear. 
 
 [[images/data_upload/babelomics5_upload_bar.png]]
 
