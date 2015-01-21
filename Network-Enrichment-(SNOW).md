@@ -1,6 +1,6 @@
 
 
-* [Input form](network-enrichment#input-form)
+* [Input form](network-enrichment-(snow)#input-form)
 * [Steps](network-enrichment#steps)
 * [Interpreting the output results](network-enrichment#interpreting-the-output-results)
 
