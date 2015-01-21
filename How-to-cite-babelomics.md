@@ -6,7 +6,7 @@ Or something with a similar meaning that acknowledges both the method and Babelo
 
 ## The references for the different analyses are:
 * **Expression/Clustering with the SOTA method**: Herrero J, Valencia A, Dopazo J (2001) A hierarchical unsupervised growing neural network for clustering gene expression patterns. [Bioinformatics](http://www.ncbi.nlm.nih.gov/pubmed/11238068). 17(2):126-36
-* **Expression/Class Prediction**: Medina I, Montaner D, Tárraga J, Dopazo J. (2007) Prophet, a web-based tool for class prediction using microarray data. [Bioinformatics] (http://www.ncbi.nlm.nih.gov/pubmed/17138587) 1;23(3):390-1
+* **Expression/Class Prediction**: Medina I, Montaner D, Tárraga J, Dopazo J. (2007) Prophet, a web-based tool for class prediction using microarray data. [Bioinformatics] (http://www.ncbi.nlm.nih.gov/pubmed/17138587) 23(3):390-1
 * **Functional/Single enrichment**: Al-Shahrour F, Díaz-Uriarte R, Dopazo J. (2004) FatiGO: a web tool for finding significant associations of Gene Ontology terms with groups of genes. [Bioinformatics] (http://www.ncbi.nlm.nih.gov/pubmed/14990455) 20(4):578-80.
 * **Functional/Gene set Enrichment**: Al-Shahrour F, Arbiza L, Dopazo H, Huerta-Cepas J, Mínguez P, Montaner D, Dopazo J. (2007) From genes to functional classes in the study of biological systems. [BMC Bioinformatics.] (http://www.ncbi.nlm.nih.gov/pubmed/17407596) 8:114.
 * **Functional/Network Enrichment**: Minguez P, Götz S, Montaner D, Al-Shahrour F, Dopazo J.(2009) SNOW, a web-based tool for the statistical analysis of protein-protein interaction networks. [Nucleic Acids Res.] (http://www.ncbi.nlm.nih.gov/pubmed/19454602) 37(Web Server issue):W109-14 
