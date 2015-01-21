@@ -1,9 +1,9 @@
 Tools for the functional interpretation of the genomic data: 
 
-* [Single Enrichment](main-areas.-functional#single-enrichment)
-* [Gene Set Enrichment](main-areas.-functional#gene-set-enrichment)
-* [Network Enrichment](main-areas.-functional#network-enrichment)
-* [Gene Set Network Enrichment](main-areas.-functional#gene-set-network-enrichment) 
+* [Single Enrichment](functional#single-enrichment)
+* [Gene Set Enrichment](functional#gene-set-enrichment)
+* [Network Enrichment](functional#network-enrichment)
+* [Gene Set Network Enrichment](functional#gene-set-network-enrichment) 
 
 ***
 
