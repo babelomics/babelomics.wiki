@@ -1,6 +1,5 @@
-This data is optional. 
-
-Input data matrix should be in a plain text and tab-separated file as following: 
+* This data is optional. 
+* Input data matrix should be in a plain text and tab-separated file as following: 
 
 ```
 gen1	-3.06	-2.25	-1.15	-6.64	0.40	1.08
@@ -15,8 +14,8 @@ gen9	0.88	0.31	-0.22	3.25
 gen10	0.71	1.03	-0.25		1.03
 ```
 
-Things to take into consideration:
-* Matrix *rows* correspond to genes and matrix *columns* correspond to samples (arrays).
-* All the data items must be separated by *tabulators*. 
-* missing values are not allowed here. You can use  Preprocessing for either get rid of them or imputing the values.
-* This matrix doesn't include information about *#NAMES*. We want to predict this information.
+* Things to take into consideration:
+ * Matrix *rows* correspond to genes and matrix *columns* correspond to samples (arrays).
+ * All the data items must be separated by *tabulators*. 
+ * missing values are not allowed here. You can use  Preprocessing for either get rid of them or imputing the values.
+ * This matrix doesn't include information about *#NAMES*. We want to predict this information.
