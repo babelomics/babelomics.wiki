@@ -22,7 +22,7 @@
 
 
 <br>
-**[Worked examples and exercises)[Clustering. Worked examples and exercises]**
+**(Worked examples and exercises)[Clustering. Worked examples and exercises]**
 
 
 
