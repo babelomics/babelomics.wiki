@@ -25,7 +25,7 @@ Here the logistic regression, which detects asymmetrical distributions of annota
 
 ## Network Enrichment
 
-The Network Enrichment tool introduces protein-protein interaction data into the functional profiling of genomic data. This tool (called SNOW) complements other Babelomics tools as Gene Enrichment Analysis (FatiGO), introducing a new dimension in the functional profiling of high-throughput experiments results, this is, protein-protein interaction data. Protein-Protein Interactions are a central point at almost every level of cell function. A great effort is being made to provide a high quality map of the complete set of protein-protein interactions in the cell: The Interactome. The introduction of this kind of data into functional genomics may give us important clues in the understanding of cell activity.
+The Network Enrichment tool introduces protein-protein interaction data into the functional profiling of genomic data. This tool (called SNOW) complements other Babelomics tools as Gene Enrichment Analysis (FatiGO). Its particularity is that it uses protein-protein interaction data and evaluates protein/gene modules with a structural component. Protein-Protein Interactions are a central point at almost every level of cell function. A great effort is being made to provide a high quality map of the complete set of protein-protein interactions in the cell: The Interactome. The introduction of this kind of data into functional genomics may give us important clues in the understanding of cell activity. 
 
 Network Enrichment performs two different and complementary types of analysis to the list of proteins/genes submitted:
 
