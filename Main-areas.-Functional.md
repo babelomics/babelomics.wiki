@@ -2,7 +2,7 @@ Tools for the functional interpretation of the genomic data.
 CellMaps web comprises four components (see image below). From the top to the bottom: 
 
 1. [Single Enrichment](main-areas.-functional#single-enrichment), which has the menus for the three main CellMaps functions.
-2. [Tool bar](Main-areas.-Functional#wiki-tool-bar), which includes the options for commonly used functions like editing and configuring the network layouts and its elements.
+2. [Gene Set  Enrichment](main-areas.-functional#gene-set-enrichment), which includes the options for commonly used functions like editing and configuring the network layouts and its elements.
 3. [Network viewer](Main-areas.-Functional#wiki-network-viewer), the visualization window that displays the network.
 4. [Visualization settings box](Main-areas.-Functional#wiki-visualization-settings-box) (on the right), which allows to configure the default network visualization and to integrate attributes information. 
 
