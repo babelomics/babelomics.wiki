@@ -12,6 +12,4 @@ For many of the analysis a cross reference database and a regulatory and pathway
 
 * _Ensembl 56_:http://sep2009.archive.ensembl.org/index.html and _Biomart_:http://sep2009.archive.ensembl.org/biomart/martview are used as a main biological database, many of the Xref IDs and SNPs inforamtion are extracted from theses databases.
 * _Gene Ontology_:http://www.geneontology.org/ used to build theses releases is from December of 2009.
-* For regulatory info we have integrated: _ORegAnno Aug 2009_:http://www.oreganno.org/oregano/ and calculated TFSB using _Jaspar 2009_:http://jaspar.cgb.ki.se/ database.
 * _Kegg 52.1_:http://www.genome.jp/kegg/, _Reactome 31_:http://www.reactome.org/ and _Biocarta_:http://www.biocarta.com/ are used for pathway extraction.
-* For miRNA information and targets _miRBase 14_:http://www.mirbase.org/ has been used.
