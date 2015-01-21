@@ -1,6 +1,7 @@
-## Edit
 
-* **[Input form - Steps - Output results](Tutorial Edit)** 
+
+* **[[Edit]]** 
+* **[[RNA-Seq Normalization]]**
 
 
 ## RNA-Seq Normalization
