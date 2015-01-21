@@ -8,6 +8,8 @@
 
 ## Input form
 
+The first step is to decide the type of analysis you need. The most common case is to study a group of genes of interest. 
+
 [[images/snow/input/inputdata.png]]
 
 [[images/snow/input/inputfile.png]]
