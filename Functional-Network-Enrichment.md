@@ -8,6 +8,7 @@
 
 ## Input form
 
+[[images/snow/input/inputdata.png]]
 
 ## Steps
 
