@@ -2,9 +2,12 @@ Please, use the following convention to cite Babelomics and the corresponding to
 
 ... the **ANALYSIS** analysis (**Tool_reference**) has been carried out using the Babelomics (**Babelomics_reference**) tool. 
 
-## The references for the different analyses are:
+Or something with a similar meaning that acknowledges both the method and Babelomics.
 
-For the rest of the analyses, please refer to the original publications of the corresponding method. 
+## The references for the different analyses are:
+* **RNA-seq normalization**: Tarazona, S., Garcia-Alcalde, F., Dopazo, J., Ferrer, A. and Conesa, A. (2011) Differential expression in RNA-seq: a matter of depth. Genome Res, 21, 2213-2223.
+* **Clustering with the SOTA method**: Herrero J, Valencia A, Dopazo J (2001) J.A hierarchical unsupervised growing neural network for clustering gene expression patterns. Bioinformatics. 17(2):126-36
+* For the rest of the analyses, please refer to the original publications of the corresponding method. More details in the Tutorial pages. 
 
 ## References for Babelomics 
 Use one of these, preferentially the last one:
