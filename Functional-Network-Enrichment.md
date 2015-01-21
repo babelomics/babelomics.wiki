@@ -1,8 +1,8 @@
 
 
-* [Input form](functional-gene-set-network-enrichment#input-form)
-* [Steps](functional-gene-set-network-enrichment#steps)
-* [Interpreting the output results](functional-gene-set-network-enrichment#interpreting-the-output-results)
+* [Input form](functional-gene-network-enrichment#input-form)
+* [Steps](functional-gene-network-enrichment#steps)
+* [Interpreting the output results](functional-gene-network-enrichment#interpreting-the-output-results)
 
 ***
 
