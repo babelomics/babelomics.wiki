@@ -1,7 +1,14 @@
+##Introduction
+
+When performing an experiment with different conditions, scientists are expecting to determine the changes occurring in the cells at the expression level of genes or transcripts. This is achieved by searching for differentially expressed genetic features, that is, features with levels of expression significantly different in the two conditions. In this way, genetic features which are over-expressed or under-expressed in one of the conditions with respect to the other may indicate a dependence on the  condition under study.
+
+
+##Statistical methods 
 
 The differential expression tool for RNA-Seq in **Babelomics** allows us to compare the expression of a genetic feature (gene, transcript, etc.) between two different cases. 
 
-The pipeline uses the `limma` package (*Ritchie et al., 2015*) and includes the application of the `voom` function (*Law et al., 2014*). This function prepares the raw count data to be treated with the `limma` differential expression functions by estimating the mean-variance relationship and computing appropriate weights for each observation.
+
+The pipeline uses the *limma* package (*Ritchie et al., 2015*) and includes the application of the `voom` function (*Law et al., 2014*). The *limma* package applies linear models to microarray and RNA-Seq data to analyze gene expression and differential expression among others. 
 
 The input data of this tool must be the matrix of raw counts, that is, the data should not have been previously normalized. However, **Babelomics** allows us to include a normalization step in the Differential expression tool to normalize our data.
 
@@ -11,6 +18,7 @@ Available normalization methods in **Babelomics** are:
 
 * **Quantiles** (*Bolstad 2001, Bolstad et al. 2003*): The method assumes that there is an underlying common distribution of intensities across all the samples, and forces the quantiles of each sample to have the same value. Therefore, all samples end up having a common distribution. 
 
+After the normalization, if any, the `voom` function prepares the raw count data to be treated with the *limma* differential expression functions by estimating the mean-variance relationship and computing appropriate weights for each observation. Finally, the *limma* package performs the differential expression in the usual way and genes differentially expressed according to a given p-value are stored.
 
 #### References
 
