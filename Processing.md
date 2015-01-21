@@ -1,4 +1,7 @@
 
+We present here the set of Processing tools in **Babelomics**, including . 
+
+You will find the specific tutorial of each tool by clicking in its name.
 
 * **[[Edit]]** 
 * **[[RNA-Seq Normalization]]**
