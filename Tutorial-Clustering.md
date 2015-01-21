@@ -1,6 +1,6 @@
 #### INPUT 
 - Input data should be a raw counts matrix upload as the data type *Data matrix expression*. See data types [here](Data Types).
-- **Online example**.  Here you can load a small dataset from our server. You can use them to run this example and see how the tool works. Click on the links to load the data: *fibroblasts k-means clustering*. 
+- *Online example*.  Here you can load a small dataset from our server. You can use them to run this example and see how the tool works. Click on the links to load the data: *fibroblasts k-means clustering*. 
 
 <br>
 #### STEPS
