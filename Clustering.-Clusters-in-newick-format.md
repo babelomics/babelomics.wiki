@@ -1,0 +1,1 @@
+Here you will find result data *files* containing gene and sample clusters in _newick format_: http://evolution.genetics.washington.edu/phylip/newicktree.html.
