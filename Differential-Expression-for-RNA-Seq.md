@@ -1,4 +1,9 @@
 
+The differential expression tool for RNA-Seq in **Babelomics** allows us to compare the expression of a genetic feature (gene, transcript, etc.) between two different cases. 
+
+The pipeline uses the `limma` package (*Ritchie et al., 2015*) and includes the application of the `voom` function (*Law et al., 2014*). This function prepares the raw count data to be treated with the `limma` differential expression functions by estimating the mean-variance relationship and computing appropriate weights for each observation.
+
+The input data of this tool must be the matrix of raw counts, that is, the data should not have been previously normalized. However, **Babelomics** allows us to include a normalization step in the Differential expression tool to normalize our data.
 
 Available normalization methods in **Babelomics** are:
 
