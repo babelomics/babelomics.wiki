@@ -14,6 +14,7 @@ Input data should be a **raw counts matrix** upload as the data type *expression
 
 **OUTPUT**
 
+* **Job information**: Gives information about the job.
 * **Input parameters**: Gives information about the parameters used as input.
 * **Voom graphics**: MDS plot and mean-variance relation output by the `voom` function. For detailed information please refer to the [limma package user's guide](http://www.bioconductor.org/packages/release/bioc/vignettes/limma/inst/doc/usersguide.pdf)
 * **diffexp_Sig_results.txt**: Text file containing the name, statistic, p-value and adjusted p-value of each significantly differentially expressed feature. 
