@@ -52,6 +52,9 @@ The Network Enrichment tool introduces protein-protein interaction data into the
 
 #### References
 
+* Al-Shahrour, F., Díaz-Uriarte, R. & Dopazo, J. (2005). Discovering molecular functions significantly related to phenotypes by combining gene expression data and biological information. Bioinformatics 21: 2988-2993
+
+
 ## Gene Set Network Enrichment
 
 You have obtained a ranked list of proteins or genes ordered from some particular experiment (e.g. they are the result of a differential expression analysis, from a GWAS or they have an interesting impact on phenotype like cell cycle, etc). From this list of proteins/genes, you want to use protein-protein interaction data to find out their possible role as a protein complex, as a signaling pathway, etc. Gene Set Network Enrichment looks for significant subnetworks of protein-protein interactions within a list of ranked genes/proteins to find out their possible role as a protein complex, as a signalling pathway, etc.
@@ -61,3 +64,5 @@ The program also offers the option of defining seed genes. These seed genes are 
 Moreover, the result is presented in a network viewer box. Different layouts are possible that implement different algorithms for distributing the net components in different ways. Furthermore, different backgrounds, including different cell views over which the network can be represented.
 
 #### References
+
+* García-Alonso L, Alonso R, Vidal E, Amadoz A, de María A, Minguez P, Medina I, Dopazo J. (2012). Discovering the hidden sub-network component in a ranked list of genes or proteins derived from genomic experiments. Nucleic Acids Res. 1;40(20):e158.
