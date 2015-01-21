@@ -1,4 +1,4 @@
-We present a tool for preprocessing microarray gene expression or SNP data. The purpose of this step is to shape your data in a distribution which will be suitable in further steps of the analysis. It analyses the data, suggests the most appropriate transformations and proceeds with them after user agreement. Also this set of tools allows us to preprocess any matrix for clinical or biological data. 
+We present a tool for preprocessing  gene expression or SNP data. The purpose of this step is to shape your data in a distribution which will be suitable in further steps of the analysis. It analyses the data, suggests the most appropriate transformations and proceeds with them after user agreement. Also this set of tools allows us to preprocess any matrix for clinical or biological data. 
 
 
 The normal preprocessing steps include: 
