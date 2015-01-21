@@ -1,4 +1,6 @@
-We present here the set of Expression tools in **Babelomics**, including Clustering, Class prediction and Differential Expression for expression microarrays and RNA-Seq data. You will find the specific tutorial of each tool by clicking in its name.
+We present here the set of Expression tools in **Babelomics**, including Clustering, Class prediction and Differential Expression for expression microarrays and RNA-Seq data. 
+
+You will find the specific tutorial of each tool by clicking in its name.
 
 * **[Clustering](Tutorial Clustering)**: Clustering is the task of grouping a set of objects in such a way that objects in the same group or cluster are more similar to each other than to those in other groups. The **Babelomics** clustering tool allows us to choose if we want to cluster the genes or the samples, to select the method and also the distance. For further information please refer to [[Clustering]].
 
