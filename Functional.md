@@ -33,7 +33,7 @@ Network Enrichment performs two different and complementary types of analysis to
 
 2. Evaluates the list’s cooperative behaviour as a functional module. Network Enrichment calculates the MCN, the minimum network that connects the proteins/genes in the list using or without using an external nodes (a non-listed protein) to connect nodes in the list. The topology of this network is evaluated by comparing distributions of node parameters of this MCN against a set of random MCNs with same size range. This approach is similar to other’s tools for functional enrichment analysis such as GO Enrichment with the difference of not having pre-annotated functional modules to evaluate, instead Network Enrichment has to build it, that is the MCN.
 
-* **[Input form - Steps - Output results](Functional: Network Enrichment (SNOW))**
+* **[Input form - Steps - Output results](https://github.com/babelomics/babelomics/wiki/network-enrichment-(snow))**
 
 ## Gene Set Network Enrichment
 
