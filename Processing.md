@@ -7,7 +7,8 @@
 
 **INPUT**
 
-The necessary input data is the matrix of RNA-Seq raw counts, upload as a *Data matrix Expression* data type. The matrix should include a tag indicating the names of the columns. Optionally the length of the genes or transcripts can be also included, upload as *ID list ranked* data type. For more information in data types please click [here](Data types).
+* Matrix of RNA-Seq raw counts, upload as a *Data matrix Expression* data type. The matrix should include a tag indicating the names of the columns. 
+* Optionally, the length of the genes or transcripts can be also included, upload as *ID list ranked* data type. For more information in data types please visit [[Data types]].
 
 **STEPS**
 
@@ -20,6 +21,13 @@ The necessary input data is the matrix of RNA-Seq raw counts, upload as a *Data 
 
 **OUTPUT**
 
+* **Job information**: Gives information about the job.
+* **Input parameters**: Gives information about the parameters used as input.
+* **RNA composition before normalization**:  Only displayed when the length of the genetic features is available. RNA composition plot of the data set before the normalization process is applied. This plot gives information about the [RNA composition bias](Preprocessing for RNA-Seq). For more information on the plot please refer to the [NOISeq package user's guide](http://www.bioconductor.org/packages/release/bioc/vignettes/NOISeq/inst/doc/NOISeq.pdf)
+* **RNA composition after normalization**: Only displayed when the length of the genetic features is available. RNA composition plot of the data set after the normalization process is applied. This plot gives information about the [RNA composition bias](Preprocessing for RNA-Seq). For more information on the plot please refer to the [NOISeq package user's guide](http://www.bioconductor.org/packages/release/bioc/vignettes/NOISeq/inst/doc/NOISeq.pdf)
+* **Boxplot of expression values before normalization**: Boxplot displaying the distribution of the expression values before the normalization process is applied. Each box represents a sample and the expression values are represented in logarithmic scale.
+* **Boxplot of expression values after normalization**: Boxplot displaying the distribution of the expression values after the normalization process is applied. Each box represents a sample and the expression values are represented in logarithmic scale.
+* **Normalized data results**: Matrix of the normalized expression values for each genetic feature and sample. It has the same dimension as the input data matrix. The header includes information about the normalization method applied. 
 
 ## Microarray - One channel normalization
 
