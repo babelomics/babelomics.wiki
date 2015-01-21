@@ -13,9 +13,8 @@
 
 <br>
 #### OUTPUT 
-- [Input data] (Clustering. Input data)
-- [Clusters in newick format] (Clustering. Clusters in newick format)
-- [Cluster images] (Clustering. Cluster images)
+- [Train] (Class prediction. Train)
+- [Test] (Class prediction. Test)
 
 
 <br>
