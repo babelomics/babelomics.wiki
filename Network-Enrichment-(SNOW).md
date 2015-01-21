@@ -1,8 +1,8 @@
 
 
-* [Input form](functional-network-enrichment#input-form)
-* [Steps](functional-network-enrichment#steps)
-* [Interpreting the output results](functional-network-enrichment#interpreting-the-output-results)
+* [Input form](network-enrichment#input-form)
+* [Steps](network-enrichment#steps)
+* [Interpreting the output results](network-enrichment#interpreting-the-output-results)
 
 ***
 
