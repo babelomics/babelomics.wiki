@@ -1,5 +1,3 @@
-## A. Methods
-
-## B. Input form
-
-## C. Output results
+## Input form
+## Steps
+## Interpreting the output results
