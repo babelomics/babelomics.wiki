@@ -1,8 +1,8 @@
 
 
 * [Input form](network-enrichment-(snow)#input-form)
-* [Steps](network-enrichment#steps)
-* [Interpreting the output results](network-enrichment#interpreting-the-output-results)
+* [Steps](network-enrichment-(snow)#steps)
+* [Interpreting the output results](network-enrichment-(snow)#interpreting-the-output-results)
 
 ***
 
