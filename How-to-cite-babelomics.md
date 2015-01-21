@@ -5,8 +5,9 @@ Please, use the following convention to cite Babelomics and the corresponding to
 Or something with a similar meaning that acknowledges both the method and Babelomics.
 
 ## The references for the different analyses are:
-* **RNA-seq normalization**: Tarazona, S., Garcia-Alcalde, F., Dopazo, J., Ferrer, A. and Conesa, A. (2011) Differential expression in RNA-seq: a matter of depth. [Genome Res] (http://www.ncbi.nlm.nih.gov/pubmed/21903743), 21, 2213-2223.
-* **Clustering with the SOTA method**: Herrero J, Valencia A, Dopazo J (2001) A hierarchical unsupervised growing neural network for clustering gene expression patterns. [Bioinformatics](http://www.ncbi.nlm.nih.gov/pubmed/11238068). 17(2):126-36
+* **Processing/RNA-seq normalization**: Tarazona, S., Garcia-Alcalde, F., Dopazo, J., Ferrer, A. and Conesa, A. (2011) Differential expression in RNA-seq: a matter of depth. [Genome Res] (http://www.ncbi.nlm.nih.gov/pubmed/21903743), 21, 2213-2223.
+* **Expression/Clustering with the SOTA method**: Herrero J, Valencia A, Dopazo J (2001) A hierarchical unsupervised growing neural network for clustering gene expression patterns. [Bioinformatics](http://www.ncbi.nlm.nih.gov/pubmed/11238068). 17(2):126-36
+* **Expression/Class Prediction**: Medina I, Montaner D, Tárraga J, Dopazo J. (2007) Prophet, a web-based tool for class prediction using microarray data. [Bioinformatics] (http://www.ncbi.nlm.nih.gov/pubmed/17138587) 1;23(3):390-1
 * For the rest of the analyses, please refer to the original publications of the corresponding method. More details in the Tutorial pages. 
 
 ## References for Babelomics 
