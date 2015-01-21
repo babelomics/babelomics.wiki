@@ -3,6 +3,8 @@
 * Matrix of RNA-Seq raw counts, upload as a *Data matrix Expression* data type. The matrix should include a tag indicating the names of the columns. 
 * Optionally, the length of the genes or transcripts can be also included, upload as *ID list ranked* data type. For more information in data types please visit [[Data types]].
 
+<br>
+
 **STEPS**
 
 1. Select your data to normalize. **REMEMBER: Data type should be *Data matrix Expression*.**
@@ -11,6 +13,8 @@
 4. Select the output folder. **REMEMBER: Use a different folder for each job.**
 5. Choose job name and specify a description for the job if desired.
 6. Press Run button.
+
+<br>
 
 **OUTPUT**
 
