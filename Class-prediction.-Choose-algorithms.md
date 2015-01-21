@@ -1,4 +1,4 @@
-Choice the algorithm to proceed with one of the four prediction methods: SVM, KNN, Random forest.
+Choice the algorithm to proceed with one of the four prediction methods:
 
 * *Support Vector Machines (SVM)*
 * *Nearest neighbour (KNN)*
