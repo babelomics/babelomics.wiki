@@ -15,7 +15,7 @@
 <br>
 #### OUTPUT 
 - [Input parameters] (Class comparison. Input parameters)
-- [Output files] (Class comparison. T-test output files)
+- [Output files] (Class comparison. Output files)
 - [Significant results] (Class comparison. Significant results)
 - [Continue processing] (Class comparison. Continue processing)
 
