@@ -1,26 +1,37 @@
-*Go to Edit web form in the _Preprocessing_ menu, select the dataset to add variables and press in _Create new variable_:*
+Editing your data is the way to introduce information about the experimental design and the data factors into **Babelomics**.
+Information about the experimental design or different classes into which your samples are divided is compulsory before introducing your data in some of the **Babelomics** tools, as, among others, the Differential expression or the Class prediction tools.
+
+Follow the following steps to edit your data file in **Babelomics**.
 
 
+**1-** Select the *Processing* button in the upper bar of the **Babelomics** web. 
 
+[[images/edit_data/bab5_edit_0.png]]
 
-*Now you are asked for a name for the new variable and a type values can be:CATEGORICAL, NUMERIC or STRING, i.e. _phenotype_ with type CATEGORICAL, this type is used in analysis like Differential expression or predictors*
+**2-** Select the *Edit your uploaded data* under the *Edit* menu.
 
-!
+[[images/edit_data/bab5_edit_1.png]]
 
+**3-** Select the data you want to edit by navigating through your folders and pressing th *OK* button.
 
-*Now yo can create the variables you want:*
+[[images/edit_data/bab5_edit_2.png]]
 
+**4-** Select the type of attribute you are creating.
 
+[[images/edit_data/bab5_edit_3a.png]]
 
+**5-**  Select the name of the attribute you are creating in the *Attribute name* box. Press the button with a green + sign.
 
-*And then click int the button for open the edition table:*
+[[images/edit_data/bab5_edit_3b.png]] [[images/edit_data/bab5_edit_4.png]]
 
+**6-** A new column named as your attibute will appear. 
 
+[[images/edit_data/bab5_edit_5.png]]
 
+**7-** Introduce the values of your attribute for each one of the samples in the data. 
 
-*And then assign the variables to the samples:*
+[[images/edit_data/bab5_edit_6.png]]
 
+**8-** Select the *Save attributes* button. When the message *Saved successfully* appears, your data will be edited and you can leave the page.
 
-
-
-*Note: Babelomics doesn't allow blanks into variables names.*
+[[images/edit_data/bab5_edit_7.png]]
