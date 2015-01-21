@@ -21,8 +21,8 @@
 - [Other actions] (Single Enrichment. Other actions)
 
 
-
-**[[Clustering. Worked examples and exercises]]
+<br>
+**[[Clustering. Worked examples and exercises]]**
 
 
 
