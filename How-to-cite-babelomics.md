@@ -5,10 +5,9 @@ Please, use the following convention to cite Babelomics and the corresponding to
 Or something with a similar meaning that acknowledges both the method and Babelomics.
 
 ## The references for the different analyses are:
-* **Processing/RNA-seq normalization**: Tarazona, S., Garcia-Alcalde, F., Dopazo, J., Ferrer, A. and Conesa, A. (2011) Differential expression in RNA-seq: a matter of depth. [Genome Res] (http://www.ncbi.nlm.nih.gov/pubmed/21903743), 21, 2213-2223.
 * **Expression/Clustering with the SOTA method**: Herrero J, Valencia A, Dopazo J (2001) A hierarchical unsupervised growing neural network for clustering gene expression patterns. [Bioinformatics](http://www.ncbi.nlm.nih.gov/pubmed/11238068). 17(2):126-36
 * **Expression/Class Prediction**: Medina I, Montaner D, Tárraga J, Dopazo J. (2007) Prophet, a web-based tool for class prediction using microarray data. [Bioinformatics] (http://www.ncbi.nlm.nih.gov/pubmed/17138587) 1;23(3):390-1
-* **Functional/Single enrichment**: 
+* **Functional/Single enrichment**: Al-Shahrour F, Díaz-Uriarte R, Dopazo J. (2004) FatiGO: a web tool for finding significant associations of Gene Ontology terms with groups of genes. [Bioinformatics] (http://www.ncbi.nlm.nih.gov/pubmed/14990455) 20(4):578-80.
 * **Functional/Gene set Enrichment**: Al-Shahrour F, Arbiza L, Dopazo H, Huerta-Cepas J, Mínguez P, Montaner D, Dopazo J. (2007) From genes to functional classes in the study of biological systems. [BMC Bioinformatics.] (http://www.ncbi.nlm.nih.gov/pubmed/17407596) 8:114.
 * **Functional/Network Enrichment**: Minguez P, Götz S, Montaner D, Al-Shahrour F, Dopazo J.(2009) SNOW, a web-based tool for the statistical analysis of protein-protein interaction networks. [Nucleic Acids Res.] (http://www.ncbi.nlm.nih.gov/pubmed/19454602) 37(Web Server issue):W109-14 
 * **Functional/Gene set Network Enrichment**: García-Alonso L, Alonso R, Vidal E, Amadoz A, de María A, Minguez P, Medina I, Dopazo J. (2012) Discovering the hidden sub-network component in a ranked list of genes or proteins derived from genomic experiments. [Nucleic Acids Res.] (http://www.ncbi.nlm.nih.gov/pubmed/22844098) 40(20):e158
@@ -17,7 +16,7 @@ Or something with a similar meaning that acknowledges both the method and Babelo
 ## References for Babelomics 
 Use one of these, preferentially most recent one:
 
-* Medina, I., Carbonell, J., Pulido, L., Madeira, S.C., Goetz, S., Conesa, A., Tarraga, J., Pascual-Montano, A., Nogales-Cadenas, R., Santoyo, J.,  García F, Marbà M, Montaner D, Dopazo J. (2010) Babelomics: an integrative platform for the analysis of transcriptomics, proteomics and genomic data with advanced functional profiling. Nucleic Acids Res, 38, W210-213
+* Medina, I., Carbonell, J., Pulido, L., Madeira, S.C., Goetz, S., Conesa, A., Tarraga, J., Pascual-Montano, A., Nogales-Cadenas, R., Santoyo, J.,  García F, Marbà M, Montaner D, Dopazo J. (2010) Babelomics: an integrative platform for the analysis of transcriptomics, proteomics and genomic data with advanced functional profiling. [Nucleic Acids Res.] (http://www.ncbi.nlm.nih.gov/pubmed/20478823) 38(Web Server issue):W210-213
 
 * Al-Shahrour F, Carbonell J, Minguez P, Goetz S, Conesa A, Tárraga J, Medina I, Alloza E, Montaner D, Dopazo J. (2008) Babelomics: advanced functional profiling of transcriptomics, proteomics and genomics experiments.
 [Nucleic Acids Res.] (http://www.ncbi.nlm.nih.gov/pubmed/18515841) 36(Web Server issue):W341-6
