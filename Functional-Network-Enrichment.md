@@ -8,7 +8,7 @@
 
 ## Input form
 
-[[images/snow/input/inputdata.png|height=500px]]
+[[images/snow/input/inputdata.png]]
 
 ## Steps
 
