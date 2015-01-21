@@ -21,7 +21,12 @@ Available normalization methods in **Babelomics** are:
 methods for high density oligonucleotide array data based on variance and bias.
 Bioinformatics. 2003 Jan 22;19(2):185-93. PubMed PMID: 12538238.
 
+* Law CW, Chen Y, Shi W, Smyth GK. voom: Precision weights unlock linear model
+analysis tools for RNA-seq read counts. Genome Biol. 2014 Feb 3;15(2):R29. 
+
 * Robinson MD, McCarthy DJ, Smyth GK. edgeR: a Bioconductor package for
 differential expression analysis of digital gene expression data. Bioinformatics.
 2010 Jan 1;26(1):139-40. doi: 10.1093/bioinformatics/btp616. Epub 2009 Nov 11.
 PubMed PMID: 19910308; PubMed Central PMCID: PMC2796818.
+
+* Ritchie ME, Phipson B, Wu D, Hu Y, Law CW, Shi W, and Smyth GK. limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Research. 2015; 43 (accepted 6 January 2015).
