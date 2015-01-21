@@ -1,4 +1,6 @@
-                                                                        Go back to the [Functional](functional) page
+
+|Go back to the [Functional](functional) page|
+| -----------:|
 
 * [Input form](functional-gene-set-network-enrichment#input-form)
 * [Steps](functional-gene-set-network-enrichment#steps)
