@@ -6,7 +6,7 @@ Or something with a similar meaning that acknowledges both the method and Babelo
 
 ## The references for the different analyses are:
 * **RNA-seq normalization**: Tarazona, S., Garcia-Alcalde, F., Dopazo, J., Ferrer, A. and Conesa, A. (2011) Differential expression in RNA-seq: a matter of depth. Genome Res, 21, 2213-2223.
-* **Clustering with the SOTA method**: Herrero J, Valencia A, Dopazo J (2001) J.A hierarchical unsupervised growing neural network for clustering gene expression patterns. Bioinformatics. 17(2):126-36
+* **Clustering with the SOTA method**: Herrero J, Valencia A, Dopazo J (2001) A hierarchical unsupervised growing neural network for clustering gene expression patterns. [Bioinformatics](http://www.ncbi.nlm.nih.gov/pubmed/11238068). 17(2):126-36
 * For the rest of the analyses, please refer to the original publications of the corresponding method. More details in the Tutorial pages. 
 
 ## References for Babelomics 
