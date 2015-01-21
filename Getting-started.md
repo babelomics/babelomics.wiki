@@ -14,7 +14,7 @@ In order to use the Babelomics web tool you need to be logged in. If you do not 
 
 **What difference is there between an anonymous user and a signed up user?**
 
-If you log in as anonymous user, you can access all the functionalities and tools of the Babelomics web tool. However, you will need to download the processed data and the results of your analyses to your local computer because your data will be lost when you finish your session. 
+If you log in as anonymous user, you can access all the functionalities and tools of the Babelomics web tool. However,  your data will be lost when you finish your session, so you will need to download the processed data and the results of your analyses to your local computer. 
 If you create an account, you are given 10Gb of free disk space where you can save your data and results for future sessions. 
 
 <br>
