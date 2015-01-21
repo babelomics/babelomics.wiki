@@ -10,6 +10,14 @@
 
 [[images/snow/input/inputdata.png]]
 
+[[images/snow/input/inputfile.png]]
+
+[[images/snow/input/inputparameters.png]]
+
+[[images/snow/input/jobinfo.png]]
+
+[[images/snow/input/launch.png]]
+
 ## Steps
 
 Network Enrichment performs two different and complementary types of analysis to the list of proteins/genes submitted:
