@@ -51,8 +51,6 @@ The pipeline uses the `limma` package (*Ritchie et al., 2015*) and includes the 
 
 
 * Law CW, Chen Y, Shi W, Smyth GK. voom: Precision weights unlock linear model
-analysis tools for RNA-seq read counts. Genome Biol. 2014 Feb 3;15(2):R29. doi:
-10.1186/gb-2014-15-2-r29. PubMed PMID: 24485249; PubMed Central PMCID:
-PMC4053721.
+analysis tools for RNA-seq read counts. Genome Biol. 2014 Feb 3;15(2):R29. 
 
 * Ritchie ME, Phipson B, Wu D, Hu Y, Law CW, Shi W, and Smyth GK. limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Research. 2015; 43 (accepted 6 January 2015).
