@@ -1,0 +1,1 @@
+Select how you want to cluster input data. You can choose samples and/or genes.
