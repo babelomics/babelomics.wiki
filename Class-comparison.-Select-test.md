@@ -5,4 +5,4 @@ Select test that you want to perform:
 * *Multi-classes*: ANOVA, limma.
 
 
-See **[Differential Expression methods]((Differential Expression for arrays))** section for detailed information about tests.
+See **[Differential Expression]((Differential Expression for arrays))** section for detailed information about methods.
