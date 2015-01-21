@@ -1,6 +1,5 @@
-Here you can select the dataset you want to cluster. 
-
-Input data matrix should be in a plain text and tab-separated file as following: 
+* Here you can select the dataset you want to cluster. 
+* Input data matrix should be in a plain text and tab-separated file as following: 
 
 ```
 #NAMES  Cond1    Cond2   Cond3   Cond4   Cond5  Cond6
