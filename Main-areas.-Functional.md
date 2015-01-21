@@ -1,9 +1,9 @@
 Tools for the functional interpretation of the genomic data: 
 
-1. [Single Enrichment](main-areas.-functional#single-enrichment), which has the menus for the three main CellMaps functions.
-2. [Gene Set Enrichment](main-areas.-functional#gene-set-enrichment), which includes the options for commonly used functions like editing and configuring the network layouts and its elements.
-3. [Network Enrichment](main-areas.-functional#network-enrichment), the visualization window that displays the network.
-4. [Gene Set Network Enrichment](main-areas.-functional#gene-set-network-enrichment) (on the right), which allows to configure the default network visualization and to integrate attributes information. 
+* [Single Enrichment](main-areas.-functional#single-enrichment)
+* [Gene Set Enrichment](main-areas.-functional#gene-set-enrichment)
+* [Network Enrichment](main-areas.-functional#network-enrichment)
+* [Gene Set Network Enrichment](main-areas.-functional#gene-set-network-enrichment) 
 
 
 ***
