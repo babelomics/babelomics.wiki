@@ -13,7 +13,7 @@ Or something with a similar meaning that acknowledges both the method and Babelo
 * **Functional/Gene set Enrichment**: Al-Shahrour F, Arbiza L, Dopazo H, Huerta-Cepas J, Mínguez P, Montaner D, Dopazo J. (2007) From genes to functional classes in the study of biological systems. [BMC Bioinformatics.] (http://www.ncbi.nlm.nih.gov/pubmed/17407596) 8:114.
 * **Functional/Network Enrichment**: Minguez P, Götz S, Montaner D, Al-Shahrour F, Dopazo J.(2009) SNOW, a web-based tool for the statistical analysis of protein-protein interaction networks. [Nucleic Acids Res.] (http://www.ncbi.nlm.nih.gov/pubmed/19454602) 37(Web Server issue):W109-14 
 * **Functional/Gene set Network Enrichment**: García-Alonso L, Alonso R, Vidal E, Amadoz A, de María A, Minguez P, Medina I, Dopazo J. (2012) Discovering the hidden sub-network component in a ranked list of genes or proteins derived from genomic experiments. [Nucleic Acids Res.] (http://www.ncbi.nlm.nih.gov/pubmed/22844098) 40(20):e158
-* **For the rest of the analyses**, please refer to the original publications of the corresponding method. More details in the Tutorial pages. 
+* **For the rest of the analyses**, please refer to the original publications of the corresponding method. More details in the [Tutorial] (https://github.com/babelomics/babelomics/wiki) pages. 
 
 ## References for Babelomics 
 Use one of these, preferentially most recent one:
