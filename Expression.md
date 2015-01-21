@@ -1,42 +1,14 @@
-## Clustering
-There are two classes of problems extensively addressed in the genomic data field: **supervised** and **unsupervised** problems.  We talk about **unsupervised** problems when we do not know beforehand (or it is not part of our hypothesis) the structure of classes that our data set has. 
+We present here the set of Expression tools in **Babelomics**, including Clustering, Class prediction and Differential Expression for expression microarrays and RNA-Seq data. 
 
-Typical examples of unsupervised problems would be the definition of the molecular variability of a population of bacteria, or finding the groups of co-expressing genes. In none of these cases we know beforehand if we are going to find one unique group of homogeneous individuals or many groups, and we do not have an idea of how many individuals per group we are going to find (in case of discovering groups). This type of problems are known as **unsupervised or class discovery** problems.
+* **[Clustering](Tutorial Clustering)**: Clustering is the task of grouping a set of objects in such a way that objects in the same group or cluster are more similar to each other than to those in other groups. The **Babelomics** clustering tool allows us to choose if we want to cluster the genes or the samples, to select the method and also the distance. For further information please refer to [[Clustering]].
 
-* **[Input form - Steps - Output results](Tutorial Clustering)** 
+* **[Class prediction](Tutorial Class prediction)**: The class prediction tool builds prediction rules based on some features (as expression of genetic features) and uses them for further sample classification. For more information see [[Class prediction]].
 
+* **[Differential expression for arrays](Tutorial Differential Expression for arrays)**: **Babelomics**' set of tools for differential gene expression analysis for microarrays allows us to find genes differentially expressed among different classes, find differential gene expression related to a continuous variable or explore gene expression related to a survival time. For further information about these topics see [[Differential Expression for arrays]].
 
-
-## Class prediction
-
-* **[Input form - Steps - Output results](Tutorial Class prediction)** 
-
-
-## Differential Expression
-
-When performing an experiment with different conditions, scientists are expecting to determine the changes occurring in the cells at the expression level of genes or transcripts. This is achieved by searching for differentially expressed genetic features, that is, features with levels of expression significantly different.
-
-**Babelomics** allows us to perform differential expression analyses for Microarray and RNA-Seq data. 
-
-### Arrays
-**Babelomics**' set of tools for differential gene expression analysis for microarrays allows us to adress **three** different _experimental contexts_ :
- 
-1. **You can find genes differentially expressed in one, between two or more than two classes.** 
-
-2. Another kind of data that you can handle with our tools are those concerned with differential **gene expression related to a continuous variable**. 
-
-3. Other analysis that can be done is to explore **gene expression related to a survival time**.
-
-
-* **[Input form - Steps - Output results](Tutorial Differential Expression for arrays)** 
+* **[Differential expression for RNA-Seq](Tutorial Differential Expression for RNA-Seq)**: The differential expression tool for RNA-Seq in **Babelomics** allows us to compare the expression of a genetic feature (gene, transcript, etc.) between two different cases. For further information on the tool please visit [[Differential Expression for RNA Seq]].
 
 
 
 
-###  RNA-Seq
-
-The differential expression tool for RNA-Seq in **Babelomics** allows us to compare the expression of a genetic feature (gene, transcript, etc.) between two different cases. 
-
-
-* **[Input form - Steps - Output results](Tutorial Differential Expression for RNA-Seq)** 
 
