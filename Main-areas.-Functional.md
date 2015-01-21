@@ -2,7 +2,7 @@ Tools for the functional interpretation of the genomic data.
 CellMaps web comprises four components (see image below). From the top to the bottom: 
 
 1. [Single Enrichment](main-areas.-functional#single-enrichment), which has the menus for the three main CellMaps functions.
-2. [Gene Set  Enrichment](main-areas.-functional#gene-set-enrichment), which includes the options for commonly used functions like editing and configuring the network layouts and its elements.
+2. [Gene Set Enrichment](main-areas.-functional#gene-set-enrichment), which includes the options for commonly used functions like editing and configuring the network layouts and its elements.
 3. [Network viewer](Main-areas.-Functional#wiki-network-viewer), the visualization window that displays the network.
 4. [Visualization settings box](Main-areas.-Functional#wiki-visualization-settings-box) (on the right), which allows to configure the default network visualization and to integrate attributes information. 
 
@@ -30,7 +30,7 @@ The GO Enrichment method (Al-Shahrour et al., 2004) was the first proposal for f
 * Al-Shahrour, F., Minguez, P., Vaquerizas, J.M., Conde, L. & Dopazo, J. (2005). BABELOMICS: a suite of web-tools for functional annotation and analysis of group of genes in high-throughput experiments. Nucleic Acids Research, 33 (Web Server issue): W460-W464
 * Al-Shahrour, F., Díaz-Uriarte, R. & Dopazo, J. (2004). FatiGO: a web tool for finding significant associations of Gene Ontology terms with groups of genes. Bioinformatics 20: 578-580
 
-## Gene Set  Enrichment
+## Gene Set Enrichment
 
 Gene set methods are much more sensitive than single enrichment methods in detecting gene sets (defined as sets of genes with a common annotation) with a collective behaviour in a genomic experiment. These methods very efficiently detect gene sets (annotations) that are consistently associated to high or low values in a ranked list of genes. 
 
