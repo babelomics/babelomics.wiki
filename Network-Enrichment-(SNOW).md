@@ -29,7 +29,7 @@
 4. **Job information** Give a name to the job and tell the folder where the resulting files should be saved.
 [[images/snow/input/jobinfo.png]]
 
-5. **Launch job** Press launch button and wait until the results is finished. A normal job may last approximately less than two minutes but the time may vary depending on the size of the list. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. 
+5. **Launch job** Press launch button and wait until the results is finished. A normal job may last approximately less than two minutes but the time may vary depending on the size of the list. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. When the analysis is finished, you will see the label "Ready". Then, click on it and you will be redirected to the results page.
 [[images/snow/input/launch.png]]
 
 
