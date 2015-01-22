@@ -15,9 +15,11 @@
 [[images/snow/input/inputfile.png]]
 
 3. **Select your method parameters**
-   * Nature of your list (Proteins/Transcripts). Tell SNOW whether you submit a list of proteins or genes
+   * Nature of your list (Proteins/Transcripts). Tell the program whether you submit a list of proteins or genes
+   * Select your specie. Choose the organism that you are studying.
    * Select interactome. Choose the interactome you want to use in the analysis. There are two possibilities: a non-curated interactome (all ppis) and a curated interactome (ppis detected by at least two methods). See SNOW paper for more information about their generation. 
-   * Introduce external proteins (yes or not). This option (Max number of external proteins introduced) is to tell SNOW how it should generate the Minimal Connected Network (MCN). This network is generated calculating the shortest paths among all the pairs of proteins/genes in your list. Only some of the shortest path will be added to the MCN, the ones that join two elements in the list directly and the ones that join two elements by an external node (a gene that is not in your list).
+   * Introduce external proteins (yes or not). This option is to indicate how the Minimal Connected Network (MCN) should be generated. The MCN is generated calculating the shortest paths among all the pairs of proteins/genes in your list. Only some of the shortest path will be added to the MCN, the ones that join two elements in the list directly (select ´no´) or the ones that join two elements by an external node (select ´yes´). External nodes are genes that are not in your list, but is a direct intermediate between them. 
+
 
 [[images/snow/input/inputparameters.png]]
 
