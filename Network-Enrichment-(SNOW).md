@@ -73,5 +73,7 @@ Different layouts are possible that implement different algorithms for distribut
 ***
 
 |Go back to the [Functional](functional) page|
+| -----------:|
+
 |Go back to the [Home](babelomics) page|
 | -----------:|
