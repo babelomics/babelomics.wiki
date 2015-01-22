@@ -53,6 +53,9 @@ Network Enrichment performs two different and complementary types of analysis to
 
 The resulting subnetwork is presented in a network viewer box. Different layouts are possible that implement different algorithms for distributing the network components in different ways. Furthermore, it includes different backgrounds, like different cell views over which the network can be represented.
 
+
+For a detailed information of how to use the network viewer, you can have a look at the [network viewer toolbar](https://github.com/opencb/cell-maps/wiki/User-Manual#tool-bar) documentation. The network viewer is a module of the [CellMaps](http://cellmaps.babelomics.org/), a web platform for visualising biological networks developed in our lab.
+
 ***
 
 |Go back to the [Functional](functional) page|
