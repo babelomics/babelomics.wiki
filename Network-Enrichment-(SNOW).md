@@ -51,11 +51,9 @@ Network Enrichment performs two different and complementary types of analysis to
 
 * Evaluates the role of the list within the interactome. It evaluates the global degree of connections, centrality and clustering by comparing the distributions of nodes of the list versus the complete distribution of these parameters among the interactome. The topological parameters calculated here account for different biological properties. For example, essential genes tend to code for proteins with high betweenness centrality, connection degree but low clustering coefficient, however, genes coding for protein complexes show high clustering coefficient but lower betweenness centrality. 
 
-The resulting subnetwork is presented in a network viewer box. Different layouts are possible that implement different algorithms for distributing the network components in different ways. Furthermore, it includes different backgrounds, like different cell views over which the network can be represented.
-
+* **Network viewer:** The resulting subnetwork is presented in a network viewer box. Note that the nodes from your list are rounded and coloured in grey, whereas the external nodes added as intermediate are squares with white color.
 [[images/snow/output/viewer.png]]
-
-By using the toolbar, you can select nodes or edges and change the its visual properties such as the color, size, shape, etc. For a detailed information of how to use the network viewer, you can have a look at the [network viewer toolbar](https://github.com/opencb/cell-maps/wiki/User-Manual#tool-bar) documentation. The network viewer is a module of the [CellMaps](http://cellmaps.babelomics.org/), a web platform for visualising biological networks developed in our lab.
+Different layouts are possible that implement different algorithms for distributing the network components in different ways. Furthermore, it includes different backgrounds, like different cell views over which the network can be represented. By using the toolbar, you can select nodes or edges and change the its visual properties such as the color, size, shape, etc. For a detailed information of how to use the network viewer, you can have a look at the [network viewer toolbar](https://github.com/opencb/cell-maps/wiki/User-Manual#tool-bar) documentation. The network viewer is a module of the [CellMaps](http://cellmaps.babelomics.org/), a web platform for visualising biological networks developed in our lab.
 
 ***
 
