@@ -18,7 +18,10 @@
    * Nature of your list (Proteins/Transcripts). Tell the program whether you submit a list of proteins or genes
    * Select your specie. Choose the organism that you are studying.
    * Select interactome. Choose the interactome you want to use in the analysis. There are two possibilities: a non-curated interactome (all ppis) and a curated interactome (ppis detected by at least two methods). See SNOW paper for more information about their generation. 
-   * Introduce external proteins (yes or not). This option is to indicate how the Minimal Connected Network (MCN) should be generated. The MCN is generated calculating the shortest paths among all the pairs of proteins/genes in your list. Only some of the shortest path will be added to the MCN, the ones that join two elements in the list directly (select ´no´) or the ones that join two elements by an external node (select ´yes´). External nodes are genes that are not in your list, but is a direct intermediate between them. 
+   * Introduce external proteins (yes or not). This option is to indicate how the Minimal Connected Network (MCN) should be generated. The MCN is generated calculating the shortest paths among all the pairs of proteins/genes in your list. Only some of the shortest path will be added to the MCN, the ones that join two elements in the list directly (select ´no´) or the ones that join two elements by an external node (select ´yes´). External nodes are genes that are not in your list, but are direct intermediates between them.
+   * Side of the test. Choose the side for the Kolmogorov-Smirnov (KS) test, which is used to compare the distribution of the topological values between:
+         * Genes of your list versus rest of genes in the interactome (test 1: role within the interactome)
+         * Genes in the MCN versus random networks (test 2: list’s cooperative behaviour as a functional module) 
 
 
 [[images/snow/input/inputparameters.png]]
@@ -33,10 +36,9 @@
 
 Network Enrichment performs two different and complementary types of analysis to the list of proteins/genes submitted:
 
-* Evaluates the list’s cooperative behaviour as a functional module. Network Enrichment calculates the MCN, the minimum network that connects the proteins/genes in the list using or without using an external nodes (a non-listed protein) to connect nodes in the list. The topology of this network is evaluated by comparing distributions of node parameters of this MCN against a set of random MCNs with same size range. This approach is similar to other’s tools for functional enrichment analysis such as GO Enrichment with the difference of not having pre-annotated functional modules to evaluate, instead Network Enrichment has to build it, that is the MCN.
+* Analysis 1: Evaluates the role of the list within the interactome. Network Enrichment study of the topological role of your genes within the protein interactome. It evaluates the global degree of connections, centrality and clustering by comparing the distributions of nodes of the list versus the complete distribution of these parameters among the interactome. 
 
-* Evaluates the role of the list within the interactome. Network Enrichment study of the topological role of your genes within the protein interactome. It evaluates the global degree of connections, centrality and clustering by comparing the distributions of nodes of the list versus the complete distribution of these parameters among the interactome. 
-
+* Analysis 2: Evaluates the list’s cooperative behaviour as a functional module. Network Enrichment calculates the MCN, the minimum network that connects the proteins/genes in the list using or without using an external nodes (a non-listed protein) to connect nodes in the list. The topology of this network is evaluated by comparing distributions of node parameters of this MCN against a set of random MCNs with same size range. This approach is similar to other’s tools for functional enrichment analysis such as GO Enrichment with the difference of not having pre-annotated functional modules to evaluate, instead Network Enrichment has to build it, that is the MCN.
 
 ## Interpreting the output results
 
