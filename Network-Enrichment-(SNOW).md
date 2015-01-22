@@ -47,9 +47,11 @@ Network Enrichment performs two different and complementary types of analysis to
 Network Enrichment performs two different and complementary types of analysis to the list of proteins/genes submitted:
 
 * **Results from test 1** Evaluates the role of the list within the interactome. It evaluates the global degree of connections, centrality and clustering by comparing the distributions of nodes of the list versus the complete distribution of these parameters among the interactome. The topological parameters calculated here account for different biological properties. For example, essential genes tend to code for proteins with high betweenness centrality, connection degree but low clustering coefficient, however, genes coding for protein complexes show high clustering coefficient but lower betweenness centrality. 
-
+[[images/snow/output/test1.png]]
 
 * **Results from test 2**  Evaluates the list’s cooperative behaviour as a functional module. Network Enrichment calculates the MCN, the minimum network that connects the proteins/genes in the list using or without using an external nodes (a non-listed protein) to connect nodes in the list. The topology of this network is evaluated by comparing distributions of node parameters of this MCN against a set of random MCNs with same size range. The number of components will tell you whether your MCN is within the 95% confidence interval. If it is below, then your MCN is highly relevant. 
+[[images/snow/output/test2.png]]
+
 
 * **Network viewer:** The resulting subnetwork is presented in a network viewer box. Note that the nodes from your list are rounded and coloured in grey, whereas the external nodes added as intermediate are squares with white color.
 [[images/snow/output/viewer.png]]
