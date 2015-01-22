@@ -3,6 +3,8 @@
 * [Input form](network-enrichment-(snow)#input-form)
 * [Steps](network-enrichment-(snow)#steps)
 * [Interpreting the output results](network-enrichment-(snow)#interpreting-the-output-results)
+* [Citing](network-enrichment-(snow)#citing)
+
 
 ***
 
@@ -62,6 +64,11 @@ Different layouts are possible that implement different algorithms for distribut
 
 * **Interactors information** Finally you will see a table with information regarding your genes/transcripts/proteins in the MCN (test 2)
 [[images/snow/output/inter_box.png]]
+
+## Citing
+
+* Minguez P, Götz S, Montaner D, Al-Shahrour F, Dopazo J. (2009). SNOW, a web-based tool for the statistical analysis of protein-protein interaction networks. Nucleic Acids Res. 37(Web Server issue):W109-14.
+
 
 ***
 
