@@ -46,6 +46,9 @@ Network Enrichment performs two different and complementary types of analysis to
 
 Network Enrichment performs two different and complementary types of analysis to the list of proteins/genes submitted:
 
+* **Job information and input parameters used** At the beginning of the results page, there is a short description of your analysis. 
+[[images/snow/output/info.png]]
+
 * **Results from test 1** Evaluates the role of the list within the interactome. It evaluates the global degree of connections, centrality and clustering by comparing the distributions of nodes of the list versus the complete distribution of these parameters among the interactome. The topological parameters calculated here account for different biological properties. For example, essential genes tend to code for proteins with high betweenness centrality, connection degree but low clustering coefficient, however, genes coding for protein complexes show high clustering coefficient but lower betweenness centrality. 
 [[images/snow/output/test1.png]]
 
