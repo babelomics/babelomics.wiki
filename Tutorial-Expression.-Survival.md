@@ -33,6 +33,7 @@
 
 ***
 
+<br><br><br>
 ### INPUT 
 #####Input data
 *Input data* should be a raw counts matrix upload as the data type *Data matrix expression*. See data types [here](Data Types).
