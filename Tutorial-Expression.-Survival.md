@@ -1,6 +1,6 @@
 
 
-* [Input form](Tutorial Expression. Survival#Censored variable)
+* [Input form](Tutorial Expression. Survival#### OUTPUT )
 * [Steps](network-enrichment-(snow)#steps)
 * [Interpreting the output results](network-enrichment-(snow)#interpreting-the-output-results)
 * [Citing](network-enrichment-(snow)#citing)
@@ -84,5 +84,4 @@ In this section you will find a reminder of the parameters or settings you have 
 * Genes are sorted according to their expression patterns in the same order as they are in the output file. Experimental conditions or arrays are ordered depending on their labels.
 - [Continue processing] (Survival. Continue processing)
 In this section you will send directly your results to  other tools in Babelomics.
-
 
