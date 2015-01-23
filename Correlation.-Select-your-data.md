@@ -1,3 +1,2 @@
-* First step is to select your data and the variable relative to the analysis. 
+First step is to select your data to analyze. 
 
-* This continuous variable provides  values associated to each array.
