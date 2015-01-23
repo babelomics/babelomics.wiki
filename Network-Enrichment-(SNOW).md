@@ -51,7 +51,7 @@ Remember that **Network Enrichment tool** performs two different and complementa
 
 The results page contains the following sections:
 
-* **Job information and input parameters used** A short description of your analysis. 
+* **Job information and input parameters** used. A short description of your analysis. 
 [[images/snow/output/info.png]]
 
 * **Results from test 1:** *Role of list within interactome of reference*. Evaluates the role of the list within the interactome. It evaluates the global degree of connections, centrality and clustering by comparing the distributions of nodes of the list versus the complete distribution of these parameters among the interactome. The topological parameters calculated here account for different biological properties. For example, essential genes tend to code for proteins with high betweenness centrality, connection degree but low clustering coefficient, however, genes coding for protein complexes show high clustering coefficient but lower betweenness centrality.
