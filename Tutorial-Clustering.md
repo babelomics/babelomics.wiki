@@ -1,5 +1,5 @@
 * [Input form](network-enrichment-(snow)#input-form)
-* [Steps](network-enrichment-(snow)#steps)
+* [Steps](tutorial-clustering#steps)
 * [Interpreting the output results](network-enrichment-(snow)#interpreting-the-output-results)
 * [Citing](network-enrichment-(snow)#citing)
 
