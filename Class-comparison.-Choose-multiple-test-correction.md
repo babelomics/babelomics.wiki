@@ -2,4 +2,4 @@
 
 * You can select between FDR (False Discovery Rate), Holmm, Hochberg, Bonferroni and BY (Benjamini and Yekutieli).
 
-* See **[Differential Expression]((Differential Expression for arrays))** section for detailed information about methods.
+* See **[Differential Expression](Differential Expression for arrays)** section for detailed information about methods.
