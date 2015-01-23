@@ -11,8 +11,8 @@
 ***
 
 #### INPUT 
-* [Input data] 
-* [Online example] 
+* [Input data](network-enrichment-(snow)#steps) 
+* [Online example](network-enrichment-(snow)#steps) 
 
 <br>
 #### STEPS
