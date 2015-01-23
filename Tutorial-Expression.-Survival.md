@@ -6,6 +6,8 @@
 * [Input data](tutorial-expression.-survival#input-data)
 * [Online example](tutorial-expression.-survival#online-example) 
 
+1. d
+1. d
 
 <br>
 #### STEPS
