@@ -19,10 +19,10 @@
 
 <br>
 #### OUTPUT 
-- [Input parameters] (Survival. Input parameters)
-- [Output files] (Survival. Output files)
-- [Significant results] (Survival. Significant results)
-- [Continue processing] (Survival. Continue processing)
+- [Input parameters](tutorial-expression.-survival#input-parameters)
+- [Output files](tutorial-expression.-survival#output-files)
+- [Significant results](tutorial-expression.-survival#significant-results)
+- [Continue processing](tutorial-expression.-survival#continue-processing)
 
 ***
 
