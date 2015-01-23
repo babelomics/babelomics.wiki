@@ -1,19 +1,10 @@
 
 
-* [Input form](tutorial-expression.-survival#first-step-is-to-select-your-data-to-analyze.)
-* [Steps](network-enrichment-(snow)#steps)
-* [Interpreting the output results](network-enrichment-(snow)#interpreting-the-output-results)
-* [Citing](network-enrichment-(snow)#citing)
-
-[Survival](Tutorial Expression. Survival#)
-
-
 ***
 
 #### INPUT 
-* [Input data](network-enrichment-(snow)#steps) 
-* [Online example](tutorial-expression.-survival#####Input data) 
-* [Online example](tutorial-expression.-survival#input-data) 
+* [Input data](tutorial-expression.-survival#input-data)
+* [Online example](tutorial-expression.-survival#online-example) 
 
 
 <br>
