@@ -1,6 +1,108 @@
-## Worked Examples 
+***
 
-### Example 1.   Rheumatoid Arthritis and Osteoarthritis Study 
+#### INPUT 
+* [Input data](tutorial-expression.-class-comparison#input-data)
+* [Online example](tutorial-expression.-class-comparison#online-example) 
+
+
+
+<br>
+#### STEPS
+[1. Select your data](tutorial-expression.-class-comparison#select-your-data)<br>
+[2. Select the class to analyse](tutorial-expression.-class-comparison#select-the-class-to-analyse)<br>
+[3. Select test](tutorial-expression.-class-comparison#select-test)<br>
+[4. Choose multiple-test correction](tutorial-expression.-class-comparison#choose-multiple-test-correction)<br>
+[5. Define a threshold for adjusted p-value](tutorial-expression.-class-comparison#define-a-threshold-for-adjusted-p-value)<br>
+[6. Fill information job](tutorial-expression.-class-comparison#fill-information-job)<br>
+[7. Press *Launch job* button](tutorial-expression.-class-comparison#press-launch-job-button)<br>
+
+<br>
+#### OUTPUT 
+- [Input parameters](tutorial-expression.-class-comparison#input-parameters)
+- [Output files](tutorial-expression.-class-comparison#output-files)
+- [Significant results](tutorial-expression.-class-comparison#significant-results)
+- [Continue processing](tutorial-expression.-class-comparison#continue-processing)
+
+br>
+**[Worked examples and exercises](tutorial-expression.-class-comparison#worked-examples-and-exercises)**
+
+***
+
+<br><br><br>
+### INPUT 
+#####Input data
+*Input data* should be a raw counts matrix upload as the data type *Data matrix expression*. See data types [here](Data Types).
+#####Online example
+Here you can load  a small dataset from our server. You can use them to run this example and see how the tool works. Click on the links to load the data: *correlation.txt*. 
+
+<br>
+### STEPS
+#####Select your data 
+First step is to select your data to analyze.
+
+#####Select the class to analyse
+* This variable is relative to experimental design. 
+* You can select all or some values of class variable. If you don't use any value of the class variable, you should click **none** for this value.
+
+#####Select test
+Select test that you want to perform:
+
+* *One-class*: limma.
+* *Two-classes*: t-test, limma, fold-change.
+* *Multi-classes*: ANOVA, limma.
+
+
+See **[Differential Expression]((Differential Expression for arrays))** section for detailed information about methods.
+
+See **[Correlation](Differential Expression for arrays)** section for detailed information about methods.
+
+#####Choose multiple-test correction
+* Several methods are implemented to adjust p.values for multiple statistical tests. This is a significance adjustment when many genes are tested in the same.
+* You can select between FDR (False Discovery Rate), Holmm, Hochberg, Bonferroni and BY (Benjamini and Yekutieli).
+* See **[Differential Expression](Differential Expression for arrays)** section for detailed information about methods.
+
+#####Define a threshold for adjusted p-value 
+You can choose an adjusted p-value between 0 and 1. 
+
+#####Fill information job 
+* Select the output folder
+* Choose a job name
+* Specify a description for the job if desired.
+
+#####Press Launch job button
+Press launch button and wait until the results is finished. A normal job may last approximately few minutes but the time may vary depending on the size of data. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. When the analysis is finished, you will see the label "Ready". Then, click on it and you will be redirected to the results page.
+[[images/snow/input/launch.png]]
+
+<br>
+### OUTPUT 
+#### Input parameters 
+In this section you will find a reminder of the parameters or settings you have used to run the analysis.
+
+#### Output files 
+* In the output file link you will find a text file with results of the analysis for **all genes**. In general this file will have a first column of gene identifiers followed by some more columns of estimate statistics, their respective p-values, raw and corrected (see multiple testing section) and some other results. Since each particular statistical method reports different parameters, the exact layout of the results file depends on the method that you applied to your data.
+
+* The way genes are ordered in the results files is thought to be statistically meaningful according to the method used in the analysis. It also tries to be most meaningful for the biological interpretation of the results. 
+
+#### Significant results 
+
+* List of genes and heatmap including **only significant results**.
+
+* In any analysis you run, we will provide a grid image representing your data. Each gene is represented in a row and each condition or array is represented in a column. High intensity measurements of gene expression are represented in red colors while blue colors represent lower measurements.
+
+* Genes are sorted according to their expression patterns in the same order as they are in the output file. Experimental conditions or arrays are ordered depending on their labels.
+
+* When studying **differential expression** under two or more conditions arrays are sorted by class. The first class on the left will be the one that appears first in the specified value of class variable. The second class on the left will be the second one to appear in the selected values of class variable.
+
+#### Continue processing
+In this section you will send directly your results to  other tools in Babelomics.
+
+
+<br>
+### Worked examples and exercises
+
+### Worked Examples 
+
+#### Example 1.   Rheumatoid Arthritis and Osteoarthritis Study 
 
 
 Download the data from the {{:example_data:rheumatoid_arthritis:arthritis_rma.txt|Rheumatoid Arthritis dataset}}. Open the file with a text editor and see how it looks like.
@@ -37,7 +139,7 @@ In the **output file** as well as in the **image**, genes are ranked according t
 
 
 
-### Example 2. Molecular Apocrine Breast Tumor  
+#### Example 2. Molecular Apocrine Breast Tumor  
 
 Download the data from the {{:example_data:apocrine_rma.txt|Molecular Apocrine Breast Tumor dataset}}. Open the file with a text editor and see how it looks like.
 This data correspond to **49 tumors** of breast cancer patients. The tumors are classified into 3** classes**: *apocrine*, *basal* and *luminal*.
@@ -67,9 +169,9 @@ Genes are ranked according to the significance of the differential expression am
 
 
 
-## Exercises 
+### Exercises 
 
-### Exercise 1.  Aged Muscle Dataset
+####Exercise 1.  Aged Muscle Dataset
 
   *Download the data from {{:example_data:trained_sedentary:trained_sedentary_rma.txt|here}}. Open the file with a text editor and see how it looks like. 
 
@@ -116,10 +218,6 @@ Genes are ranked according to the significance of the differential expression am
 - Compare the *basal* tumors with the *luminal* ones. How many genes do you have?
 - Can you indicate the ten genes more under-expressed in *luminal*? And the gen more over-expressed in *luminal*?
 - Compare the *basal* tumors with the *apocrine* ones.  How many genes do you have?
-
-
-
-
 
 
 
