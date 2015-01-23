@@ -23,7 +23,7 @@
 - [Significant results](tutorial-expression.-class-comparison#significant-results)
 - [Continue processing](tutorial-expression.-class-comparison#continue-processing)
 
-br>
+<br>
 **[Worked examples and exercises](tutorial-expression.-class-comparison#worked-examples-and-exercises)**
 
 ***
