@@ -1,4 +1,4 @@
-***
+
 
 * [Input form](network-enrichment-(snow)#input-form)
 * [Steps](network-enrichment-(snow)#steps)
@@ -30,4 +30,23 @@
 - [Continue processing] (Survival. Continue processing)
 
 ***
+
+#### INPUT 
+
+#### STEPS
+1.  [Select your data] (Survival. Select your data)
+2.  [Select time and series variables](Survival. Select time and series variables)
+3.  [Select test](Survival. Select test)
+4.  [Choose multiple-test correction] (Survival. Choose multiple-test correction)
+5.  [Define a threshold for adjusted p-value] (Survival. Define a threshold for adjusted p-value)
+6.  [Fill information job] (Survival. Fill information job)
+6.  Press *Launch job* button.
+
+
+#### OUTPUT 
+- [Input parameters] (Survival. Input parameters)
+- [Output files] (Survival. Output files)
+- [Significant results] (Survival. Significant results)
+- [Continue processing] (Survival. Continue processing)
+
 
