@@ -45,21 +45,16 @@ In this section, we have to select variables relative to the analysis:
 
 * *Time variable*
 This variable contains a value for the survival time associated to each array in your expression data. This values have to be a positive number.
-
 * *Censored variable*
 Censored variable contains indication of whether the time associated to each array has been right-censored or not. This variable can only contain values 0 (meaning censored) or 1 (meaning uncensored). 
 
 #####3. Select test
-The implemented test is *Cox proportional hazards regression model*.
-
-
-See **[Survival](Differential Expression for arrays)** section for detailed information about methods.
+* The implemented test is *Cox proportional hazards regression model*.
+* See **[Survival](Differential Expression for arrays)** section for detailed information about methods.
 
 #####4. Choose multiple-test correction
 * Several methods are implemented to adjust p.values for multiple statistical tests. This is a significance adjustment when many genes are tested in the same.
-
 * You can select between FDR (False Discovery Rate), Holmm, Hochberg, Bonferroni and BY (Benjamini and Yekutieli).
-
 * See **[Differential Expression](Differential Expression for arrays)** section for detailed information about methods.
 
 #####5. Define a threshold for adjusted p-value 
@@ -67,9 +62,7 @@ You can choose an adjusted p-value between 0 and 1.
 
 #####6. Fill information job 
 * Select the output folder
-
 * Choose a job name
-
 * Specify a description for the job if desired.
 
 #####7. Press *Launch job* button.
