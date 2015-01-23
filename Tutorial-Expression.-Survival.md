@@ -31,22 +31,58 @@
 
 ***
 
-#### INPUT 
+## INPUT 
 
-#### STEPS
-1.  [Select your data] (Survival. Select your data)
+## STEPS
+###1.  [Select your data] (Survival. Select your data)
+First step is to select your data to analyze.
 2.  [Select time and series variables](Survival. Select time and series variables)
+In this section, we have to select variables relative to the analysis:
+
+* *Time variable*
+This variable contains a value for the survival time associated to each array in your expression data. This values have to be a positive number.
+
+* *Censored variable*
+Censored variable contains indication of whether the time associated to each array has been right-censored or not. This variable can only contain values 0 (meaning censored) or 1 (meaning uncensored). 
+
 3.  [Select test](Survival. Select test)
+The implemented test is *Cox proportional hazards regression model*.
+
+
+See **[Survival](Differential Expression for arrays)** section for detailed information about methods.
 4.  [Choose multiple-test correction] (Survival. Choose multiple-test correction)
+* Several methods are implemented to adjust p.values for multiple statistical tests. This is a significance adjustment when many genes are tested in the same.
+
+* You can select between FDR (False Discovery Rate), Holmm, Hochberg, Bonferroni and BY (Benjamini and Yekutieli).
+
+* See **[Differential Expression](Differential Expression for arrays)** section for detailed information about methods.
 5.  [Define a threshold for adjusted p-value] (Survival. Define a threshold for adjusted p-value)
+You can choose an adjusted p-value between 0 and 1. 
 6.  [Fill information job] (Survival. Fill information job)
-6.  Press *Launch job* button.
+* Select the output folder
+
+* Choose a job name
+
+* Specify a description for the job if desired.
+7.  Press *Launch job* button.
 
 
-#### OUTPUT 
+
+## OUTPUT 
 - [Input parameters] (Survival. Input parameters)
+In this section you will find a reminder of the parameters or settings you have used to run the analysis.
 - [Output files] (Survival. Output files)
+* In the output file link you will find a text file with results of the analysis for **all genes**. In general this file will have a first column of gene identifiers followed by some more columns of estimate statistics, their respective p-values, raw and corrected (see multiple testing section) and some other results. Since each particular statistical method reports different parameters, the exact layout of the results file depends on the method that you applied to your data.
+
+* The way genes are ordered in the results files is thought to be statistically meaningful according to the method used in the analysis. It also tries to be most meaningful for the biological interpretation of the results. 
 - [Significant results] (Survival. Significant results)
+
+*  List of genes and heatmap including **only significative results**.
+
+* In any analysis you run, we will provide a grid image representing your data. Each gene is represented in a row and each condition or array is represented in a column. High intensity measurements of gene expression are represented in red colors while blue colors represent lower measurements. 
+
+* Genes are sorted according to their expression patterns in the same order as they are in the output file. Experimental conditions or arrays are ordered depending on their labels.
 - [Continue processing] (Survival. Continue processing)
+In this section you will send directly your results to  other tools in Babelomics.
 
 
