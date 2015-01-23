@@ -12,11 +12,13 @@
 
 #### INPUT 
 * [Input data](network-enrichment-(snow)#steps) 
-* [Online example](network-enrichment-(snow)#steps) 
+* [Online example](tutorial-expression.-survival#####Input data) 
+* [Online example](tutorial-expression.-survival#input-data) 
+
 
 <br>
 #### STEPS
-1.  [Select your data] (Survival. Select your data)
+1.  [Select your data](Survival. Select your data)
 2.  [Select time and series variables](Survival. Select time and series variables)
 3.  [Select test](Survival. Select test)
 4.  [Choose multiple-test correction] (Survival. Choose multiple-test correction)
