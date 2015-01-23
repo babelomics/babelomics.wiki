@@ -1,1 +1,0 @@
-This variable is relative to experimental design. You can select all or some values of class variable. If you don't use any value of the class variable, you should click **none** for this value.
