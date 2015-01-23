@@ -1,6 +1,6 @@
 
 
-* [Input form](Tutorial Expression. Survival#### OUTPUT )
+* [Input form](Tutorial Expression. Survival#First step is to select your data to analyze. )
 * [Steps](network-enrichment-(snow)#steps)
 * [Interpreting the output results](network-enrichment-(snow)#interpreting-the-output-results)
 * [Citing](network-enrichment-(snow)#citing)
@@ -35,7 +35,7 @@
 
 ### STEPS
 ###1.  [Select your data] (Survival. Select your data)
-First step is to select your data to analyze.
+#First step is to select your data to analyze.
 2.  [Select time and series variables](Survival. Select time and series variables)
 In this section, we have to select variables relative to the analysis:
 
