@@ -1,6 +1,6 @@
 
 
-* [Input form](network-enrichment-(snow)#input-form)
+* [Input form](Tutorial Expression. Survival#Censored variable)
 * [Steps](network-enrichment-(snow)#steps)
 * [Interpreting the output results](network-enrichment-(snow)#interpreting-the-output-results)
 * [Citing](network-enrichment-(snow)#citing)
@@ -31,9 +31,9 @@
 
 ***
 
-## INPUT 
+### INPUT 
 
-## STEPS
+### STEPS
 ###1.  [Select your data] (Survival. Select your data)
 First step is to select your data to analyze.
 2.  [Select time and series variables](Survival. Select time and series variables)
@@ -68,7 +68,7 @@ You can choose an adjusted p-value between 0 and 1.
 
 
 
-## OUTPUT 
+### OUTPUT 
 - [Input parameters] (Survival. Input parameters)
 In this section you will find a reminder of the parameters or settings you have used to run the analysis.
 - [Output files] (Survival. Output files)
