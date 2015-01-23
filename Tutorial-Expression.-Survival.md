@@ -6,18 +6,17 @@
 * [Input data](tutorial-expression.-survival#input-data)
 * [Online example](tutorial-expression.-survival#online-example) 
 
-1. d
-1. d
+
 
 <br>
 #### STEPS
-1.  [Select your data](tutorial-expression.-survival#select-your-data)
-2.  [Select time and series variables](tutorial-expression.-survival#select-time-and-series-variables)
-3.  [Select test](tutorial-expression.-survival#select-test)
-4.  [Choose multiple-test correction](tutorial-expression.-survival#input-data)
-5.  [Define a threshold for adjusted p-value](tutorial-expression.-survival#input-data)
-6.  [Fill information job](tutorial-expression.-survival#input-data)
-6.  [Press *Launch job* button](tutorial-expression.-survival#press-launch-job-button)
+1. [Select your data](tutorial-expression.-survival#select-your-data)
+2. [Select time and series variables](tutorial-expression.-survival#select-time-and-series-variables)
+3. [Select test](tutorial-expression.-survival#select-test)
+4. [Choose multiple-test correction](tutorial-expression.-survival#input-data)
+5. [Define a threshold for adjusted p-value](tutorial-expression.-survival#input-data)
+6. [Fill information job](tutorial-expression.-survival#input-data)
+7. [Press *Launch job* button](tutorial-expression.-survival#press-launch-job-button)
 
 <br>
 #### OUTPUT 
