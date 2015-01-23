@@ -35,6 +35,7 @@
 
 ### INPUT 
 
+<br>
 ### STEPS
 #####1. Select your data 
 First step is to select your data to analyze.
@@ -74,7 +75,7 @@ You can choose an adjusted p-value between 0 and 1.
 #####7. Press *Launch job* button.
 
 
-
+<br>
 ### OUTPUT 
 #### Input parameters 
 In this section you will find a reminder of the parameters or settings you have used to run the analysis.
