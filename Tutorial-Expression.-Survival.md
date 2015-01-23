@@ -10,10 +10,10 @@
 
 <br>
 #### STEPS
-[1. Select your data](tutorial-expression.-survival#1.-select-your-data)<br>
-[2. Select time and series variables](tutorial-expression.-survival#2.-select-time-and-series-variables)<br>
-[3. Select test](tutorial-expression.-survival#3.-select-test)<br>
-[4. Choose multiple-test correction](tutorial-expression.-survival#4.-input-data)<br>
+[1. Select your data](tutorial-expression.-survival#select-your-data)<br>
+[2. Select time and series variables](tutorial-expression.-survival#select-time-and-series-variables)<br>
+[3. Select test](tutorial-expression.-survival#select-test)<br>
+[4. Choose multiple-test correction](tutorial-expression.-survival#input-data)<br>
 [5. Define a threshold for adjusted p-value](tutorial-expression.-survival#5.-input-data)<br>
 [6. Fill information job](tutorial-expression.-survival#6.-input-data)<br>
 [7. Press *Launch job* button](tutorial-expression.-survival#7.-press-launch-job-button)<br>
@@ -36,10 +36,10 @@ Here you can load  a small dataset from our server. You can use them to run this
 
 <br>
 ### STEPS
-#####1. Select your data 
+#####Select your data 
 First step is to select your data to analyze.
 
-#####2. Select time and series variables
+#####Select time and series variables
 In this section, we have to select variables relative to the analysis:
 
 * *Time variable*
@@ -47,24 +47,24 @@ This variable contains a value for the survival time associated to each array in
 * *Censored variable*
 Censored variable contains indication of whether the time associated to each array has been right-censored or not. This variable can only contain values 0 (meaning censored) or 1 (meaning uncensored). 
 
-#####3. Select test
+#####Select test
 * The implemented test is *Cox proportional hazards regression model*.
 * See **[Survival](Differential Expression for arrays)** section for detailed information about methods.
 
-#####4. Choose multiple-test correction
+#####Choose multiple-test correction
 * Several methods are implemented to adjust p.values for multiple statistical tests. This is a significance adjustment when many genes are tested in the same.
 * You can select between FDR (False Discovery Rate), Holmm, Hochberg, Bonferroni and BY (Benjamini and Yekutieli).
 * See **[Differential Expression](Differential Expression for arrays)** section for detailed information about methods.
 
-#####5. Define a threshold for adjusted p-value 
+#####Define a threshold for adjusted p-value 
 You can choose an adjusted p-value between 0 and 1. 
 
-#####6. Fill information job 
+#####Fill information job 
 * Select the output folder
 * Choose a job name
 * Specify a description for the job if desired.
 
-#####7. Press Launch job button
+#####Press Launch job button
 Press launch button and wait until the results is finished. A normal job may last approximately few minutes but the time may vary depending on the size of data. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. When the analysis is finished, you will see the label "Ready". Then, click on it and you will be redirected to the results page.
 [[images/snow/input/launch.png]]
 
