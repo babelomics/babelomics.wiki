@@ -20,6 +20,5 @@
 - [Continue processing] (Correlation. Continue processing)
 
 
-<br>
-**[Worked examples and exercises](Correlation. Worked examples and exercises)**
+
 
