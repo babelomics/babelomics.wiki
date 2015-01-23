@@ -68,7 +68,7 @@ The results page contains the following sections:
 [[images/snow/output/viewer.png]]
 Different layouts are possible that implement different algorithms for distributing the network components in different ways. Furthermore, it includes different backgrounds, like different cell views over which the network can be represented. By using the toolbar, you can select nodes or edges and change the its visual properties such as the color, size, shape, etc. For a detailed information of how to use the network viewer, you can have a look at the [network viewer toolbar](https://github.com/opencb/cell-maps/wiki/User-Manual#tool-bar) documentation. The network viewer is a module of the [CellMaps](http://cellmaps.babelomics.org/), a web platform for visualising biological networks developed in our lab.
 
-* **Interactors information** Finally you will see a table with information regarding your genes/transcripts/proteins in the MCN (test 2)
+* **Interactors information** Finally you will see a table with information regarding your genes/transcripts/proteins in the MCN (test 2). The topological values account for the subnetwork represented in the network viewer (that is, the MCN). In the 'list' column you have the information telling you which protein is from your list or is an external intermediate.
 [[images/snow/output/inter_box.png]]
 
 ## Citing
