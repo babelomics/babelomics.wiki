@@ -19,7 +19,7 @@
 3. **Select your method parameters**
    * _Nature of your list_ (Genes/Transcripts/Proteins). Tell the program whether you submit a list of proteins or genes
    * _Select your specie_. Choose the organism that you are studying.
-   * _Select interactome_. Choose the interactome you want to use in the analysis. There are two possibilities: a non-curated interactome (all ppis) and a curated interactome (ppis detected by at least two methods). See SNOW paper for more information about their generation. 
+   * _Select interactome_. Choose the interactome you want to use in the analysis. There are two possibilities: a non-curated interactome (all ppis) or only ppis detected by at least two methods (curated). See SNOW paper for more information about their generation. 
    * _Introduce external proteins_ (yes or not). This option is to indicate how the Minimal Connected Network (MCN) should be generated in the test 2. The MCN is generated calculating the shortest paths among all the pairs of proteins/genes in your list. Only some of the shortest path will be added to the MCN, the ones that join two elements in the list directly (select ´no´) or the ones that join two elements by an external node (select ´yes´). External nodes are genes that are not in your list, but are direct intermediates between them.
    * _Side of the test_. Choose the side for the Kolmogorov-Smirnov (KS) test, which is used to compare the distribution of the topological values between:
          * Genes of your list versus rest of genes in the interactome (in test 1: role within the interactome)
