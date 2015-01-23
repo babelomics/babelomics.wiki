@@ -13,9 +13,9 @@
 [1. Select your data](tutorial-expression.-survival#select-your-data)<br>
 [2. Select time and series variables](tutorial-expression.-survival#select-time-and-series-variables)<br>
 [3. Select test](tutorial-expression.-survival#select-test)<br>
-[4. Choose multiple-test correction](tutorial-expression.-survival#input-data)<br>
-[5. Define a threshold for adjusted p-value](tutorial-expression.-survival#5.-input-data)<br>
-[6. Fill information job](tutorial-expression.-survival#6.-input-data)<br>
+[4. Choose multiple-test correction](tutorial-expression.-survival#choose-multiple-test-correction)<br>
+[5. Define a threshold for adjusted p-value](tutorial-expression.-survival#define-a-thresold-for-adjusted-p-value)<br>
+[6. Fill information job](tutorial-expression.-survival#fill-information-job)<br>
 [7. Press *Launch job* button](tutorial-expression.-survival#7.-press-launch-job-button)<br>
 
 <br>
