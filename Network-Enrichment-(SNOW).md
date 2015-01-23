@@ -10,16 +10,16 @@
 
 ## Input form
 
-1. **Define your analysis** The first step is to decide the type of analysis you need. The most common case is to study a group of genes of interest (one list) that you have selected for a particular reason, for instance they are the result of a differential expression analysis of a microarray experiment, they are the spots identified as differentiate two samples in a two-dimensional gel electrophoresis or they have an interesting pattern of expression along several samples in a trancriptomic analysis.  
+1. **Define your analysis** The first step is to decide the type of analysis you need. The most common case is to study a group of genes of interest (one list) that you have selected for a particular reason, for instance they are the result of a differential expression analysis of a microarray experiment, they are the spots identified as differentiate two samples in a two-dimensional gel electrophoresis or they have an interesting pattern of expression along several samples in a transcriptomic analysis.  
 [[images/snow/input/inputdata.png]]
 
 2. **Select your input list**. You can either upload a text file with one column, indicating the list of your genes/transcripts/proteins, or paste directly them in the text box.
 [[images/snow/input/inputfile.png]]
 
 3. **Select your method parameters**
-   * `Nature of your list` (Genes/Transcripts/Proteins). Tell the program whether you submit a list of proteins or genes
+   * _Nature of your list_. Tell the program whether you submit a list of proteins, transcripts or genes. This is important since a gene can code more than one proteins, and the topology of the interactome can be slightly different. 
    * _Select your specie_. Choose the organism that you are studying.
-   * _Select interactome_. Choose the interactome you want to use in the analysis. There are two possibilities: a non-curated interactome (all ppis) or only ppis detected by at least two methods (curated). See SNOW paper for more information about their generation. 
+   * _Select interactome_. Choose the interactome you want to use. There are two possibilities: a non-curated interactome (all ppis) or only ppis detected by at least two methods (curated). See SNOW paper for more information about their generation. 
    * _Introduce external proteins_ (yes or not). This option is to indicate how the Minimal Connected Network (MCN) should be generated in the test 2. The MCN is generated calculating the shortest paths among all the pairs of proteins/genes in your list. Only some of the shortest path will be added to the MCN, the ones that join two elements in the list directly (select ´no´) or the ones that join two elements by an external node (select ´yes´). External nodes are genes that are not in your list, but are direct intermediates between them.
    * _Side of the test_. Choose the side for the Kolmogorov-Smirnov (KS) test, which is used to compare the distribution of the topological values between:
          * Genes of your list versus rest of genes in the interactome (in test 1: role within the interactome)
@@ -40,21 +40,24 @@
 
 Network Enrichment performs two different and complementary types of analysis to the list of proteins/genes submitted. Each analysis is aimed to answer different questions about the role of the proteins form your list in the interactome.
 
-* Test 1: Evaluates the role of the list within the interactome. Network Enrichment study of the topological role of your genes within the protein interactome. It evaluates the global degree of connections, centrality and clustering by comparing the distributions of nodes of the list versus the complete distribution of these parameters among the interactome. 
+* *Test 1*: Evaluates the **role of the list within the interactome**. Network Enrichment study of the topological role of your genes within the protein interactome. It evaluates the global degree of connections, centrality and clustering by comparing the distributions of nodes of the list versus the complete distribution of these parameters among the interactome. 
 
-* Test 2: Evaluates the list’s cooperative behaviour as a functional module. Network Enrichment calculates the MCN, the minimum network that connects the proteins/genes in the list using or without using an external nodes (a non-listed protein) to connect nodes in the list. The topology of this network is evaluated by comparing distributions of node parameters of this MCN against a set of random MCNs with same size range. This approach is similar to other’s tools for functional enrichment analysis such as GO Enrichment with the difference of not having pre-annotated functional modules to evaluate, instead Network Enrichment has to build it, that is the MCN.
+* *Test 2*: Evaluates the **list’s cooperative behaviour as a functional module**. Network Enrichment calculates the the minimum network that connects the proteins/genes (MCN, Minimum connected network) in the list. You can allow to introduce or not an external intermediate node (not present in your list) that connects the nodes in your list. The topology of this MCN is evaluated by comparing distributions of node topological parameters of this MCN against a set of MCNs build with lists of random proteins (as large as your list). This approach is similar to other’s tools for functional enrichment analysis such as GO Enrichment with the difference of not having pre-annotated functional modules to evaluate, instead Network Enrichment has to build it, that is the MCN.
+
 
 ## Interpreting the output results
 
-Network Enrichment performs two different and complementary types of analysis to the list of proteins/genes submitted:
+Remember that **Network Enrichment tool** performs two different and complementary types of analysis to the list of proteins/genes submitted. See [Steps](network-enrichment-(snow)#steps). This is an important point to interpret the results page. 
 
-* **Job information and input parameters used** At the beginning of the results page, there is a short description of your analysis. 
+The results page contains the following sections:
+
+* **Job information and input parameters used** A short description of your analysis. 
 [[images/snow/output/info.png]]
 
-* **Results from test 1** Evaluates the role of the list within the interactome. It evaluates the global degree of connections, centrality and clustering by comparing the distributions of nodes of the list versus the complete distribution of these parameters among the interactome. The topological parameters calculated here account for different biological properties. For example, essential genes tend to code for proteins with high betweenness centrality, connection degree but low clustering coefficient, however, genes coding for protein complexes show high clustering coefficient but lower betweenness centrality. 
+* **Results from test 1:** *Role of list within interactome of reference*. Evaluates the role of the list within the interactome. It evaluates the global degree of connections, centrality and clustering by comparing the distributions of nodes of the list versus the complete distribution of these parameters among the interactome. The topological parameters calculated here account for different biological properties. For example, essential genes tend to code for proteins with high betweenness centrality, connection degree but low clustering coefficient, however, genes coding for protein complexes show high clustering coefficient but lower betweenness centrality. 
 [[images/snow/output/test1.png]]
 
-* **Results from test 2**  Evaluates the list’s cooperative behaviour as a functional module. Network Enrichment calculates the MCN, the minimum network that connects the proteins/genes in the list using or without using an external nodes (a non-listed protein) to connect nodes in the list. The topology of this network is evaluated by comparing distributions of node parameters of this MCN against a set of random MCNs with same size range. The number of components will tell you whether your MCN is within the 95% confidence interval. If it is below, then your MCN is highly relevant. In the example the number of components is 11, whereas the minimum number of components expected by chance (generating MCN with list of random genes, with the same size as your input list) would be 18. 11 is significantly smaller that 18, indicating that your genes tend to interact between them generating connected subnetworks and, therefore, are indicative of being involved in a common biological process. 
+* **Results from test 2:**  *Minimal Connected Network topological evaluation*. Evaluates the list’s cooperative behaviour as a functional module. Network Enrichment calculates the MCN, the minimum network that connects the proteins/genes in the list using or without using an external nodes (a non-listed protein) to connect nodes in the list. The topology of this network is evaluated by comparing distributions of node parameters of this MCN against a set of random MCNs with same size range. The number of components will tell you whether your MCN is within the 95% confidence interval. If it is below, then your MCN is highly relevant. In the example the number of components is 11, whereas the minimum number of components expected by chance (generating MCN with list of random genes, with the same size as your input list) would be 18. 11 is significantly smaller that 18, indicating that your genes tend to interact between them generating connected subnetworks and, therefore, are indicative of being involved in a common biological process. 
 [[images/snow/output/test2.png]]
 
 
