@@ -1,6 +1,6 @@
 
 
-* [Input form](Tutorial Expression. Survival#First-step-is-to-select-your-data-to-analyze.)
+* [Input form](Tutorial-Expression. Survival#First-step-is-to-select-your-data-to-analyze.)
 * [Steps](network-enrichment-(snow)#steps)
 * [Interpreting the output results](network-enrichment-(snow)#interpreting-the-output-results)
 * [Citing](network-enrichment-(snow)#citing)
