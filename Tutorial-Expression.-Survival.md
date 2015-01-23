@@ -10,8 +10,8 @@
 
 <br>
 #### STEPS
-[1. Select your data](tutorial-expression.-survival#1.-select-your-data)<br>
-[2. Select time and series variables](tutorial-expression.-survival#2.-select-time-and-series-variables)<br>
+[1.Select your data](tutorial-expression.-survival#1.select-your-data)<br>
+[2.Select time and series variables](tutorial-expression.-survival#2.-select-time-and-series-variables)<br>
 [3. Select test](tutorial-expression.-survival#3.-select-test)<br>
 [4. Choose multiple-test correction](tutorial-expression.-survival#4.-input-data)<br>
 [5. Define a threshold for adjusted p-value](tutorial-expression.-survival#5.-input-data)<br>
