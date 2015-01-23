@@ -25,7 +25,7 @@
 - [Significant results](tutorial-expression.-class-comparison#significant-results)
 - [Continue processing](tutorial-expression.-class-comparison#continue-processing)
 
-br>
+<br>
 **[Worked examples and exercises](tutorial-expression.-class-comparison#worked-examples-and-exercises)**
 
 ***
@@ -102,9 +102,9 @@ In this section you will send directly your results to  other tools in Babelomic
 <br>
 ### Worked examples and exercises
 
-### Worked Examples 
+#### Worked Examples 
 
-#### Example 1.   Rheumatoid Arthritis and Osteoarthritis Study 
+##### Example 1.   Rheumatoid Arthritis and Osteoarthritis Study 
 
 
 Download the data from the {{:example_data:rheumatoid_arthritis:arthritis_rma.txt|Rheumatoid Arthritis dataset}}. Open the file with a text editor and see how it looks like.
@@ -141,7 +141,7 @@ In the **output file** as well as in the **image**, genes are ranked according t
 
 
 
-#### Example 2. Molecular Apocrine Breast Tumor  
+##### Example 2. Molecular Apocrine Breast Tumor  
 
 Download the data from the {{:example_data:apocrine_rma.txt|Molecular Apocrine Breast Tumor dataset}}. Open the file with a text editor and see how it looks like.
 This data correspond to **49 tumors** of breast cancer patients. The tumors are classified into 3** classes**: *apocrine*, *basal* and *luminal*.
@@ -173,7 +173,7 @@ Genes are ranked according to the significance of the differential expression am
 
 ### Exercises 
 
-####Exercise 1.  Aged Muscle Dataset
+#####Exercise 1.  Aged Muscle Dataset
 
   *Download the data from {{:example_data:trained_sedentary:trained_sedentary_rma.txt|here}}. Open the file with a text editor and see how it looks like. 
 
@@ -184,7 +184,7 @@ Genes are ranked according to the significance of the differential expression am
   *The original data, including .[[CEL]] files and information about the samples, can be downloaded from the NCBI repository called Gene Expression Omnibus. They correspond to the series GSE1786.
 
 
-#### Questions 
+##### Questions 
 **1. Use the data of this example to compare the samples of sedentary men with the trained ones. Use the t-test method and see the results file.** 
 - Can you find any gene differentially expressed between the two groups?
 - What is the implication of the sign of the estimate of the t-statistic?
@@ -205,11 +205,11 @@ Genes are ranked according to the significance of the differential expression am
 
 
 
-###  Exercise 2. Molecular Apocrine Breast Tumor Dataset 
+##### Exercise 2. Molecular Apocrine Breast Tumor Dataset 
 
   *This is dataset that we used in the worked example 2. 
 
-#### Questions 
+##### Questions 
 **1. Before we used *anova* test to evaluate expression gene between experimental conditions. Repeat the analysis using *limma* test.** (*Input parameters. Adj. p-value: 0.01, multiple test correction:FDR)* 
 - How is the arrangement of the genes in the heatmap? 
 - How many significant genes do you have?
@@ -220,7 +220,6 @@ Genes are ranked according to the significance of the differential expression am
 - Compare the *basal* tumors with the *luminal* ones. How many genes do you have?
 - Can you indicate the ten genes more under-expressed in *luminal*? And the gen more over-expressed in *luminal*?
 - Compare the *basal* tumors with the *apocrine* ones.  How many genes do you have?
-
 
 
 
