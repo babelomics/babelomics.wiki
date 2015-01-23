@@ -11,7 +11,7 @@
 #### STEPS
 1.  [Select your data](tutorial-expression.-survival#select-your-data)
 2.  [Select time and series variables](tutorial-expression.-survival#select-time-and-series-variables)
-3.  [Select test](tutorial-expression.-survival#Select test)
+3.  [Select test](tutorial-expression.-survival#select-test)
 4.  [Choose multiple-test correction](tutorial-expression.-survival#input-data)
 5.  [Define a threshold for adjusted p-value](tutorial-expression.-survival#input-data)
 6.  [Fill information job](tutorial-expression.-survival#input-data)
