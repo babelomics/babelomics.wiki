@@ -80,7 +80,7 @@ In this section you will find a reminder of the parameters or settings you have 
 
 #### Significant results 
 
-*  List of genes and heatmap including **only significative results**.
+*  List of genes and heatmap including **only significant results**.
 
 * In any analysis you run, we will provide a grid image representing your data. Each gene is represented in a row and each condition or array is represented in a column. High intensity measurements of gene expression are represented in red colors while blue colors represent lower measurements. 
 
