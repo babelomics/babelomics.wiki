@@ -37,7 +37,7 @@
 
 ### STEPS
 ###1.  [Select your data] (Survival. Select your data)
-#First step is to select your data to analyze.
+##First step is to select your data to analyze.
 2.  [Select time and series variables](Survival. Select time and series variables)
 In this section, we have to select variables relative to the analysis:
 
