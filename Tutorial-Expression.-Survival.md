@@ -11,8 +11,8 @@
 ***
 
 #### INPUT 
-- *[Input data]* 
-- *[Online example]* 
+* [Input data] 
+* [Online example] 
 
 <br>
 #### STEPS
