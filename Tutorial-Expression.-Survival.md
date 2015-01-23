@@ -15,7 +15,7 @@
 4.  [Choose multiple-test correction](tutorial-expression.-survival#input-data)
 5.  [Define a threshold for adjusted p-value](tutorial-expression.-survival#input-data)
 6.  [Fill information job](tutorial-expression.-survival#input-data)
-6.  [Press *Launch job* button]
+6.  [Press *Launch job* button](tutorial-expression.-survival#press-launch-job-button)
 
 <br>
 #### OUTPUT 
