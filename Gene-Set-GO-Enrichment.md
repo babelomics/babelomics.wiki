@@ -1,10 +1,45 @@
-* [Input form](Single-enrichment#input-form)
-* [Steps](Single-enrichment#steps)
-* [Interpreting the output results](Single-enrichment#interpreting-the-output-results)
-* [Citing](Single-enrichment#citing)
+* [Input form](Gene-Set-GO-Enrichment#input-form)
+* [Steps](Gene-Set-GO-Enrichment#steps)
+* [Interpreting the output results](Gene-Set-GO-Enrichment#interpreting-the-output-results)
+* [Citing](Gene-Set-GO-Enrichment#citing)
 
 ***
-## A. Methods
+
+## Input form
+
+## B. Input form
+
+1. Online examples
+
+Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data.
+
+2. Select your data
+
+In this section of the form you can select the data you want to analyze. Only data which are **tagged** as **Ranked ID** list can be analyzed in Babelomics Gene Set Analysis Tools.
+
+Generally you will perform a Gene Set Analysis over some data you will have created using some other Babelomics tool, like for instance the Expression tools. Then some of the files that resulted from such previous analysis will be **tagged** as **Ranked ID**.
+
+Otherwise, you may uploaded any **Ranked ID** list you want using the Upload Menu in Babelomics or you can follow the link "Or go to Upload Data form" and it will take you to the Upload Menu.
+
+Gene Set GO Enrichment gives the possibility of checking and removing duplicates existence in the ranked list.
+
+3. Databases
+
+Here you can choose which databases are to be used in your gene set analysis.
+
+After selecting the **organism** you are studying, you will be able to choose among those databases that are available in Babelomics for it.
+
+All databases can be filtered before the analysis following the **options** link.
+
+4. Job
+
+Here you can set a _name_ and a _description_ for the analysis you are running. To set the **name** is **mandatory** but you can leave the description empty if you do not want to use it.
+
+5. Run
+
+Once all options are set you can run the job. You may get some **error** message if some parameters are not properly set. If you do, just check the options you have chosen.
+
+## Steps
 
 ### Gene set enrichment analysis
 
@@ -28,40 +63,7 @@ Gene set GO enrichment will work as follows:
 * The second step involves the **use of a logistic model to find the association of each functional block with the high or low values of the ranked list**.
 * Finally, **a table with the significant terms** obtained upon the application of the test can be used to detect significant asymmetrical distributions of genes, responsible for diverse biological processes, across the list.
 
-## B. Input form
-
-#### Online examples
-
-Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data.
-
-#### Select your data
-
-In this section of the form you can select the data you want to analyze. Only data which are **tagged** as **Ranked ID** list can be analyzed in Babelomics Gene Set Analysis Tools.
-
-Generally you will perform a Gene Set Analysis over some data you will have created using some other Babelomics tool, like for instance the Expression tools. Then some of the files that resulted from such previous analysis will be **tagged** as **Ranked ID**.
-
-Otherwise, you may uploaded any **Ranked ID** list you want using the Upload Menu in Babelomics or you can follow the link "Or go to Upload Data form" and it will take you to the Upload Menu.
-
-Gene Set GO Enrichment gives the possibility of checking and removing duplicates existence in the ranked list.
-
-## Databases
-
-Here you can choose which databases are to be used in your gene set analysis.
-
-After selecting the **organism** you are studying, you will be able to choose among those databases that are available in Babelomics for it.
-
-All databases can be filtered before the analysis following the **options** link.
-
-#### Job
-
-Here you can set a _name_ and a _description_ for the analysis you are running. To set the **name** is **mandatory** but you can leave the description empty if you do not want to use it.
-
-#### Run
-
-Once all options are set you can run the job. You may get some **error** message if some parameters are not properly set. If you do, just check the options you have chosen.
-
-
-## C. Output results
+## Interpreting the output results
 
 #### Input data
 
