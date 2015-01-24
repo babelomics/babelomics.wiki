@@ -62,10 +62,14 @@
 
   * **Your annotations**. This is an useful option for users working on species that our database does not support or that want to use their own annotation.
 
-5.  [Fill information job] (Single Enrichment. Fill information job)
-7.  Press *Launch job* button.
+5. **Job information**. Fill the information of this job. Give a name to the job and tell the folder where the resulting files should be saved. 
 
-<br>
+  * Select the output folder
+  * Choose a job name
+  * Specify a description for the job if desired.
+
+6. **Launch job**. Press _Launch job_ button and wait until the analysis is finished. A normal job may last approximately less than two minutes but the time may vary depending on the size of the list. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. When the analysis is finished, you will see the label "Ready". Then, click on it and you will be redirected to the results page. 
+
 #### OUTPUT 
 - [Input data] (Single Enrichment. Input data)
 - [Summary] (Single Enrichment. Summary)
