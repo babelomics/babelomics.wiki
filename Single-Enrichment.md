@@ -72,12 +72,12 @@
 
 ## Steps
 
-The FatiGO method (Al-Shahrour et al., 2004) was the first proposal for functional enrichment that took into account the multiple testing problem. FatiGO works as follows:
+The FatiGO method (Al-Shahrour et al., 2004) was the first proposal for functional enrichment that took into account the multiple testing problem. Single Enrichment works as follows:
 
-1. FatiGO compares two lists of genes, usually a group of genes which are significant in a given test that are compared to the rest of the genes in the experiment, although any two groups formed in any way can be tested against each other. 
+1. Single Enrichment compares two lists of genes, usually a group of genes which are significant in a given test that are compared to the rest of the genes in the experiment, although any two groups formed in any way can be tested against each other. 
 2. These gene lists are transformed to two lists of annotations using the corresponding gene-annotation association table. 
 3. Then a Fisher's exact test for 2×2 contingency tables is used to check for significant over-representation of functional terms in one of the lists with respect to the other one.
-4. Multiple testing correction to account for the multiple hypothesis tested (one for each functional term) is applied. FatiGO uses the FDR B&H method.
+4. Multiple testing correction to account for the multiple hypothesis tested (one for each functional term) is applied. Single Enrichment uses the FDR B&H method.
 
 #### OUTPUT 
 - [Input data] (Single Enrichment. Input data)
