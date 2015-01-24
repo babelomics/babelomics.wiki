@@ -7,9 +7,9 @@
 
 ## Input form
 
-1- **Online examples**.  Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data. **Example1**: *motor _vs_ apoptosis*. The two lists contain genes associated to motor and apoptosis processes. With this analysis we can compare the terms enriched in each list and see that the significant terms are clearly associated to their appropriate list.
+1. **Online examples**.  Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data. **Example1**: *motor _vs_ apoptosis*. The two lists contain genes associated to motor and apoptosis processes. With this analysis we can compare the terms enriched in each list and see that the significant terms are clearly associated to their appropriate list.
 
-2- **Define your comparison**. Input data should be a raw counts matrix upload as the data type *ID list*. See data types [here](Data Types).
+2. **Define your comparison**. Input data should be a raw counts matrix upload as the data type *ID list*. See data types [here](Data Types).
 
 <br>
 #### STEPS
