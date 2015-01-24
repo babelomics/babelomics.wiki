@@ -11,6 +11,11 @@
 
 2. **Define your comparison**. Input data should be a raw counts matrix upload as the data type *ID list*. See data types [here](Data Types).
 
+Single Enrichment offers two modes to define your comparison:
+- *Id List _vs_ Id List*: computing functional enrichment analysis between two list of identifiers of interest.
+- *Id List _vs_ Rest of genome*: computing functional enrichment analysis of a list of identifiers respect against the rest of the genome.
+
+**[Go back] (Single Enrichment)** 
 <br>
 #### STEPS
 1.  [Define your comparison] (Single Enrichment. Define your comparison)
