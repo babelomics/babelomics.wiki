@@ -42,7 +42,7 @@
 
   - **Organism**: select in a wide range of species your organism of interest.
 
-  - **Databases**: databases (**DB**) available for the organism selected can be tested simultaneously and a specific filter option is provided for each one:
+  - **Databases** included in Babelomics: databases (**DB**) available for the organism selected can be tested simultaneously and a specific filter option is provided for each one:
 
     * **GO - biological process**:
 
