@@ -1,5 +1,6 @@
 * [Input data](Single-enrichment#input-data)
 * [Steps](Single-enrichment#steps)
+* [Analysis](Single-enrichment#analysis)
 * [Interpreting the output results](Single-enrichment#interpreting-the-output-results)
 * [Citing](Single-enrichment#citing)
 
@@ -8,15 +9,6 @@
 ## Input data
 
 The input for the Single Enrichment Analysis is a list of genes, transcripts or proteins. If you have a ranked list of the whole genome or proteome, we recommend you to use [Gene Set Enrichment](functional#gene-set-enrichment).
-
-## Analysis
-
-The FatiGO method (Al-Shahrour et al., 2004) was the first proposal for functional enrichment that took into account the multiple testing problem. Single Enrichment works as follows:
-
-1. Single Enrichment compares two lists of genes, usually a group of genes which are significant in a given test that are compared to the rest of the genes in the experiment, although any two groups formed in any way can be tested against each other. 
-2. These gene lists are transformed to two lists of annotations using the corresponding gene-annotation association table. 
-3. Then a Fisher's exact test for 2×2 contingency tables is used to check for significant over-representation of functional terms in one of the lists with respect to the other one.
-4. Multiple testing correction to account for the multiple hypothesis tested (one for each functional term) is applied. Single Enrichment uses the FDR B&H method.
 
 ## Steps
 
@@ -82,6 +74,15 @@ The FatiGO method (Al-Shahrour et al., 2004) was the first proposal for function
   * Specify a description for the job if desired.
 
 7. **Launch job**. Press _Launch job_ button and wait until the analysis is finished. A normal job may last approximately less than two minutes but the time may vary depending on the size of the list. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. When the analysis is finished, you will see the label "Ready". Then, click on it and you will be redirected to the results page. 
+
+## Analysis
+
+The FatiGO method (Al-Shahrour et al., 2004) was the first proposal for functional enrichment that took into account the multiple testing problem. Single Enrichment works as follows:
+
+1. Single Enrichment compares two lists of genes, usually a group of genes which are significant in a given test that are compared to the rest of the genes in the experiment, although any two groups formed in any way can be tested against each other. 
+2. These gene lists are transformed to two lists of annotations using the corresponding gene-annotation association table. 
+3. Then a Fisher's exact test for 2×2 contingency tables is used to check for significant over-representation of functional terms in one of the lists with respect to the other one.
+4. Multiple testing correction to account for the multiple hypothesis tested (one for each functional term) is applied. Single Enrichment uses the FDR B&H method.
 
 ## Interpreting the output results
 
