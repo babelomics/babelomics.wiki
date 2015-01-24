@@ -79,16 +79,15 @@ Gene set GO enrichment will work as follows:
 * The second step involves the **use of a logistic model to find the association of each functional block with the high or low values of the ranked list**.
 * Finally, **a table with the significant terms** obtained upon the application of the test can be used to detect significant asymmetrical distributions of genes, responsible for diverse biological processes, across the list.
 
+The **results** page contains the following sections:
 
-#### Input data
+1. **Job information**. A short description of your analysis.
 
-The user's input parameters and the lists of genes as files.
+2. **Input data**. In this section you will find a reminder of the parameters or settings you have used to run the analysis. Besides, you can download the ranked list of genes, the sorted Id list and the statistic list as text files.
 
-#### Summary
+3. **Summary**. A two-column table showing the number of genes annotated to each database in each list. This table can be downloaded as a text file.
 
-* **Number of annotated genes per DB**: a two-column table showing the number of genes annotated to each database in your list.
-
-#### Significant results
+4. **Significant results**
 
 * **Number of significant terms per DB**: a three-column table showing the number of significant terms encountered after the functional analysis.
   - **DB** the name of the database analysed. Only the databases with at least one gene annotated in one of the lists (above and below partition point) are analysed.
