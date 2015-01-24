@@ -100,11 +100,11 @@ The results page contains the following sections:
 
 4. **Significant results**
 
-   * **Number of significant terms per DB**
+  * **Number of significant terms per DB**
   
   A three-column table showing the number of significant terms encountered after the functional analysis.
-   - **DB**: the name of the database analysed. Only the databases with at least one gene annotated in one of the lists are analysed by Single Enrichment.
-   - **Total number of significant terms**: number of significant terms highlighted in red if the test had positive results.
+  - **DB**: the name of the database analysed. Only the databases with at least one gene annotated in one of the lists are analysed by Single Enrichment.
+  - **Total number of significant terms**: number of significant terms highlighted in red if the test had positive results.
 
   * **Table of significant terms per DB**
 
