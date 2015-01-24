@@ -102,7 +102,7 @@ The **results** page contains the following sections:
 
 7. **Other actions**
 
-  * **Change p-value**: the p-value used to determine when a functional term is significant or not is highlighted and can be modified to make it more astringent or liberal. The default p-value is 0.05 but the user can change it and GO Enrichment will show the significant results according to the new p-value.
+  * **Change p-value**: the p-value used to determine when a functional term is significant or not is highlighted and can be modified to make it more astringent or liberal. The default p-value is 0.05 but the user can change it and Gene Set Enrichment will show the significant results according to the new p-value.
 
 ## Citing
 
