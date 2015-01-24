@@ -89,11 +89,11 @@ The **results** page contains the following sections:
 
 4. **Significant results**
 
-* **Number of significant terms per DB**: a three-column table showing the number of significant terms encountered after the functional analysis.
+  * **Number of significant terms per DB**: a three-column table showing the number of significant terms encountered after the functional analysis.
   - **DB** the name of the database analysed. Only the databases with at least one gene annotated in one of the lists (above and below partition point) are analysed.
   - **Total number of significant terms**. Highlighted in red if the test had positive results.
 
-* **Summary of significant terms**: a seven-column table showing the significant terms encountered after the functional analysis. The table can be sorted up and down by clicking in the column headings. In the bottom left part you have the total number of significant terms. In the bottom right part of the table the user can move from the various pages that the table has been broken down.
+  * **Summary of significant terms**: a seven-column table showing the significant terms encountered after the functional analysis. The table can be sorted up and down by clicking in the column headings. In the bottom left part you have the total number of significant terms. In the bottom right part of the table the user can move from the various pages that the table has been broken down.
   - **Term** term name or identifier.
   - **Term size**  number of genes in each particular list.
   - **Term size (in genome)** number of genes in the whole genome.
@@ -102,17 +102,17 @@ The **results** page contains the following sections:
   - **lor**
   - **Adjusted p-value** adjusted p-value from the logistic regression.
 
-#### All results
+5. **All results**
 
 A downloadable individual text file for each database provides results for all terms, the file has the same structure than the significant results one.
 
-#### Annotation files
+6. **Annotation files**
 
 A list of downloadable files containing the gene-functional term correspondence. If a gene is annotated to several labels, each of the annotations is listed in a separate line. If the list of genes submitted (List 1-above the partition point or List 2-below the partition point) contains genes annotated in each particular database an icon to download the file is shown, a text of No references found otherwise. These lists can be used as an input annotation file in the Gene Set GO enrichment Your Annotations mode.
 
-#### Other actions
+7. **Other actions**
 
-* **Change p-value**: the p-value used to determine when a functional term is significant or not is highlighted and can be modified to make it more astringent or liberal. The default p-value is 0.05 but the user can change it and GO Enrichment will show the significant results according to the new p-value.
+  * **Change p-value**: the p-value used to determine when a functional term is significant or not is highlighted and can be modified to make it more astringent or liberal. The default p-value is 0.05 but the user can change it and GO Enrichment will show the significant results according to the new p-value.
 
 ## Citing
 
