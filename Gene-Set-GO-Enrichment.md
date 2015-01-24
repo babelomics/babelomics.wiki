@@ -90,17 +90,17 @@ The **results** page contains the following sections:
 4. **Significant results**
 
   * **Number of significant terms per DB**: a three-column table showing the number of significant terms encountered after the functional analysis.
-  - **DB** the name of the database analysed. Only the databases with at least one gene annotated in one of the lists (above and below partition point) are analysed.
-  - **Total number of significant terms**. Highlighted in red if the test had positive results.
+    - **DB** the name of the database analysed. Only the databases with at least one gene annotated in one of the lists (above and below partition point) are analysed.
+    - **Total number of significant terms**. Highlighted in red if the test had positive results.
 
   * **Summary of significant terms**: a seven-column table showing the significant terms encountered after the functional analysis. The table can be sorted up and down by clicking in the column headings. In the bottom left part you have the total number of significant terms. In the bottom right part of the table the user can move from the various pages that the table has been broken down.
-  - **Term** term name or identifier.
-  - **Term size**  number of genes in each particular list.
-  - **Term size (in genome)** number of genes in the whole genome.
-  - **Annotated genes** genes annotated to the functional term in each list. 
-  - **Converged ids**
-  - **lor**
-  - **Adjusted p-value** adjusted p-value from the logistic regression.
+    - **Term** term name or identifier.
+    - **Term size**  number of genes in each particular list.
+    - **Term size (in genome)** number of genes in the whole genome.
+    - **Annotated genes** genes annotated to the functional term in each list. 
+    - **Converged ids**
+    - **lor**
+    - **Adjusted p-value** adjusted p-value from the logistic regression.
 
 5. **All results**
 
