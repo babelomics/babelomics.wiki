@@ -83,7 +83,7 @@ The FatiGO method (Al-Shahrour et al., 2004) was the first proposal for function
 
 The results page contains the following sections:
 
-1. **Job information and input parameters used**. A short description of your analysis.
+1. **Job information** and input parameters used. A short description of your analysis.
 
 - [Input data] (Single Enrichment. Input data)
 - [Summary] (Single Enrichment. Summary)
