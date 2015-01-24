@@ -21,7 +21,7 @@ The input for the **Gene Set Enrichment Analysis** is a ranked list of genes, tr
 
   Gene Set GO Enrichment gives the possibility of checking and removing duplicates existence in the ranked list.
 
-3. **Method**. Logistic model method used by default.
+3. **Method**. Logistic model method is used by default.
 
 4. **Databases**. Here you can choose which databases are to be used in your gene set analysis. After selecting the **organism** you are studying, you will be able to choose among those databases that are available in Babelomics for it. All databases can be filtered before the analysis following the **options** link.
 
@@ -55,7 +55,7 @@ The input for the **Gene Set Enrichment Analysis** is a ranked list of genes, tr
 
 6. **Launch job**. Press _Launch job_ button and wait until the analysis is finished. A normal job may last approximately less than two minutes but the time may vary depending on the size of the list. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. When the analysis is finished, you will see the label "Ready". Then, click on it and you will be redirected to the results page. 
 
-## Steps
+## Interpreting the output results
 
 ### Gene set enrichment analysis
 
@@ -79,7 +79,6 @@ Gene set GO enrichment will work as follows:
 * The second step involves the **use of a logistic model to find the association of each functional block with the high or low values of the ranked list**.
 * Finally, **a table with the significant terms** obtained upon the application of the test can be used to detect significant asymmetrical distributions of genes, responsible for diverse biological processes, across the list.
 
-## Interpreting the output results
 
 #### Input data
 
