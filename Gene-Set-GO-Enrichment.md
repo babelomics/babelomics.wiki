@@ -11,11 +11,11 @@
 
 2. **Select your data**. In this section of the form you can select the data you want to analyze. Only data which are **tagged** as **Ranked ID** list can be analyzed in Babelomics Gene Set Analysis Tools.
 
-Generally you will perform a Gene Set Analysis over some data you will have created using some other Babelomics tool, like for instance the Expression tools. Then some of the files that resulted from such previous analysis will be **tagged** as **Ranked ID**.
+  Generally you will perform a Gene Set Analysis over some data you will have created using some other Babelomics tool, like for instance the Expression tools. Then some of the files that resulted from such previous analysis will be **tagged** as **Ranked ID**.
 
-Otherwise, you may uploaded any **Ranked ID** list you want using the Upload Menu in Babelomics or you can follow the link "Or go to Upload Data form" and it will take you to the Upload Menu.
+  Otherwise, you may uploaded any **Ranked ID** list you want using the Upload Menu in Babelomics or you can follow the link "Or go to Upload Data form" and it will take you to the Upload Menu.
 
-Gene Set GO Enrichment gives the possibility of checking and removing duplicates existence in the ranked list.
+  Gene Set GO Enrichment gives the possibility of checking and removing duplicates existence in the ranked list.
 
 3. **Method**
 
