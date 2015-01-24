@@ -40,7 +40,7 @@
 
 Network Enrichment performs two different and complementary types of analysis to the list of proteins/genes submitted. Each analysis is aimed to answer different questions about the role of the proteins form your list in the interactome.
 
-[[images/snow/output/snow_scheme.jpg]]
+[[images/snow/snow_scheme.jpg]]
 
 
 * *Test 1*: Evaluates the **role of the list within the interactome**. Network Enrichment study of the topological role of your genes within the protein interactome. It evaluates the global degree of connections, centrality and clustering by comparing the distributions of nodes of the list versus the complete distribution of these parameters among the interactome. 
