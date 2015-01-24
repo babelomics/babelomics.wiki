@@ -1,5 +1,5 @@
 * [Input form](Single-enrichment#input-form)
-* [Methodology](Single-enrichment#methodology)
+* [Steps](Single-enrichment#steps)
 * [Interpreting the output results](Single-enrichment#interpreting-the-output-results)
 * [Citing](Single-enrichment#citing)
 
@@ -69,6 +69,10 @@
   * Specify a description for the job if desired.
 
 6. **Launch job**. Press _Launch job_ button and wait until the analysis is finished. A normal job may last approximately less than two minutes but the time may vary depending on the size of the list. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. When the analysis is finished, you will see the label "Ready". Then, click on it and you will be redirected to the results page. 
+
+## Steps
+
+Single Enrichment compares two lists of genes, usually a group of genes which are significant in a given test that are compared to the rest of the genes in the experiment, although any two groups formed in any way can be tested against each other. These gene lists are transformed to two lists of annotations using the corresponding gene-annotation association table. Annotations are functional terms, such as GO terms, Interpro, etc. Then, a Fisher's exact test for 2×2 contingency tables is used to check for significant over-representation of annotations in one of the sets with respect to the other one. Multiple test correction to account for the multiple hypothesis tested (one for each annotation) is applied.
 
 #### OUTPUT 
 - [Input data] (Single Enrichment. Input data)
