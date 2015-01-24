@@ -79,7 +79,7 @@ The **results** page contains the following sections:
 
 3. **Summary**. A two-column table showing the number of genes annotated to each database in each list. This table can be downloaded as a text file.
 
-4. **Significant results**
+4. **Significant results**. In this section you will find, in case that a database has significant terms (depending on the p-value selected) a downloadable text file and a table both containing information about the significant terms, and a representation of the DAG in GO databases (GO network section). 
 
   * **Number of significant terms per DB**: a two-column table showing the number of significant terms encountered after the functional analysis.
     - **DB** the name of the database analysed. Only the databases with at least one gene annotated in one of the lists (above and below partition point) are analysed.
@@ -94,13 +94,11 @@ The **results** page contains the following sections:
     - **lor**
     - **Adjusted p-value** adjusted p-value from the logistic regression.
 
-5. **All results**
+  * **GO network**. A representation of the Directed Acyclic Graph (DAG) in GO databases. 
 
-A downloadable individual text file for each database provides results for all terms, the file has the same structure than the significant results one.
+5. **All results**. A downloadable individual text file for each database provides results for all terms, the file has the same structure than the significant results one.
 
-6. **Annotation files**
-
-A list of downloadable files containing the gene-functional term correspondence. If a gene is annotated to several labels, each of the annotations is listed in a separate line. If the list of genes submitted (List 1-above the partition point or List 2-below the partition point) contains genes annotated in each particular database an icon to download the file is shown, a text of No references found otherwise. These lists can be used as an input annotation file in the Gene Set GO enrichment Your Annotations mode.
+6. **Annotation files**. A list of downloadable files containing the gene-functional term correspondence. If a gene is annotated to several labels, each of the annotations is listed in a separate line. If the list of genes submitted (List 1-above the partition point or List 2-below the partition point) contains genes annotated in each particular database an icon to download the file is shown, a text of No references found otherwise. These lists can be used as an input annotation file in the Gene Set GO enrichment Your Annotations mode.
 
 7. **Other actions**
 
