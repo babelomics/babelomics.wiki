@@ -17,9 +17,27 @@
 
 3. **Select your data**. Here you can select the dataset you want to analyse by single enrichment. You should have uploaded it previously using the _Upload_ or directly from _Select your data_. Your data should be tagged as  _idlist_ data type.
 
-In case the _Id List _vs_ Id List_ has been chosen, the two lists must be selected. When the second list is the rest of the genome or the complementary list of your annotations, _Single Enrichment_ will calculate the second list and the user must supply only the first one.
+  In case the _Id List _vs_ Id List_ has been chosen, the two lists must be selected. When the second list is the rest of the genome or the complementary list of your annotations, _Single Enrichment_ will calculate the second list and the user must supply only the first one.
 
-3.  [Choose options about Fisher test and removing duplicates](Single Enrichment. Options)
+3. **Options**. Choose options about Fisher test and removing duplicates. 
+
+  - Fisher exact test
+
+  The user can choose between the three options for the Fisher exact test:
+
+    - **Two-tailed**: detects over and under-represented terms comparing both lists
+    - **Over-represented terms in list 1** (recommended in genome comparison): detects over-represented terms in list 1 of genes. The best choice when list 2 of genes is the rest of the genome.
+    - **Over-represented terms in list 2**: detects over-represented terms in list 2 of genes compared to list 1 of genes.
+
+  - Remove duplicates
+
+  GO Enrichment gives the possibility of checking and removing duplicates existence in the lists of gene or protein identifiers. Four options are given:
+
+    - **Never**: list 1 and 2 are not checked for duplicate occurrences. Use this option only if you are sure that none of the references are duplicated.
+    - **Remove on each list separately**: each list is preprocessed for duplicates separately. One member of the duplicate pair is kept.
+    - **Remove on each list and common ids**: firstly each list is preprocessed for duplicates separately and one member of the duplicate pair is kept. Then both list are preprocessed for duplicates together and none of the pair is kept.
+    - **Remove from list 2 those appearing in list 1** (complementary list).
+
 4.  [Select databases](Single Enrichment. Databases)
 5.  [Fill information job] (Single Enrichment. Fill information job)
 7.  Press *Launch job* button.
