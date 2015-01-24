@@ -17,15 +17,31 @@
 
   Gene Set GO Enrichment gives the possibility of checking and removing duplicates existence in the ranked list.
 
-3. **Method**
+3. **Method**. Logistic model method used by default.
 
-4. **Databases**
+4. **Databases**. Here you can choose which databases are to be used in your gene set analysis. After selecting the **organism** you are studying, you will be able to choose among those databases that are available in Babelomics for it. All databases can be filtered before the analysis following the **options** link.
 
-Here you can choose which databases are to be used in your gene set analysis.
+  - **Organism**: select in a wide range of species your organism of interest.
 
-After selecting the **organism** you are studying, you will be able to choose among those databases that are available in Babelomics for it.
+  - **Databases** included in Babelomics: databases (**DB**) available for the organism selected can be tested simultaneously and a specific filter option is provided for each one:
 
-All databases can be filtered before the analysis following the **options** link.
+    * **GO - biological process**:
+
+      **Filter terms by number of annotated ids in DB**.
+
+      Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. 
+
+    * **GO - molecular function**. You can define a filter with the same parameters as described above in _GO -biological process_ section.
+
+    * **GO - cellular component**. You can define a filter with the same parameters as described above in _GO -biological process_ section.
+
+    * **GOSlim GOA**. You can define a filter with the same parameters as described above in _GO -biological process_ section.
+
+    * **Interpro** motifs. You can define a filter with the same parameters as described above in _GOSlim GOA_ section.
+
+    * **Recon**: you can define a filter with the same parameters as described above in _GOSlim GOA_ section.
+
+  * **Your annotations**. This is an useful option for users working on species that our database does not support or that want to use their own annotation.
 
 4. Job
 
