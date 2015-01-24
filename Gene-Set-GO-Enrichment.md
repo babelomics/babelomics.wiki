@@ -99,3 +99,16 @@ A list of downloadable files containing the gene-functional term correspondence.
 #### Other actions
 
 * **Change p-value**: the p-value used to determine when a functional term is significant or not is highlighted and can be modified to make it more astringent or liberal. The default p-value is 0.05 but the user can change it and GO Enrichment will show the significant results according to the new p-value.
+
+## Citing
+
+* Al-Shahrour F, Arbiza L, Dopazo H, Huerta J, Minguez P, Montaner D, & Dopazo J (2007). From genes to functional classes in the study of biological systems. BMC Bioinformatics 8: 114
+* Al-Shahrour, F., Díaz-Uriarte, R. & Dopazo, J. (2005). Discovering molecular functions significantly related to phenotypes by combining gene expression data and biological information. Bioinformatics 21: 2988-2993
+
+***
+
+|Go back to the [Functional](functional) page|
+| -----------:|
+
+|Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
+| -----------:|
