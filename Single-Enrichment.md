@@ -108,7 +108,7 @@ The results page contains the following sections:
 
   * **Table of significant terms per DB**
 
-  In this section you will find, in case that a database has significant terms (depending on the p-value selected) a downloadable text file and a table both containing information about the significant terms, and a representation of the DAG in GO databases.
+    In this section you will find, in case that a database has significant terms (depending on the p-value selected) a downloadable text file and a table both containing information about the significant terms, and a representation of the DAG in GO databases.
 The table originally sorted by the adjusted p-value can be sorted up and down by clicking in the column headings. In the bottom of the table the user can move within the various pages which the table has been broken down.
     - **Term**: description and id of the term.
     - **Term size**: number of identifiers in the input data annotated to this term.
