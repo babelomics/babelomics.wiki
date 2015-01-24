@@ -7,20 +7,28 @@
 
 ## Input data
 
-1. Online **examples**.  Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data. **Example1**: *motor _vs_ apoptosis*. The two lists contain genes associated to motor and apoptosis processes. With this analysis we can compare the terms enriched in each list and see that the significant terms are clearly associated to their appropriate list.
+The FatiGO method (Al-Shahrour et al., 2004) was the first proposal for functional enrichment that took into account the multiple testing problem. Single Enrichment works as follows:
+
+1. Single Enrichment compares two lists of genes, usually a group of genes which are significant in a given test that are compared to the rest of the genes in the experiment, although any two groups formed in any way can be tested against each other. 
+2. These gene lists are transformed to two lists of annotations using the corresponding gene-annotation association table. 
+3. Then a Fisher's exact test for 2×2 contingency tables is used to check for significant over-representation of functional terms in one of the lists with respect to the other one.
+4. Multiple testing correction to account for the multiple hypothesis tested (one for each functional term) is applied. Single Enrichment uses the FDR B&H method.
 
 ## Steps
-1. **Define your comparison**. Input data should be a raw counts matrix upload as the data type *ID list*. See data types [here](Data Types).
+
+1. Online **examples**.  Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data. **Example1**: *motor _vs_ apoptosis*. The two lists contain genes associated to motor and apoptosis processes. With this analysis we can compare the terms enriched in each list and see that the significant terms are clearly associated to their appropriate list.
+
+2. **Define your comparison**. Input data should be a raw counts matrix upload as the data type *ID list*. See data types [here](Data Types).
 
   Single Enrichment offers two modes to define your comparison:
   - *Id List _vs_ Id List*: computing functional enrichment analysis between two list of identifiers of interest.
   - *Id List _vs_ Rest of genome*: computing functional enrichment analysis of a list of identifiers respect against the rest of the genome.
 
-2. **Select your data**. Here you can select the dataset you want to analyse by single enrichment. You should have uploaded it previously using the _Upload_ or directly from _Select your data_. Your data should be tagged as  _idlist_ data type.
+3. **Select your data**. Here you can select the dataset you want to analyse by single enrichment. You should have uploaded it previously using the _Upload_ or directly from _Select your data_. Your data should be tagged as  _idlist_ data type.
 
   In case the _Id List vs Id List_ has been chosen, the two lists must be selected using _Select your data_ and _List 2_ boxes. When the second list is the rest of the genome or the complementary list of your annotations, _Single Enrichment_ will calculate the second list and the user must supply only the first one.
 
-3. **Options**. Choose options about Fisher test and removing duplicates. 
+4. **Options**. Choose options about Fisher test and removing duplicates. 
 
   - **Fisher exact test**
 
@@ -39,7 +47,7 @@
     - **Remove on each list and common ids**: firstly each list is preprocessed for duplicates separately and one member of the duplicate pair is kept. Then both list are preprocessed for duplicates together and none of the pair is kept.
     - **Remove from list 2 those appearing in list 1** (complementary list).
 
-4. **Databases**. Select the databases which include the annotations that you are interested in.
+5. **Databases**. Select the databases which include the annotations that you are interested in.
 
   - **Organism**: select in a wide range of species your organism of interest.
 
@@ -63,22 +71,13 @@
 
   * **Your annotations**. This is an useful option for users working on species that our database does not support or that want to use their own annotation.
 
-5. **Job information**. Fill the information of this job. Give a name to the job and tell the folder where the resulting files should be saved. 
+6. **Job information**. Fill the information of this job. Give a name to the job and tell the folder where the resulting files should be saved. 
 
   * Select the output folder
   * Choose a job name
   * Specify a description for the job if desired.
 
-6. **Launch job**. Press _Launch job_ button and wait until the analysis is finished. A normal job may last approximately less than two minutes but the time may vary depending on the size of the list. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. When the analysis is finished, you will see the label "Ready". Then, click on it and you will be redirected to the results page. 
-
-## Steps
-
-The FatiGO method (Al-Shahrour et al., 2004) was the first proposal for functional enrichment that took into account the multiple testing problem. Single Enrichment works as follows:
-
-1. Single Enrichment compares two lists of genes, usually a group of genes which are significant in a given test that are compared to the rest of the genes in the experiment, although any two groups formed in any way can be tested against each other. 
-2. These gene lists are transformed to two lists of annotations using the corresponding gene-annotation association table. 
-3. Then a Fisher's exact test for 2×2 contingency tables is used to check for significant over-representation of functional terms in one of the lists with respect to the other one.
-4. Multiple testing correction to account for the multiple hypothesis tested (one for each functional term) is applied. Single Enrichment uses the FDR B&H method.
+7. **Launch job**. Press _Launch job_ button and wait until the analysis is finished. A normal job may last approximately less than two minutes but the time may vary depending on the size of the list. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. When the analysis is finished, you will see the label "Ready". Then, click on it and you will be redirected to the results page. 
 
 ## Interpreting the output results
 
