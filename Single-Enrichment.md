@@ -7,6 +7,10 @@
 
 ## Input data
 
+The input for the Single Enrichment Analysis is a list of genes, transcripts or proteins. If you have a ranked list of the whole genome or proteome, we recommend you to use [Gene Set Enrichment](functional#gene-set-enrichment).
+
+## Analysis
+
 The FatiGO method (Al-Shahrour et al., 2004) was the first proposal for functional enrichment that took into account the multiple testing problem. Single Enrichment works as follows:
 
 1. Single Enrichment compares two lists of genes, usually a group of genes which are significant in a given test that are compared to the rest of the genes in the experiment, although any two groups formed in any way can be tested against each other. 
