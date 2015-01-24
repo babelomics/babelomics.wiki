@@ -7,7 +7,7 @@
 
 ## Input form
 
-1. **Online examples**. Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data.
+1. Online **examples**. Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data.
 
 2. **Select your data**. In this section of the form you can select the data you want to analyze. Only data which are **tagged** as **Ranked ID** list can be analyzed in Babelomics Gene Set Analysis Tools.
 
