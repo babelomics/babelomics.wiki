@@ -79,13 +79,16 @@ The FatiGO method (Al-Shahrour et al., 2004) was the first proposal for function
 3. Then a Fisher's exact test for 2×2 contingency tables is used to check for significant over-representation of functional terms in one of the lists with respect to the other one.
 4. Multiple testing correction to account for the multiple hypothesis tested (one for each functional term) is applied. Single Enrichment uses the FDR B&H method.
 
-#### OUTPUT 
+## Interpreting the output results
+
 - [Input data] (Single Enrichment. Input data)
 - [Summary] (Single Enrichment. Summary)
 - [Significant results] (Single Enrichment. Significant results)
 - [All results] (Single Enrichment. All results)
 - [Annotation files] (Single Enrichment. Annotation files)
 - [Other actions] (Single Enrichment. Other actions)
+
+## Citing
 
 ***
 
