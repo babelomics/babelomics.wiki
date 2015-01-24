@@ -83,9 +83,15 @@ The FatiGO method (Al-Shahrour et al., 2004) was the first proposal for function
 
 The results page contains the following sections:
 
-1. **Job information** and input parameters used. A short description of your analysis.
+1. **Job information**. A short description of your analysis.
 
-- [Input data] (Single Enrichment. Input data)
+2. **Input data**. In this section you will find a reminder of the parameters or settings you have used to run the analysis. Also the two lists analysed can be downloaded as a text file, even when the genome or your annotations comparison have been chosen.
+
+  **Duplicates management**
+  - **Number of duplicates**: number of duplicates and percentage.
+  - **Number of finally used ids**: number of finally used ids after removing duplicate identifiers.
+
+3.
 - [Summary] (Single Enrichment. Summary)
 - [Significant results] (Single Enrichment. Significant results)
 - [All results] (Single Enrichment. All results)
