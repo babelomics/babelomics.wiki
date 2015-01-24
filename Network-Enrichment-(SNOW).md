@@ -51,8 +51,6 @@ Remember that **Network Enrichment tool** performs two different and complementa
 * *Test 1*: Evaluates the **role of the list within the interactome**. Network Enrichment study of the topological role of your genes within the protein interactome. It evaluates the global degree of connections, centrality and clustering by comparing the distributions of nodes of the list versus the complete distribution of these parameters among the interactome. 
 
 * *Test 2*: Evaluates the **list’s cooperative behaviour as a functional module**. Network Enrichment calculates the the minimum network that connects the proteins/genes (MCN, Minimum connected network) in the list. You can allow to introduce or not an external intermediate node (not present in your list) that connects the nodes in your list. The topology of this MCN is evaluated by comparing distributions of node topological parameters of this MCN against a set of MCNs build with lists of random proteins (as large as your list). This approach is similar to other’s tools for functional enrichment analysis such as GO Enrichment with the difference of not having pre-annotated functional modules to evaluate, instead Network Enrichment has to build it, that is the MCN.
-See [Steps](network-enrichment-(snow)#steps). 
-
 
 The results page contains the following sections:
 
