@@ -1,2 +1,0 @@
-- A list of downloadable files containing the _identifier - functional term_ correspondence. If a gene is annotated to several labels, each of the annotations is listed in a separate line. 
-- These lists can be used as an input annotation file in the Single Enrichment Your Annotations mode.
