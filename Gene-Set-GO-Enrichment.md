@@ -7,7 +7,7 @@
 
 ## Input data
 
-The input for the **Gene Set Enrichment Analysis** is a ranked list of genes, transcripts or proteins. f you have a not ordered list of the whole genome or proteome, we recommend you to use [Single Enrichment](functional#single-enrichment).
+The input for the **Gene Set Enrichment Analysis** is a ranked list of genes, transcripts or proteins. If you have a not ordered list of genes, we recommend you to use [Single Enrichment](functional#single-enrichment).
 
 ## Steps
 
