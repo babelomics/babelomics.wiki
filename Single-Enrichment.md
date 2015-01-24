@@ -26,5 +26,10 @@
 - [Annotation files] (Single Enrichment. Annotation files)
 - [Other actions] (Single Enrichment. Other actions)
 
+***
 
+|Go back to the [Functional](functional) page|
+| -----------:|
 
+|Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
+| -----------:|
