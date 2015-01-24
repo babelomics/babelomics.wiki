@@ -137,9 +137,9 @@ The representation of the DAG in GO databases analysis represents the GO terms c
   * **p-value**: unadjusted p-value from the Fisher's exact test.
   * **Adjusted p-value**: adjusted p-value from the Fisher's exact test, after correcting for multiple testing, using the FDR procedure of Benjamini & Hochberg. Keep in mind to use this p-value instead of the unadjusted one as GO Enrichment is performing a great number of test simultaneously and the error rate must be corrected.
 
-6. **Annotation files**. A list of downloadable files containing the _identifier - functional term_ correspondence. If a gene is annotated to several labels, each of the annotations is listed in a separate line. These lists can be used as an input annotation file in the Single Enrichment Your Annotations mode.
+6. **Annotation files**. A list of downloadable files containing the _identifier - functional term_ correspondence. If a gene is annotated to several labels, each of the annotations is listed in a separate line. These lists can be used as an input annotation file in the _Single Enrichment Your Annotations_ mode.
 
-7. **Other actions**. 
+7. **Other actions** 
 
 * **Change p-value**: the p-value used to determine when a functional term is significant or not is highlighted and can be modified to make it more astringent or liberal. The default p-value is 0.05 but the user can change it and Single Enrichment will show the significant results according to the new p-value.
 
