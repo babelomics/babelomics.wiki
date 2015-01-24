@@ -7,7 +7,7 @@
 
 ## Input data
 
-The input for the Single Enrichment Analysis is a list of genes, transcripts or proteins. If you have a ranked list of the whole genome or proteome, we recommend you to use [Gene Set Enrichment](functional#gene-set-enrichment).
+The input for the **Single Enrichment Analysis** is a list of genes, transcripts or proteins. If you have a ranked list of the whole genome or proteome, we recommend you to use [Gene Set Enrichment](functional#gene-set-enrichment).
 
 ## Steps
 
