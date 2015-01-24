@@ -10,6 +10,12 @@
 
 ## Input form
 
+The input for the Network Enrichment Analysis is a list of genes, transcripts or proteins (as well as for Gene Enrichment Analysis or FatiGO). If you have a ranked list of the whole genome or proteome, we recommend you to use 
+
+
+
+## Steps
+
 1. **Define your analysis** The first step is to decide the type of analysis you need. The most common case is to study a group of genes of interest (one list) that you have selected for a particular reason, for instance they are the result of a differential expression analysis of a microarray experiment, they are the spots identified as differentiate two samples in a two-dimensional gel electrophoresis or they have an interesting pattern of expression along several samples in a transcriptomic analysis.  
 [[images/snow/input/inputdata.png]]
 
@@ -34,9 +40,6 @@
 5. **Launch job** Press launch button and wait until the results is finished. A normal job may last approximately less than two minutes but the time may vary depending on the size of the list. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. When the analysis is finished, you will see the label "Ready". Then, click on it and you will be redirected to the results page.
 [[images/snow/input/launch.png]]
 
-
-
-## Steps
 
 Network Enrichment performs two different and complementary types of analysis to the list of proteins/genes submitted. Each analysis is aimed to answer different questions about the role of the proteins form your list in the interactome.
 
