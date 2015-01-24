@@ -1,11 +1,15 @@
-* [Input form](Gene-Set-GO-Enrichment#input-form)
+* [Input data](Gene-Set-GO-Enrichment#input-data)
 * [Steps](Gene-Set-GO-Enrichment#steps)
 * [Interpreting the output results](Gene-Set-GO-Enrichment#interpreting-the-output-results)
 * [Citing](Gene-Set-GO-Enrichment#citing)
 
 ***
 
-## Input form
+## Input data
+
+The input for the **Gene Set Enrichment Analysis** is a ranked list of genes, transcripts or proteins. 
+
+## Steps
 
 1. Online **examples**. Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data.
 
