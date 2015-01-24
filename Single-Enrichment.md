@@ -143,9 +143,6 @@ The representation of the DAG in GO databases analysis represents the GO terms c
 
 * **Change p-value**: the p-value used to determine when a functional term is significant or not is highlighted and can be modified to make it more astringent or liberal. The default p-value is 0.05 but the user can change it and Single Enrichment will show the significant results according to the new p-value.
 
-- [Annotation files] (Single Enrichment. Annotation files)
-- [Other actions] (Single Enrichment. Other actions)
-
 ## Citing
 
 * Al-Shahrour, F., Minguez, P., Tárraga, J., Medina, I., Alloza, E., Montaner, D., & Dopazo, J. (2007). FatiGO+: a functional profiling tool for genomic data. Integration of functional annotation, regulatory motifs and interaction data with microarray experiments. Nucleic Acids Research 35 (Web Server issue): W91-96
