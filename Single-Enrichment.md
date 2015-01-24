@@ -1,7 +1,7 @@
-* [Input form](single-enrichment(fatigo)#input-form)
-* [Steps](single-enrichment(fatigo)#steps)
-* [Interpreting the output results](single-enrichment(fatigo)#interpreting-the-output-results)
-* [Citing](single-enrichment(fatigo)#citing)
+* [Input form](Single-enrichment#input-form)
+* [Steps](Single-enrichment#steps)
+* [Interpreting the output results](Single-enrichment#interpreting-the-output-results)
+* [Citing](Single-enrichment#citing)
 
 
 #### INPUT 
