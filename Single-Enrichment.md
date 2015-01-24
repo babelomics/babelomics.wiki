@@ -1,5 +1,5 @@
 * [Input form](Single-enrichment#input-form)
-* [Steps](Single-enrichment#steps)
+* [Methodology](Single-enrichment#methodology)
 * [Interpreting the output results](Single-enrichment#interpreting-the-output-results)
 * [Citing](Single-enrichment#citing)
 
@@ -15,11 +15,10 @@
   - *Id List _vs_ Id List*: computing functional enrichment analysis between two list of identifiers of interest.
   - *Id List _vs_ Rest of genome*: computing functional enrichment analysis of a list of identifiers respect against the rest of the genome.
 
-**[Go back] (Single Enrichment)** 
-<br>
-#### STEPS
-1.  [Define your comparison] (Single Enrichment. Define your comparison)
-2.  [Select your data] (Single Enrichment. Select your data)
+3. **Select your data**. Here you can select the dataset you want to analyse by single enrichment. You should have uploaded it previously using the _Upload_ or directly from _Select your data_. Your data should be tagged as  _idlist_ data type.
+
+In case the _Id List _vs_ Id List_ has been chosen, the two lists must be selected. When the second list is the rest of the genome or the complementary list of your annotations, _Single Enrichment_ will calculate the second list and the user must supply only the first one.
+
 3.  [Choose options about Fisher test and removing duplicates](Single Enrichment. Options)
 4.  [Select databases](Single Enrichment. Databases)
 5.  [Fill information job] (Single Enrichment. Fill information job)
