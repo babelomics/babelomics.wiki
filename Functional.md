@@ -21,7 +21,7 @@ Gene set methods are much more sensitive than single enrichment methods in detec
 Here the logistic regression, which detects asymmetrical distributions of annotations within ranked lists of genes, is used.
 
 
-* **[Input form - Steps - Output results](Functional Gene Set GO Enrichment)**
+* **[Input form - Steps - Output results](Gene Set GO Enrichment)**
 
 ## Network Enrichment
 
