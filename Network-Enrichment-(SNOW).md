@@ -1,6 +1,6 @@
 
 
-* [Input form](network-enrichment-(snow)#input-form)
+* [Input form](network-enrichment-(snow)#input-data)
 * [Steps](network-enrichment-(snow)#steps)
 * [Interpreting the output results](network-enrichment-(snow)#interpreting-the-output-results)
 * [Citing](network-enrichment-(snow)#citing)
@@ -8,9 +8,9 @@
 
 ***
 
-## Input form
+## Input data
 
-The input for the Network Enrichment Analysis is a list of genes, transcripts or proteins (as well as for Gene Enrichment Analysis or FatiGO). If you have a ranked list of the whole genome or proteome, we recommend you to use 
+The input for the Network Enrichment Analysis is a list of genes, transcripts or proteins (as well as for Gene Enrichment Analysis or FatiGO). If you have a ranked list of the whole genome or proteome, we recommend you to use [Gene Set Network Enrichment](functional#gene-set-network-enrichment) 
 
 
 
