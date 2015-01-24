@@ -17,7 +17,7 @@
 
 3. **Select your data**. Here you can select the dataset you want to analyse by single enrichment. You should have uploaded it previously using the _Upload_ or directly from _Select your data_. Your data should be tagged as  _idlist_ data type.
 
-  In case the _Id List _vs_ Id List_ has been chosen, the two lists must be selected using _Select your data_ and _List 2_ boxes. When the second list is the rest of the genome or the complementary list of your annotations, _Single Enrichment_ will calculate the second list and the user must supply only the first one.
+  In case the _Id List vs Id List_ has been chosen, the two lists must be selected using _Select your data_ and _List 2_ boxes. When the second list is the rest of the genome or the complementary list of your annotations, _Single Enrichment_ will calculate the second list and the user must supply only the first one.
 
 3. **Options**. Choose options about Fisher test and removing duplicates. 
 
