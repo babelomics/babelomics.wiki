@@ -1,24 +1,24 @@
 ***
 
 #### INPUT 
-* [Input data](tutorial-expression.-clustering#input-data)
-* [Online example](tutorial-expression.-clustering#online-example) 
+* [Input data](tutorial-clustering#input-data)
+* [Online example](tutorial-clustering#online-example) 
 
 
 
 <br>
 #### STEPS
-[1. Select your data](tutorial-expression.-clustering#select-your-data)<br>
-[2. Select type of clustering](tutorial-expression.-clustering#select-type-of-clustering)<br>
-[3. Select method](tutorial-expression.-clustering#select-method)<br>
-[4. Choose distance](tutorial-expression.-clustering#choose-distance)<br>
-[5. Fill information job](tutorial-expression.-clustering#fill-information-job)<br>
-[6. Press *Launch job* button](tutorial-expression.-clustering#press-launch-job-button)<br>
+[1. Select your data](tutorial-clustering#select-your-data)<br>
+[2. Select type of clustering](tutorial-clustering#select-type-of-clustering)<br>
+[3. Select method](tutorial-clustering#select-method)<br>
+[4. Choose distance](tutorial-clustering#choose-distance)<br>
+[5. Fill information job](tutorial-clustering#fill-information-job)<br>
+[6. Press *Launch job* button](tutorial-clustering#press-launch-job-button)<br>
 
 <br>
 #### OUTPUT 
-- [Input parameters](tutorial-expression.-clustering#input-parameters)
-- [Output files](tutorial-expression.-clustering#output-files)
+- [Input parameters](tutorial-clustering#input-parameters)
+- [Output files](tutorial-clustering#output-files)
 
 
 
