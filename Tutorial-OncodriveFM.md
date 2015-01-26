@@ -58,8 +58,19 @@ In this section you will find a reminder of the parameters or settings you have 
 
 #### Output files 
 ##### Significant results
-Statistical information  for significant genes: p-value and q-value
+Statistical information  for significant genes: p-value and q-value.
 
+```
+## version=0.6.0
+## date=2015-01-26 15:15:25
+## slices=SIFT,PPH2,MA
+## method=median-empirical
+ID	PVALUE	QVALUE
+ENSG00000125900,ENSG00000260861	0.999979770285	0.999979770285
+ENSG00000101327	0.0142471618837	0.0376680894146
+ENSG00000101307	0.0852333712501	0.113644495
+ENSG00000196476	0.0188340447073	0.0376680894146
+```
 
 
 
