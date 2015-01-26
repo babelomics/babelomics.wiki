@@ -67,8 +67,5 @@ You can browse the most typical questions **[FAQ](wiki/FAQ)**.
 
 ## Citation
 
-[**Babelomics: an integrative platform for the analysis of transcriptomics, proteomics and genomic data with advanced functional profiling.** 
-_Medina I, Carbonell J, Pulido L, Madeira S, Goetz S, Conesa A, Tárraga J, Pascual-Montano A, Nogales-Cadenas R, Santoyo J, García-García F, Marbà M, Montaner D and Dopazo J._ Nucl. Acids Res. (2010) 38 (suppl 2): W210-W213. doi: 10.1093/nar/gkq388](http://nar.oxfordjournals.org/content/38/suppl_2/W210.abstract?keytype=ref&ijkey=olqAJ07CghJfUdA)
+[_Medina I, Carbonell J, Pulido L, Madeira S, Goetz S, Conesa A, Tárraga J, Pascual-Montano A, Nogales-Cadenas R, Santoyo J, García-García F, Marbà M, Montaner D and Dopazo J. **Babelomics: an integrative platform for the analysis of transcriptomics, proteomics and genomic data with advanced functional profiling.** _ Nucl. Acids Res. (2010) 38 (suppl 2): W210-W213. doi: 10.1093/nar/gkq388](http://nar.oxfordjournals.org/content/38/suppl_2/W210.abstract?keytype=ref&ijkey=olqAJ07CghJfUdA)
 
-
-Medina, Ignacio et al. “Babelomics: An Integrative Platform for the Analysis of Transcriptomics, Proteomics and Genomic Data with Advanced Functional Profiling.” Nucleic Acids Research 38.Web Server issue (2010): W210–W213. PMC. Web. 26 Jan. 2015.
