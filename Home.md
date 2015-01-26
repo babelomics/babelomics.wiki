@@ -67,5 +67,5 @@ You can browse the most typical questions **[FAQ](wiki/FAQ)**.
 
 ## Citation
 
-[*Medina I, Carbonell J, Pulido L, Madeira S, Goetz S, Conesa A, Tárraga J, Pascual-Montano A, Nogales-Cadenas R, Santoyo J, García-García F, Marbà M, Montaner D and Dopazo J*. **Babelomics: an integrative platform for the analysis of transcriptomics, proteomics and genomic data with advanced functional profiling.** _ Nucl. Acids Res. (2010) 38 (suppl 2): W210-W213. doi: 10.1093/nar/gkq388](http://nar.oxfordjournals.org/content/38/suppl_2/W210.abstract?keytype=ref&ijkey=olqAJ07CghJfUdA)
+[Medina I, Carbonell J, Pulido L, Madeira S, Goetz S, Conesa A, Tárraga J, Pascual-Montano A, Nogales-Cadenas R, Santoyo J, García-García F, Marbà M, Montaner D and Dopazo J. **Babelomics: an integrative platform for the analysis of transcriptomics, proteomics and genomic data with advanced functional profiling**. *Nucl. Acids Res. (2010) 38 (suppl 2): W210-W213. doi: 10.1093/nar/gkq388*](http://nar.oxfordjournals.org/content/38/suppl_2/W210.abstract?keytype=ref&ijkey=olqAJ07CghJfUdA)
 
