@@ -74,7 +74,7 @@ Select the method you want to use for the analysis:
 * *SOTA* 
 * *K-means*
 
-* See **[Clustering](Clustering)** section for detailed information about methods.
+See **[Clustering](Clustering)** section for detailed information about methods.
 
 
 #####Choose distance
@@ -86,7 +86,7 @@ Select the distance you want to use for the analysis.
 * *Pearson correlation coefficient*
 
 
-* See **[Clustering](Clustering)** section for details on the algorithms.
+See **[Clustering](Clustering)** section for details on the algorithms.
 
 #####Fill information job 
 * Select the output folder
