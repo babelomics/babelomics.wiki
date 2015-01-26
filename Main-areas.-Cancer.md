@@ -1,7 +1,7 @@
 ## OncodriveFM
 **Oncodrive-FM** is an approach to uncover driver genes or gene modules. It computes a metric of functional impact using three well-known methods (SIFT, PolyPhen2 and MutationAssessor) and assesses how the functional impact of variants found in a gene across several tumor samples deviates from a null distribution. It is thus based on the assumption that any bias towards the accumulation of variants with high functional impact is an indication of positive selection and can thus be used to detect candidate driver genes or gene modules.
 
-* **[More information](OncodriveFM)** 
+* **[More information](http://bg.upf.edu/group/projects/oncodrive-fm.php)** 
 
 ####Citing
 * Gonzalez-Perez A and Lopez-Bigas N. 2012. Functional impact bias reveals cancer drivers. Nucleic Acids Res., 10.1093/nar/gks743.
