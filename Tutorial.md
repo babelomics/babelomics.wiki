@@ -34,7 +34,7 @@ These short tutorials will guide you through your firsts steps in Babelomics, pr
 
 * **[[Workflow]]**: Find out the general workflow to follow for running the Babelomics tools with your own data. 
 
-* **[Upload your data](Upload)**: Uploading data is the first step of every analysis pipeline. Learn how to upload your own data to Babelomics either from the *Upload* button in the upper bar of the Babelomics web tool or from the *Select your data* option of each Babelomics tool.
+* **[[Upload your data]]**: Uploading data is the first step of every analysis pipeline. Learn how to upload your own data to Babelomics either from the *Upload* button in the upper bar of the Babelomics web tool or from the *Select your data* option of each Babelomics tool.
 
 * **[Edit your data](Edit)**: Discover how to edit your own data, which is the way to introduce information about the experimental design and the data factors into Babelomics.
 
