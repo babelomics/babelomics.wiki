@@ -37,11 +37,11 @@ Babelomics analysis tools are organized in [5 main areas](Main working areas). E
 
 To launch a tool you need to fill in the required information of the input form. For detailed information about how to fill in the input data of specific tools please visit the Babelomics [[Tutorial]]. Each time you press the *Launch job* button of a tool a job is created. 
 
-You can visualize the state of your launched jobs by clicking on the *jobs* button, on the right of the menu bar. Job states are: 
+You can visualize your launched jobs by clicking on the *jobs* button, on the right of the menu bar. A panel called *job panel* will appear showing all your jobs and their state. Job states are: 
 * Queued: The job has been sent and waits to be processed.
 * Running: The job is in progress.
 * Ready: The job has ended and the results are available to visualize and download.
 
-For visualizing the results of a Ready job, click on it and the results will be shown in the interaction panel. The results of each job are stored into a folder created by the job inside the folder the user has selected as output directory. Results can be download from there to your computer.
+For visualizing the results of a Ready job, click on it in the job panel and the results will be shown in the interaction panel. The results of each job are stored into a folder created by the job inside the folder the user has selected as output directory. Results can be download from there to your computer.
 
 
