@@ -3,7 +3,7 @@
 
 * **[More information](OncodriveFM)** 
 
-####References
+####Citing
 * Gonzalez-Perez A and Lopez-Bigas N. 2012. Functional impact bias reveals cancer drivers. Nucleic Acids Res., 10.1093/nar/gks743.
 
 
@@ -14,5 +14,5 @@ The method does not assume that the baseline mutation probability is homogeneous
 
 * **[More information](OncodriveClust)** 
 
-####References
+####Citing
 * Tamborero D, Gonzalez-Perez A and Lopez-Bigas N. OncodriveCLUST: exploiting the positional clustering of somatic mutations to identify cancer genes. Bioinformatics. 2013; doi: 10.1093/bioinformatics/btt395s
