@@ -222,4 +222,14 @@ Genes are ranked according to the significance of the differential expression am
 - Compare the *basal* tumors with the *apocrine* ones.  How many genes do you have?
 
 
+<br>
+
+***
+|Go back to the [Expression](expression) page|
+| -----------:|
+
+|Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
+| -----------:|
+
+
 
