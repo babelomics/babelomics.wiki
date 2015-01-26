@@ -8,7 +8,9 @@
 * You only have to create an account to save you results, we give you a 10GB of disk space.
 
 
-## Installing a mirror
+## Local installations of Babelomics
 
-Please contact with us: babelomics@cipf.es
+The program is freely available for local installation. The code, along with instructions for the installation, is available in GitHub: https://github.com/babelomics/babelomics.
+
+For any question, please contact with us: babelomics@cipf.es
 
