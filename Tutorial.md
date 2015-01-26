@@ -4,7 +4,7 @@ In this site you can find tutorials, worked examples, exercises, publications, n
 
 <br>
 
-## Overview and work pipelines
+## Overview & work pipelines
 
 The general pipeline of **Babelomics** can be easily visualized in this graphic:
 
