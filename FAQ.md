@@ -1,6 +1,5 @@
-## FAQ
 
-#### Can I work with Babelomics if I am an anonymous user?
+##### Can I work with Babelomics if I am an anonymous user?
 
 Yes, you can. Babelomics engine allow to receive jobs from non-logged users.
 
