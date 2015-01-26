@@ -2,8 +2,8 @@
 
 This short tutorial will guide you through your firsts steps in Babelomics.
 * [Logging in](Getting started#logging-in)
-* [Babelomics web structure](Getting-started#Babelomics-web-structure)
-* [Workflow](Getting-started#Workflow)
+* [Babelomics web structure](Getting started#babelomics-web-structure)
+* [Workflow](Getting started#workflow)
 
 <br>
 
