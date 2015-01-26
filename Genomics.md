@@ -1,4 +1,4 @@
-**Babelomics** includes several  analysis tools for Genomic data analysis:
+**Babelomics** includes several  tools for Genomic data analysis:
 
 * **[SNP Association Analysis for SNPs microarrays](Tutorial SNP Association Analysis)**.  This tool allows the study of *SNPs* applying *microarray* technology through  different approaches for *Association Analysis*.  
 
