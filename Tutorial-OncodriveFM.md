@@ -1,17 +1,66 @@
-## A. Methods
+***
 
-## B. Input form
-
-#### Online examples
-
-#### Run
-
-Once all options are set you can run the job. You may get some *error* message if some parameters are not properly set. If you do, just check the options you have chosen.
+#### INPUT 
+* [Input data](tutorial-oncodrivefm#input-data)
+* [Online example](tutorial-oncodrivefm#online-example) 
 
 
 
-## C. Output results
+<br>
+#### STEPS
+[1. Select your data](tutorial-oncodrivefm#select-your-data)<br>
+[2. Select priorizitation parameters](tutorial-oncodrivefm#select-priorizitation-parameters)<br>
+[3. Fill information job](tutorial-oncodrivefm#fill-information-job)<br>
+[4. Press *Launch job* button](tutorial-oncodrivefm#press-launch-job-button)<br>
 
-#### Other actions
+<br>
+#### OUTPUT 
+- [Input parameters](tutorial-oncodrivefm#input-parameters)
+- [Output files](tutorial-oncodrivefm#output-files)
 
-* *Input data form*: _OncodriveFM tool_ opens the **input form** with the same parameters that the user used for this experiment before. It is a feature to permit the re-running of the same experiment but varying some of the parameters of the experiment or the methodology used before.
+
+
+
+***
+
+<br><br><br>
+### INPUT 
+#####Input data
+* *Input data* should be a  matrix upload as the data type *VCF 4.0*. See data types [here](Data Types).
+
+#####Online example
+Here you can load  a small dataset from our server. You can use them to run this example and see how the tool works. Click on the links to load the data: *BRCA cancer set from [TCGA](https://tcga-data.nci.nih.gov/tcga/)*. 
+
+<br>
+### STEPS
+#####Select your data 
+First step is to select your data to analyze.
+
+#####Select priorizitation parameters
+* Select Human Genome version:  GRCh37 or GRCh38
+* Choose the global score estimator: median or mean.
+
+
+
+#####Fill information job 
+* Select the output folder
+* Choose a job name
+* Specify a description for the job if desired.
+
+#####Press Launch job button
+Press launch button and wait until the results is finished. A normal job may last approximately few minutes but the time may vary depending on the size of data. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. When the analysis is finished, you will see the label "Ready". Then, click on it and you will be redirected to the results page.
+[[images/snow/input/launch.png]]
+
+<br>
+### OUTPUT 
+#### Input parameters 
+In this section you will find a reminder of the parameters or settings you have used to run the analysis.
+
+#### Output files 
+##### Significant results
+Statistical information  for significant genes: p-value and q-value
+
+
+
+
+
