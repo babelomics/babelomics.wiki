@@ -5,7 +5,7 @@
 
 
 **[[Tutorial]]**
-* **[Overview & work pipelines](Tutorial#overview-&-work-pipelines)** 
+* **[Overview & work pipelines](Tutorial#overview-and-work-pipelines)** 
 * **[Web usage](Tutorial#web-usage)**
 * **[Web tools](Tutorial#web-tools)**
  * **[[Processing]]**
