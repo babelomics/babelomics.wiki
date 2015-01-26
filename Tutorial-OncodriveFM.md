@@ -29,7 +29,7 @@
 * *Input data* should be a  matrix upload as the data type *VCF 4.0*. See data types [here](Data Types).
 
 #####Online example
-Here you can load  a small dataset from our server. You can use them to run this example and see how the tool works. Click on the links to load the data: *BRCA cancer set from [TCGA](https://tcga-data.nci.nih.gov/tcga/)*. 
+* Here you can load  a small dataset from our server. You can use them to run this example and see how the tool works. Click on the links to load the data: *BRCA cancer set from [TCGA](https://tcga-data.nci.nih.gov/tcga/)*. 
 
 <br>
 ### STEPS
