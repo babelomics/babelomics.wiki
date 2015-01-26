@@ -2,6 +2,8 @@
 
 In this site you can find tutorials, worked examples, exercises, publications, news and much more information about **Babelomics**.
 
+<br>
+
 ## Overview and pipelines
 
 The general pipeline of **Babelomics** can be easily visualized in this graphic:
@@ -18,6 +20,8 @@ More specific pipelines depending on the type of the input data are available. Y
 * [[VCF file pipeline]]
 * [[Other biological data]]
 
+<br>
+
 ## Web usage
 
 
@@ -31,6 +35,8 @@ Here you will find specific information about the general use of the Babelomics 
 * **[How to edit your dataset](Edit)**. Editing your data is the way to introduce information about the experimental design and the data factors into Babelomics.
 
 * **[[Data types]]**. See all data types that Babelomics deals with; either as input data or as a result output.
+
+<br>
 
 ## Web Tools
 
