@@ -5,9 +5,9 @@
 
 
 **[[Tutorial]]**
-* **[[Tutorial#overview-and-pipelines]]** 
-* **[[Tutorial#web-usage]]**
-* **[[Tutorial#web-tools]]**
+* **[Overview and pipelines](Tutorial#overview-and-pipelines]]** 
+* **[Web usage](Tutorial#web-usage)**
+* **[Web tools](Tutorial#web-tools)**
  * **[[Processing]]**
  * **[[Expression]]**
  * **[[Genomics]]**
