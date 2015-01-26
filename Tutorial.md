@@ -22,19 +22,23 @@ More specific work pipelines depending on the type of the input data are availab
 
 <br>
 
-## Web usage
+## Getting started
 
+Learn how to use the Babelomics web tool in 5 minutes!
+ 
+These short tutorials will guide you through your firsts steps in Babelomics, providing specific information about the general use of the Babelomics web tool.
 
-Here you will find specific information about the general use of the Babelomics web tool.
+* **[[Logging in]]**: Learn how to create an account, how to log in and the difference between a registered and an anonymous user. 
 
-* **[[Getting started]]**: Learn how to use the Babelomics web tool in 5 minutes. 
+* **[[Babelomics web structure]]**: Discover the Babelomics web structure. 
 
-* **[[Upload]]**. This is the first step of every analysis pipeline. You can upload your data either from the *Upload* button in the upper bar of the Babelomics web tool or from the *Select your data* option of each Babelomics tool.
+* **[[Workflow]]**: Find out the general workflow to follow for running the Babelomics tools with your own data. 
 
+* **[[Upload]]**: Uploading data is the first step of every analysis pipeline. Learn how to upload your own data to Babelomics either from the *Upload* button in the upper bar of the Babelomics web tool or from the *Select your data* option of each Babelomics tool.
 
-* **[How to edit your dataset](Edit)**. Editing your data is the way to introduce information about the experimental design and the data factors into Babelomics.
+* **[Edit your dataset](Edit)**: Discover how to edit your own data, which is the way to introduce information about the experimental design and the data factors into Babelomics.
 
-* **[[Data types]]**. See all data types that Babelomics deals with; either as input data or as a result output.
+* **[[Data types]]**: See all data types that Babelomics deals with; either as input data or as a result output.
 
 <br>
 
