@@ -27,7 +27,7 @@ More specific work pipelines depending on the type of the input data are availab
 Learn how to use the Babelomics web tool in 5 minutes!
  
 These short tutorials will guide you through your firsts steps in Babelomics, providing specific information about the general use of the Babelomics web tool.
-[[Getting started]]
+
 * **[[Logging in]]**: Learn how to create an account, how to log in and the difference between a registered and an anonymous user. 
 
 * **[[Babelomics web structure]]**: Discover the Babelomics web structure. 
