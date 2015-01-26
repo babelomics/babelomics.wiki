@@ -72,6 +72,13 @@ ENSG00000101307	0.0852333712501	0.113644495
 ENSG00000196476	0.0188340447073	0.0376680894146
 ```
 
+<br>
 
+***
+|Go back to the [Cancer](cancer) page|
+| -----------:|
+
+|Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
+| -----------:|
 
 
