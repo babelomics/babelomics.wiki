@@ -34,7 +34,7 @@ The web page of Babelomics is divided into two main parts:
 
 #### Workflow
 
-[[images/babelomics_pipeline.png]]
+[[images/babelomics_main.png]]
 
 Babelomics data is organized in folders as if it were a personal computer. You can upload data to any folder to organize your data as desired (**1**). To learn how to upload data to Babelomics, please visit [[Upload]].
 
