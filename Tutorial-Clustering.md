@@ -116,7 +116,7 @@ For each type of clustering method used, Babelomics will provide a graphical rep
 
 
 
-<br><br>
+<br>
 
 ***
 |Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
