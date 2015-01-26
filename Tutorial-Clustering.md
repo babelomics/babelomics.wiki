@@ -59,7 +59,7 @@ gen10	0.71	1.03	-0.25		1.03
 * All lines beginning with "#" are treated as commentaries. The first one with *#NAMES* is *mandatory*.
 
 #####Online example
-Here you can load  a small dataset from our server. You can use them to run this example and see how the tool works. Click on the links to load the data: *fibroblasts k-means clustering.*. 
+Here you can load  a small dataset from our server. You can use them to run this example and see how the tool works. Click on the links to load the data: *fibroblasts k-means clustering.* 
 
 <br>
 ### STEPS
@@ -119,5 +119,8 @@ For each type of clustering method used, Babelomics will provide a graphical rep
 <br>
 
 ***
+|Go back to the [Expression](expression) page|
+| -----------:|
+
 |Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
 | -----------:|

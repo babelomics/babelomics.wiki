@@ -219,6 +219,15 @@ In order to check the accuracy of prediction you can see the correct labels for 
 Are the predictions right? Do you get the same results with SVM?
 
 
+<br>
+
+***
+|Go back to the [Expression](expression) page|
+| -----------:|
+
+|Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
+| -----------:|
+
 
 
 

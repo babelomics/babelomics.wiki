@@ -90,6 +90,16 @@ In this section you will find a reminder of the parameters or settings you have 
 In this section you will send directly your results to  other tools in Babelomics.
 
 
+<br>
+
+***
+|Go back to the [Expression](expression) page|
+| -----------:|
+
+|Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
+| -----------:|
+
+
 
 
 
