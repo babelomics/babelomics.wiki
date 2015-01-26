@@ -59,7 +59,7 @@ gen10	0.71	1.03	-0.25		1.03
 * All lines beginning with "#" are treated as commentaries. The first one with *#NAMES* is *mandatory*.
 
 #####Online example
-Here you can load  a small dataset from our server. You can use them to run this example and see how the tool works. Click on the links to load the data: *fibroblasts k-means clustering.*. 
+Here you can load  a small dataset from our server. You can use them to run this example and see how the tool works. Click on the links to load the data: *fibroblasts k-means clustering.* 
 
 <br>
 ### STEPS
