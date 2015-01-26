@@ -1,7 +1,7 @@
 
 Tools for the functional interpretation of the genomic data: 
 
-* **[Single Enrichment](Single Enrichment)**. This is the conventional enrichment test where we compare two lists of genes, usually a group of genes which are significant in a given test that are compared to the rest of the genes in the experiment, although any two groups formed in any way can be tested against each other. These gene lists are transformed to two lists of annotations using the corresponding gene-annotation association table. Annotations are functional terms, such as GO terms, Interpro, etc. Then, a Fisher's exact test for 2×2 contingency tables is used to check for significant over-representation of annotations in one of the sets with respect to the other one. Multiple test correction to account for the multiple hypothesis tested (one for each annotation) is applied.
+* **[Single Enrichment](Single Enrichment)**. This is the conventional enrichment test where we compare two lists of genes, usually a group of genes which are significant in a given test that are compared to the rest of the genes in the experiment, although any two groups formed in any way can be tested against each other. This approach detects  significant over-representation of functional annotations (Gene Ontology terms, INTERPRO...) in one gene set respect to the other one.
 
 * **[Gene Set Enrichment](Gene Set Enrichment)**. Gene set methods are much more sensitive than single enrichment methods in detecting gene sets (defined as sets of genes with a common annotation) with a collective behavior in a genomic experiment. This method very efficiently detects gene sets (functional annotations) that are consistently associated to high or low values in a ranked list of genes. 
 
