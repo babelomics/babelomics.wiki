@@ -1,7 +1,7 @@
 **[General](Home)** 
-* **[[Main working areas]]**
+* **[Main working areas](Home#main-working-areas)**
 * **[[FAQ]]**
-* **[[Technical Info]]**
+* **[Technical Info](Home#technical-information)**
 
 
 **[[Tutorial]]**
