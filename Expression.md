@@ -8,7 +8,7 @@ You will find the specific tutorial of each tool by clicking in its name.
 
 * **[Differential expression for arrays](Tutorial Differential Expression for arrays)**. **Babelomics**' set of tools for differential gene expression analysis for microarrays allows us to find genes differentially expressed among different classes, find differential gene expression related to a continuous variable or explore gene expression related to a survival time. For further information about these topics see [[Differential Expression for arrays]].
 
-* **[Differential expression for RNA-Seq](Tutorial Differential Expression for RNA-Seq)** tool for RNA-Seq in **Babelomics** allows us to compare the expression of a genetic feature (gene, transcript, etc.) between two different cases. For further information on the tool please visit [[Differential Expression for RNA Seq]].
+* **[Differential expression for RNA-Seq](Tutorial Differential Expression for RNA-Seq)**  in **Babelomics** allows us to compare the expression of a genetic feature (gene, transcript, etc.) between two different cases. For further information on the tool please visit [[Differential Expression for RNA Seq]].
 
 
 
