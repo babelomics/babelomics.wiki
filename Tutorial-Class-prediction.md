@@ -23,7 +23,7 @@
 - [Test](tutorial-class-prediction#test)
 
 <br>
-**[Worked examples and exercises](tutorial-class-prediction#worked-examples-and-exercises)**
+**[Worked examples and exercises](tutorial-class-prediction#worked-example)**
 
 
 
@@ -183,7 +183,7 @@ Class prediction for 5 best classifiers  by selected algorithms.
 
 
 <br>
-###  Worked example  
+### Worked example  
 
 
 In this example we are going to analyse a dataset from *Golub et al. (1999)*. In that paper they were studying two different types of leukaemia (acute myeloid leukemia (AML) and acute lymphoblastic leukemia (ALL) in order to detect differences between them. This dataset have 3051 genes and 38 arrays, 27 of them labeled as ALL and 11 of them as AML.
