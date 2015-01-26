@@ -28,8 +28,9 @@
 <br><br><br>
 ### INPUT 
 #####Input data
-*Input data* should be a  matrix upload as the data type *Data matrix expression*. See data types [here](Data Types).
-*This file is a plain text and tab-separated file as following: 
+* *Input data* should be a  matrix upload as the data type *Data matrix expression*. See data types [here](Data Types).
+
+* This file is a plain text and tab-separated file as following: 
 
 ```
 # some comments
