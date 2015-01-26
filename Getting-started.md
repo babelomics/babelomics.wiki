@@ -1,6 +1,9 @@
 ####Welcome to Babelomics 5!
 
 This short tutorial will guide you through your firsts steps in Babelomics.
+* [Logging in](Getting-startes#Logging-in)
+* [Babelomics web structure](Getting-started#Babelomics-web-structure)
+* [Workflow](Getting-started#Workflow)
 
 <br>
 
