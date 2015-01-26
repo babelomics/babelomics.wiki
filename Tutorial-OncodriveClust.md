@@ -79,5 +79,12 @@ DEFB132		96	3	3	1	0.784521187523	3.88862451941	5.04069720141e-05	5.04069720141e-
 ```
 
 
+<br>
 
+***
+|Go back to the [Cancer](cancer) page|
+| -----------:|
+
+|Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
+| -----------:|
 
