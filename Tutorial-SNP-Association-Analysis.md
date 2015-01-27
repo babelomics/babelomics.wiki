@@ -27,7 +27,7 @@
 <br><br><br>
 ### INPUT 
 #####Input data
-* *Input data* should be a  zip file contains the *ped* and *map*  files (plan text). See data types [here](Data Types).
+* *Input data* should be a  zip file contains the *ped* and *map*  files (plane text). See data types [here](Data Types).
 
 * PED files contain genotype information (one person per row) and MAP files contain information on the name and position of the markers in the PED file. **Babelomics** can read **.zip**, **.gz** and **.tar.gz** files but needs to be able to uncompressed data _without finding any folder structure_. 
   
