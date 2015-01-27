@@ -31,7 +31,7 @@
 
 * PED files contain genotype information (one person per row).
 
-*  **Babelomics** can read **.zip**, **.gz** and **.tar.gz** files but needs to be able to uncompressed data _without finding any folder structure_. 
+*  Babelomics can read *.zip*, *.gz* and *.tar.gz* files but needs to be able to uncompressed data _without finding any folder structure_. 
   
 
 
