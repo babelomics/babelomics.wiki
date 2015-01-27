@@ -4,13 +4,16 @@ Input data should be a **raw counts matrix** upload as the data type *expression
 
 **STEPS**
 
-1. Choose data set of **raw counts** among the data sets you have already upload and **edited** to your personal user folder. Data should NOT be normalized and the file should have been edited. 
-2. If desired, select normalization method. Available normalization methods can be reviewed [here](Differential Expression for RNA-Seq). We recommend to use a normalization method.
-3. Select multiple test-correction method. This is the method used by R to adjust the p-values.
-4. Select the value of the adjusted p-value. 
-5. Select the output folder. **REMEMBER: Use a different folder for each job.**
-6. Choose job name and specify a description for the job if desired.
-7. Press Run button.
+1. **Examples**: Prepared example data for testing the tool. For loading the example, click on *Differential expression example* and then on the *Launch job* button at the bottom.
+1. **Select your data**: Choose a data set of *raw counts* (integer numbers) among the data sets you have already upload to your personal user folder. Data should NOT have been normalized.
+2. **Select the class to analyze**: Select the variable (categorical attribute) and the two classes you want to compare. The data set should have been edited to include at least one variable with two different classes, as for example the variable *Case* indicating which samples belong to the class *Healthy* and which samples belong to the class *Tumor*, which will be compared. 
+2. **Normalization method**: If desired, select a normalization method. Available normalization methods can be reviewed [here](Differential Expression for RNA-Seq). We recommend to use a normalization method.
+3. **Select multiple test-correction**: Select the multiple test-correction method, which is the method used to adjust the p-values.
+4. **Select adjusted p-value**: Select the value of the adjusted p-value. 
+5. **Job information**: Give information about the job you are creating.
+ * Select the output folder. Babelomics will create a specific folder for the job inside the specified folder. 
+ * Choose job name and specify a description for the job if desired.
+7. Press *Launch job* button.
 
 **OUTPUT**
 
