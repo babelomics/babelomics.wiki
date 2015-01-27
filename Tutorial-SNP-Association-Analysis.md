@@ -94,7 +94,7 @@ This file contains the history of the different steps that association process h
 <br>
 
 ***
-|Go back to the [Cancer](cancer) page|
+|Go back to the [Genomics](genomics) page|
 | -----------:|
 
 |Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
