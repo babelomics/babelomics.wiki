@@ -1,24 +1,49 @@
+***
+
+#### INPUT 
+* [Input data](tutorial-snp-association-analysis#input-data)
+* [Online example](tutorial-snp-association-analysis#online-example) 
 
 
 
-## B. Input form
+<br>
+#### STEPS
+[1. Select your data](tutorial-snp-association-analysis#select-your-data)<br>
+[2. Select the association test](tutorial-snp-association-analysis#select-the-association-test)<br>
+[3. Choose the MAF (Minor Allele Frequency)](tutorial-snp-association-analysis#choose-the-maf)<br>
+[4. Fill information job](tutorial-snp-association-analysis#fill-information-job)<br>
+[5. Press *Launch job* button](tutorial-snp-association-analysis#press-launch-job-button)<br>
 
-#### Online examples
-Here you can load small datasets from our server. You can use them to run examples and see how the tool works. Click on the links to load the data.
+<br>
+#### OUTPUT 
+- [Input parameters](tutorial-snp-association-analysis#input-parameters)
+- [Output files](tutorial-snp-association-analysis#output-files)
 
-* Example1: *Association analysis: chi-square test* The zip file contains the *ped* and *map* files. With this analysis we can study whether there is association between SNPs and case/control samples using the chi-squared test.
-* Example2: *Association analysis: fisher test* The zip file contains the *ped* and *map* files. With this analysis we can study whether there is association between SNPs and case/control samples using the Fisher test.
 
-#### Data
 
-The data we need to work out with should be in a **compressed** archive containing two (a *ped* and a *map*) files. PED and MAP files are plain text files; PED files contain genotype information (one person per row) and MAP files contain information on the name and position of the markers in the PED file. 
-**Babelomics** can read **.zip**, **.gz** and **.tar.gz** files but needs to be able to uncompressed data _without finding any folder structure_. 
+
+***
+
+<br><br><br>
+### INPUT 
+#####Input data
+* *Input data* should be a  zip file contains the *ped* and *map*  files (plan text). See data types [here](Data Types).
+
+* PED files contain genotype information (one person per row) and MAP files contain information on the name and position of the markers in the PED file. **Babelomics** can read **.zip**, **.gz** and **.tar.gz** files but needs to be able to uncompressed data _without finding any folder structure_. 
   
-There are two ways to choose data, one selecting from the *browse server* where one should have previously uploaded data, or secondly, directly uploading data clicking on the *Upload [genotype]* label and then selecting the data from its computer.
 
-#### Association test
 
+#####Online example
+* Association analysis: chi-square test* The zip file contains the *ped* and *map* files. With this analysis we can study whether there is association between SNPs and case/control samples using the chi-squared test. 
+
+<br>
+### STEPS
+#####Select your data 
+First step is to select your data to analyze.
+
+#####Select the association test
 We need to select one of the following tests: 
+
 * *Chi-square case/control*: to test whether there is association between the two classification variables (phenotype and genotype). (To know whether to reject the null hypothesis that there is no association between variables).
  
 * *Fisher's exact*: this test is similar than the *Chi-square test* but in the case of to have a small sample size, it is better to use Fisher's exact test than Chi-squared. 
@@ -29,36 +54,32 @@ We need to select one of the following tests:
 
 * *TDT*: we will use this test only for family-based association (eg. trios) testing for disease traits. 
 
-#### Minor allele frequency
-The minor allele frequency (*MAF value*) is used to filter SNPs on the basis of MAF value, it means only include SNPs with MAF >= "MAF value". The default value is 0.02. 
 
-This quantity is based only on founders (i.e. individuals for whom the paternal and maternal individual codes are both 0).
+#####Choose the MAF 
+* The minor allele frequency (*MAF value*) is used to filter SNPs on the basis of MAF value, it means only include SNPs with MAF >= "MAF value". The default value is 0.02. 
 
-
-
-####  Job
-** *Job name*. Give a short name to your analysis job
-** *Job description*. You can use this section to document further the characteristics of this analysis
-
-Its aim is to help you identifying the analysis you are running and distinguishing between several analysis.
-To set the *name* is *mandatory* but you can leave the description empty if you do not want to use it.
-
-#### Run
-
-Once all options are set you can run the job. You may get some *error* message if some parameters are not properly set. If you do, just check the options you have chosen.
+* This quantity is based only on founders (i.e. individuals for whom the paternal and maternal individual codes are both 0).  
 
 
+#####Fill information job 
+* Select the output folder
+* Choose a job name
+* Specify a description for the job if desired.
 
+#####Press Launch job button
+Press launch button and wait until the results is finished. A normal job may last approximately few minutes but the time may vary depending on the size of data. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. When the analysis is finished, you will see the label "Ready". Then, click on it and you will be redirected to the results page.
+[[images/snow/input/launch.png]]
 
-## C. Output results
+<br>
+### OUTPUT 
+#### Input parameters 
+In this section you will find a reminder of the parameters or settings you have used to run the analysis.
+
+#### Output files 
 
 Here you will find the result generated by the association tool, plain-text and space-delimited data *files*. 
 After use one of the five proposed methods *Chi-square*, *Fisher*, *Linear*, *Logistic* or *tdt* you will get 3 links to different files, where the first link gets the main info of the results. 
 Most files will have the same number of fields per line and will have the field names in the first line, facilitating use of a spreadsheet to view and process the results.
-
-
-#### Files
-
 
 * *Association result file* (the output files can be [[plink.assoc]], [[plink.fisher]], [[plink.assoc.linear]], [[plink.assoc.linear|plink.assoc.logistic]] or [[plink.tdt]]):
 This file contains the statistics obtained for all SNPs when applying any test (remember that we do a test par each SNP). When we use the linear or logistic test we obtain a model for each SNP.
@@ -70,7 +91,14 @@ This file contains a list of heterozygous haploid genotypes as the name itself i
 This file contains the history of the different steps that association process has carried out. Very useful when a process is not working to see in which step has stopped the process.
 
 
+<br>
 
-#### Other actions
+***
+|Go back to the [Cancer](cancer) page|
+| -----------:|
 
-* *Input data form*: _Association Analysis tool_ opens the **input form** with the same parameters that the user used for this experiment before. It is a feature to permit the re-running of the same experiment but varying some of the parameters of the experiment or the methodology used before.
+|Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
+| -----------:|
+
+
+
