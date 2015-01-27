@@ -34,7 +34,7 @@
 
 
 #####Online example
-* Association analysis: chi-square test* The zip file contains the *ped* and *map* files. With this analysis we can study whether there is association between SNPs and case/control samples using the chi-squared test. 
+* Association analysis: *chi-square test* The zip file contains the *ped* and *map* files. With this analysis we can study whether there is association between SNPs and case/control samples using the chi-squared test. 
 
 <br>
 ### STEPS
