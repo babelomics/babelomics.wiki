@@ -9,6 +9,6 @@ You will find the specific tutorial of each tool by clicking in its name.
 
 * **[Microarray - Two channels normalization](Tutorial Microarray one channel normalization)** 
 
-* **[[Edit]]**. 
+* **[[Edit]]**. Editing your data is the way to introduce information about the experimental design and the data factors into Babelomics.
 
 * **[Data matrix preprocessing](Tutorial Data matrix preprocessing)** 
