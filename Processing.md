@@ -11,4 +11,4 @@ You will find the specific tutorial of each tool by clicking in its name.
 
 * **[[Edit]]**. 
 
-* **[Data matrix Pre-processing](Tutorial Data matrix)** 
+* **[Data matrix preprocessing](Tutorial Data matrix)** 
