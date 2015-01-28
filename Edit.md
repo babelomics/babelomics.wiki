@@ -5,6 +5,9 @@ From the *Edit* tool you can manage the variables related to your data sets.
 * [Adding variables](Edit#adding-variables)
 * [Removing variables](Edit#removing-variables)
 
+<br>
+
+
 ## Adding variables
 
 Follow the following steps to add a variable to your data file.
@@ -56,6 +59,9 @@ Follow the following steps to add a variable to your data file.
 
 [[images/edit_data/bab5_edit_7.png]]
 
+<br>
+
+<br>
 
 ## Removing variables
 
