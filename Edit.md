@@ -88,13 +88,13 @@ Follow the following steps to remove a variable from your data file.
 
 **4-** Select the name of the variable you want to remove.
 
-[[images/edit_data/bab5_edit_3c.png]]
+[[images/edit_data/bab5_edit_3d.png]]
 
 <br>
 
 **5-**  Press the red cross button. Your variable will disappear from the variable columns.
 
-[[images/edit_data/bab5_edit_3d.png]]
+[[images/edit_data/bab5_edit_3c.png]]
 
 <br>
 
