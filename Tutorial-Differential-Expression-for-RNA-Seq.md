@@ -11,9 +11,9 @@ Input data should be a **raw counts matrix** upload as the data type *expression
 3. **Select multiple test-correction**: Select the multiple test-correction method, which is the method used to adjust the p-values.
 4. **Select adjusted p-value**: Select the value of the adjusted p-value. 
 5. **Job information**: Give information about the job you are creating.
- * Select the output folder. Babelomics will create a specific folder for the job inside the specified folder. 
+ * Select the output folder. Babelomics will create a new folder for the job inside the specified folder. 
  * Choose job name and specify a description for the job if desired.
-7. Press *Launch job* button.
+7. Press the *Launch job* button.
 
 **OUTPUT**
 
