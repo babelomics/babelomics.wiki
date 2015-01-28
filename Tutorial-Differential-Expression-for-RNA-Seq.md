@@ -4,7 +4,7 @@ Input data should be a **raw counts matrix** upload as the data type *expression
 
 **STEPS**
 
-1. **Examples**: Prepared example data for testing the tool. For loading the example, click on *Differential expression example* and then on the *Launch job* button at the bottom.
+1. **Examples**: Prepared example data for testing the tool. For loading the example, click on *Differential expression example* and then on the *Launch job* button at the bottom of the page.
 1. **Select your data**: Choose a data set of *raw counts* (integer numbers) among the data sets you have already upload to your personal user folder. Data should NOT have been normalized.
 2. **Select the class to analyze**: Select the variable (categorical attribute) and the two classes you want to compare. The data set should have been edited to include at least one variable with two different classes, as for example the variable *Case* indicating which samples belong to the class *Healthy* and which samples belong to the class *Tumor*, which will be compared. To see how to edit your data please visit [[Edit your data]].
 2. **Normalization method**: If desired, select a normalization method. Available normalization methods can be reviewed [here](Differential Expression for RNA-Seq). We recommend to use a normalization method.
