@@ -9,7 +9,7 @@
 
 ## Input data
 
-The input for the Gene Set Network Enrichment Analysis (also known as NetworkMiner) is a ranked list of genes, transcripts or proteins (as well as for Gene Set Enrichment Analysis or FatiScan). The file must contain one column with the id of your gene and a second column (that is optional) with a numeric value that the tool will use to order the genes. 
+The input for the Gene Set Network Enrichment Analysis (also known as NetworkMiner) is a list of genes, transcripts or proteins ordered according to a phenotypic parameter (as well as for Gene Set Enrichment Analysis or FatiScan). The file must contain one column with the id of your gene and a second column (which is optional) with a numeric value that the tool will use to order the genes. 
 
     Example:
 
@@ -20,14 +20,13 @@ The input for the Gene Set Network Enrichment Analysis (also known as NetworkMin
 
 Optionally, a list of seed molecules may be incorporated. This list of seed genes may represent genes that are of interest because they have already been associated to the disease you are studying. Then, you want to know how well the genes at the top of your ranked genes can be connected to the genes (seed list) that are already implicated in the disease. 
 
-If you have a non-list list of genes or proteins that you have already preselected (for example, because they are differentially expressed in case/control studies, mutated in a disease, etc), we recommend you to use [Network Enrichment Analysis](functional#network-enrichment) 
-
+If you have a non-ranked list of genes or proteins, because you have already preselected those that are of interest (for example, because they are differentially expressed in case/control studies, mutated in a disease, etc), we recommend you to use [Network Enrichment Analysis](functional#network-enrichment) 
 
 
 ## Steps
 
 
-1. **Select your input list**. You can either upload a text file with one column, indicating the list of your genes/transcripts/proteins, or paste directly them in the text box.
+1. **Select your input list**. Browse your own ranked list. The ranked list must be a plain text file and should contain with two columns. The first column must contain your genes, transcripts or proteins. The second column (which is optional), can contain a numeric value. If a second column file is provided, then you can tell Network Miner how to rank your list. If not, the default order will be considered. **Optional**: If you have decided to include a seed list of genes in your analysis, then browse it. The seed list must be a plain text file with one column. This column must contain your genes, transcripts or proteins.
 [[images/networkminer/input/inputfile.png]]
 
 2. **Select your method parameters**
@@ -35,11 +34,8 @@ If you have a non-list list of genes or proteins that you have already preselect
    * _Nature of your list_. Tell the program whether you submit a list of proteins, transcripts or genes. This is important since a gene can code more than one proteins, and the topology of the interactome can be slightly different. 
    * _Select your specie_. Choose the organism that you are studying.
    * _Select interactome_. Choose the interactome you want to use. There are two possibilities: a non-curated interactome (all ppis) or only ppis detected by at least two methods (curated). See SNOW paper for more information about their generation. 
-   * _Introduce external proteins_ (yes or not). This option is to indicate how the Minimal Connected Network (MCN) should be generated in the test 2. The MCN is generated calculating the shortest paths among all the pairs of proteins/genes in your list. Only some of the shortest path will be added to the MCN, the ones that join two elements in the list directly (select ´no´) or the ones that join two elements by an external node (select ´yes´). External nodes are genes that are not in your list, but are direct intermediates between them.
-   * _Side of the test_. Choose the side for the Kolmogorov-Smirnov (KS) test, which is used to compare the distribution of the topological values between:
-         * Genes of your list versus rest of genes in the interactome (in test 1: role within the interactome)
-         * Genes in the MCN versus random networks (in test 2: list’s cooperative behaviour as a functional module) 
-
+   * _Allow one external intermediate in the subnetwork_ (yes or not). This option is to indicate how the Minimal Connected Network (MCN) should be generated in the test 2. The MCN is generated calculating the shortest paths among all the pairs of proteins/genes in your list. Only some of the shortest path will be added to the MCN, the ones that join two elements in the list directly (select ´no´) or the ones that join two elements by an external node (select ´yes´). External nodes are genes that are not in your list, but are direct intermediates between them.
+   * _Sort ranked list_ (ascending or descending): If you have provided a ranked list with a second column (numerical), tell the tool how you want to order your ids according the values in the second column.
 
 3. **Job information** Give a name to the job and tell the folder where the resulting files should be saved.
 [[images/snow/input/jobinfo.png]]
