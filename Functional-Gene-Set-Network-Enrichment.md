@@ -27,8 +27,6 @@ The input for the Network Enrichment Analysis is a list of genes, transcripts or
    * _Side of the test_. Choose the side for the Kolmogorov-Smirnov (KS) test, which is used to compare the distribution of the topological values between:
          * Genes of your list versus rest of genes in the interactome (in test 1: role within the interactome)
          * Genes in the MCN versus random networks (in test 2: list’s cooperative behaviour as a functional module) 
-
-
 [[images/networkminer/input/inputparameters.png]]
 
 3. **Job information** Give a name to the job and tell the folder where the resulting files should be saved.
