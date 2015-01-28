@@ -8,29 +8,43 @@ Follow the following steps to edit your data file in **Babelomics**.
 
 [[images/edit_data/bab5_edit_0.png]]
 
+<br>
+
 **2-** Select the *Edit your uploaded data* under the *Edit* menu.
 
 [[images/edit_data/bab5_edit_1.png]]
+
+<br>
 
 **3-** Select the data you want to edit by navigating through your folders and pressing th *OK* button.
 
 [[images/edit_data/bab5_edit_2.png]]
 
+<br>
+
 **4-** Select the type of attribute you are creating.
 
 [[images/edit_data/bab5_edit_3a.png]]
+
+<br>
 
 **5-**  Select the name of the attribute you are creating in the *Attribute name* box. 
 
 [[images/edit_data/bab5_edit_3b.png]] 
 
+<br>
+
 **6-** Press the button with a green + sign. A new column named as your attibute will appear. 
 
 [[images/edit_data/bab5_edit_4.png]] [[images/edit_data/bab5_edit_5.png]]
 
+<br>
+
 **7-** Introduce the values of your attribute for each one of the samples in the data. 
 
 [[images/edit_data/bab5_edit_6.png]]
+
+<br>
 
 **8-** Select the *Save attributes* button. When the message *Saved successfully* appears, your data will be edited and you can leave the page.
 
