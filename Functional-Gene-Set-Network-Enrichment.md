@@ -82,7 +82,7 @@ By using the network toolbar, you can select nodes or edges and change its visua
 
 ## How to cite
 
-* Discovering the hidden sub-network component in a ranked list of genes or proteins derived from genomic experiments. García-Alonso L, Alonso R, Vidal E, Amadoz A, de María A, Minguez P, Medina I, Dopazo J. Nucleic Acids Res. 2012 Nov 1;40(20):e158 [Pubmed](http://www.ncbi.nlm.nih.gov/pubmed/22844098) [Cite](http://nar.oxfordjournals.org/content/40/20/e158.long)
+* Discovering the hidden sub-network component in a ranked list of genes or proteins derived from genomic experiments. García-Alonso L, Alonso R, Vidal E, Amadoz A, de María A, Minguez P, Medina I, Dopazo J. Nucleic Acids Res. 2012 Nov 1;40(20):e158 - [Pubmed](http://www.ncbi.nlm.nih.gov/pubmed/22844098)  - [Site](http://nar.oxfordjournals.org/content/40/20/e158.long)
 
 
 ***
