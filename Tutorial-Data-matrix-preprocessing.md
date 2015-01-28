@@ -56,13 +56,11 @@ This function looks for replicated clones (ids, genes...) and merge their patter
 
 
 #####Filter missing values
-This option is intended for removing the patterns with many missing values. You can choose the "Minimum percentage of existing values" you want to impose.
+* This option is intended for removing the patterns with many missing values. You can choose the "Minimum percentage of existing values" you want to impose.
 
-For example, if you have a dataset with 10 conditions and you set up the minimum percentage of existing values] you want to impose.
+* For example, if you have a dataset with 10 conditions and you set up the minimum percentage of existing values to 70%, all the patterns with less than 7 existing values will be removed, i.e., all the patterns with more than 3 missing values will be removed.
 
-For example, if you have a dataset with 10 conditions and you set up the minimum percentage of existing values to 70%, all the patterns with less than 7 existing values will be removed, i.e., all the patterns with more than 3 missing values will be removed.
-
-This function looks for replicated clones (ids, genes...) and merge their patterns. You can choose between averaging the original patterns or getting the median.
+* This function looks for replicated clones (ids, genes...) and merge their patterns. You can choose between averaging the original patterns or getting the median.
 
 
 #####Impute missing values
