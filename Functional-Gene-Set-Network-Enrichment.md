@@ -12,10 +12,12 @@
 The input for the Gene Set Network Enrichment Analysis (also known as NetworkMiner) is a ranked list of genes, transcripts or proteins (as well as for Gene Set Enrichment Analysis or FatiScan). The file must contain one column with the id of your gene and a second column (that is optional) with a numeric value that the tool will use to order the genes. 
 
     Example:
-            Gene1  0.01
-            Gene2  0.04
-            Gene3  0.09
-            Gene4  0.2
+
+    Gene1    0.01
+    Gene2    0.04
+    Gene3    0.09
+    Gene4    0.2
+
 
 If you have a non-list list of genes or proteins that you have already preselected (for example, because they are differentially expressed in case/control studies, mutated in a disease, etc), we recommend you to use [Network Enrichment Analysis](functional#network-enrichment) 
 
