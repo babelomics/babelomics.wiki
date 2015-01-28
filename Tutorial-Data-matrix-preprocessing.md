@@ -69,17 +69,19 @@ This function looks for replicated clones (ids, genes...) and merge their patter
 
 This function fills out missing values. Several algorithms are available:
 
-    * *fill with zeros*: replace missing values by zeros. This is the simplest option and we do not recommend to use it unless you really know what you are doing
+* *Impute with zeros*: replace missing values by zeros. This is the simplest option and we do not recommend to use it unless you really know what you are doing
 
-    * *fill with row average*: replace missing values by the. row average. This option is better than the first one but again we do not recommend to use it unless you really know what you are doing
+* *Row mean imputation*: replace missing values by the. row average. This option is better than the first one but again we do not recommend to use it unless you really know what you are doing
 
-    * *fill with row median*: replace missing values by the. row median. This option is better than the first one but again we do not recommend to use it unless you really know what you are doing
+* *Row median imputation*: replace missing values by the. row median. This option is better than the first one but again we do not recommend to use it unless you really know what you are doing
 
-    * *KNNimpute*: replace missing values by the average value of the K nearest patterns. You need at least 5 non-mising values for imputing the rest of the pattern. Good values for K are around 15. 
+* *KNN imputation*: replace missing values by the average value of the K nearest patterns. You need at least 5 non-mising values for imputing the rest of the pattern. Good values for K are around 15. 
 
 See Troyanskaya et al. (2001) Missing value estimation methods for DNA microarrays. Bioinformatics 17 (6), pp. 520-525
 
 #####Extract IDs from dataset and save into a file
+Sometimes is useful to have all ids in a file for other analysis tools.
+
 #####Filter genes by names
 This option will remove all the genes that are  present in the extra list you upload. 
 
