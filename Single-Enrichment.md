@@ -72,7 +72,8 @@ The input for the **Single Enrichment Analysis** is a list of genes, transcripts
   * Choose a job name
   * Specify a description for the job if desired.
 
-7. **Launch job**. Press _Launch job_ button and wait until the analysis is finished. A normal job may last approximately less than two minutes but the time may vary depending on the size of the list. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. When the analysis is finished, you will see the label "Ready". Then, click on it and you will be redirected to the results page. 
+7. **Launch job**. Press _Launch job_ button and wait until the analysis is finished. See the state of your job by clicking the _jobs_ button on the top right at the panel menu. A box will appear at the right side listing all your jobs. When the analysis is finished, it will be labelled as "Ready". Then, click on it and you will be redirected to the results page. A normal job may last approximately less than two minutes but the time may vary depending on the size of the list (number of genes/transcripts/proteins).
+
 
 ## Interpreting the output results
 
