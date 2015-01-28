@@ -16,7 +16,9 @@ The **goal** of normalization is to adjust for the effects that are due to varia
 
 ## RNA-Seq Normalization
 
-Once the counts data matrix has been created, and before addressing any further analysis, a normalization process may be necessary. For normalization of RNA-Seq data destined to differential expression, please see the section of Differential Expression for RNA-Seq in [Main areas: Expression](https://github.com/babelomics/babelomics/wiki/Main-areas:-Expression). 
+RNA sequencing, or RNA-Seq, is becoming more and more popular over the last few years as genome-wide transcriptome profiling method because of its power to detect non-pre-established transcripts and its high reproducibility. However, this kind of data is also sensible to different biases which make that once the counts data matrix has been created, and before addressing any further analysis, a normalization process may be necessary. Babelomics allows us to correct different kinds of biases which could be present in our data, and also suggests the best normalization method for our particular data set. 
+
+For normalization of RNA-Seq data destined to differential expression, please see the section [[Differential Expression for RNA-Seq]]. 
 
 
 * **[More information](Preprocessing for RNA-Seq)**
