@@ -1,5 +1,6 @@
 ##Edit
 
+In order to include further information related to the experimental design of our data set we have to edit our data. This is a necessary step before addressing some of the Babelomics tools such as differential expression or class prediction, where the presence of at least two clearly differentiated classes is mandatory. For specific information about how to edit your data, please visit [[Edit]]. 
 
 
 
