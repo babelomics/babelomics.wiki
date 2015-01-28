@@ -98,6 +98,6 @@ Follow the following steps to remove a variable from your data file.
 
 <br>
 
-**8-** Select the *Save attributes* button. When the message *Saved successfully* appears, your data will be edited and you can leave the page.
+**6-** Select the *Save attributes* button. When the message *Saved successfully* appears, your data will be edited and you can leave the page.
 
-[[images/edit_data/bab5_edit_7.png]]
+[[images/edit_data/bab5_edit_8.png]]
