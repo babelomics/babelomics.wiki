@@ -18,7 +18,7 @@ Such infinite library would contain any possible book, but also infinite non-sen
 
 <br>
 
-## Main working areas
+## Babelomics structure
 
 The general pipeline of the **Babelomics** main working areas can be easily visualized in this graphic:
 

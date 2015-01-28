@@ -1,25 +1,13 @@
-## Array
+**Babelomics** includes several  tools for Genomic Data Analysis:
 
-**Babelomics** set of tools for *Single Nucleotide Polymorphisms (SNP)* analysis can be found in the **Genomic** button of the **Tools** drop down menu. 
+* **[Association Analysis for SNPs microarrays](Tutorial SNP Association Analysis)**.  This tool allows the study of *SNPs* applying *microarray* technology through  different approaches for *Association Analysis*.  
 
-This tool allows the study of *SNPs* applying microarray technology through  different approaches for *Association Analysis* based on SNPs.  
-
-
-#### Association Analysis
-
-The purpose of this set of tests is to study association between genetic markers and phenotype or traits.
-
-* **[Starting](Tutorial SNP Association Analysis)** 
-
-
-#### References 
-* [[http://pngu.mgh.harvard.edu/~purcell/plink/]] PLINK documentation
+* **[Association Analysis for sequence data](Tutorial Burden test)**. This module is addressed to detect rare variants in *sequencing data* (VCF files), combining collapsing and multivariate methods (*Burden test*).
 
 
 
-## Variation
-
-#### References 
+ 
+  
 
 
 
