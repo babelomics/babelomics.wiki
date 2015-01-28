@@ -20,6 +20,7 @@ The input for the Network Enrichment Analysis is a list of genes, transcripts or
 [[images/networkminer/input/inputfile.png]]
 
 2. **Select your method parameters**
+[[images/networkminer/input/inputparameters.png]]
    * _Nature of your list_. Tell the program whether you submit a list of proteins, transcripts or genes. This is important since a gene can code more than one proteins, and the topology of the interactome can be slightly different. 
    * _Select your specie_. Choose the organism that you are studying.
    * _Select interactome_. Choose the interactome you want to use. There are two possibilities: a non-curated interactome (all ppis) or only ppis detected by at least two methods (curated). See SNOW paper for more information about their generation. 
@@ -27,7 +28,7 @@ The input for the Network Enrichment Analysis is a list of genes, transcripts or
    * _Side of the test_. Choose the side for the Kolmogorov-Smirnov (KS) test, which is used to compare the distribution of the topological values between:
          * Genes of your list versus rest of genes in the interactome (in test 1: role within the interactome)
          * Genes in the MCN versus random networks (in test 2: list’s cooperative behaviour as a functional module) 
-[[images/networkminer/input/inputparameters.png]]
+
 
 3. **Job information** Give a name to the job and tell the folder where the resulting files should be saved.
 [[images/snow/input/jobinfo.png]]
