@@ -9,19 +9,17 @@
 
 ## Input data
 
-The input for the Network Enrichment Analysis is a list of genes, transcripts or proteins (as well as for Gene Enrichment Analysis or FatiGO). If you have a ranked list of the whole genome or proteome, we recommend you to use [Gene Set Network Enrichment](functional#gene-set-network-enrichment) 
+The input for the Network Enrichment Analysis is a list of genes, transcripts or proteins (as well as for Gene Set Enrichment Analysis or FatiScan). If you have a non-list list of genes or proteins that you have already preselected (for example, because they are differentially expressed in case/control studies, mutated in a disease, etc), we recommend you to use [Network Enrichment Analysis](functional#network-enrichment) 
 
 
 
 ## Steps
 
-1. **Define your analysis** The first step is to decide the type of analysis you need. The most common case is to study a group of genes of interest (one list) that you have selected for a particular reason, for instance they are the result of a differential expression analysis of a microarray experiment, they are the spots identified as differentiate two samples in a two-dimensional gel electrophoresis or they have an interesting pattern of expression along several samples in a transcriptomic analysis.  
-[[images/snow/input/inputdata.png]]
 
-2. **Select your input list**. You can either upload a text file with one column, indicating the list of your genes/transcripts/proteins, or paste directly them in the text box.
-[[images/snow/input/inputfile.png]]
+1. **Select your input list**. You can either upload a text file with one column, indicating the list of your genes/transcripts/proteins, or paste directly them in the text box.
+[[images/networkminer/input/inputfile.png]]
 
-3. **Select your method parameters**
+2. **Select your method parameters**
    * _Nature of your list_. Tell the program whether you submit a list of proteins, transcripts or genes. This is important since a gene can code more than one proteins, and the topology of the interactome can be slightly different. 
    * _Select your specie_. Choose the organism that you are studying.
    * _Select interactome_. Choose the interactome you want to use. There are two possibilities: a non-curated interactome (all ppis) or only ppis detected by at least two methods (curated). See SNOW paper for more information about their generation. 
@@ -31,12 +29,12 @@ The input for the Network Enrichment Analysis is a list of genes, transcripts or
          * Genes in the MCN versus random networks (in test 2: list’s cooperative behaviour as a functional module) 
 
 
-[[images/snow/input/inputparameters.png]]
+[[images/networkminer/input/inputparameters.png]]
 
-4. **Job information** Give a name to the job and tell the folder where the resulting files should be saved.
+3. **Job information** Give a name to the job and tell the folder where the resulting files should be saved.
 [[images/snow/input/jobinfo.png]]
 
-5. **Launch job** Press launch button and wait until the analysis is finished. See the state of your job by clicking the jobs button on the top right at the panel menu. A box will appear at the right side listing all your jobs. When the analysis is finished, it will be labelled as "Ready". Then, click on it and you will be redirected to the results page. A normal job may last approximately less than two minutes but the time may vary depending on the size of the list.
+4. **Launch job** Press launch button and wait until the analysis is finished. See the state of your job by clicking the jobs button on the top right at the panel menu. A box will appear at the right side listing all your jobs. When the analysis is finished, it will be labelled as "Ready". Then, click on it and you will be redirected to the results page. A normal job may last approximately less than two minutes but the time may vary depending on the size of the list.
 [[images/snow/input/launch.png]]
 
 
