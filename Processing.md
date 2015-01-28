@@ -5,9 +5,10 @@ You will find the specific tutorial of each tool by clicking in its name.
 
 * **[[RNA-Seq Normalization]]**. An important step before analyzing your RNA-Seq data in order to remove undesired biases is normalization. For further information about the normalization methods and the biases they correct please refer to [[Preprocessing for RNA Seq]].
 
-* **[Microarray - One channel normalization](Tutorial Microarray one channel normalization)** 
 
-* **[Microarray - Two channels normalization](Tutorial Microarray one channel normalization)** 
+* **Microarray - Normalization**. This is the first necessary step before data can be properly analyzed. Its goal is to standardize the measurements from all microarrays in the experiment into a common scale so that measurements across samples can be compared among them.Using Babelomics you can normalize the following microarray platforms and settings:
+      * **One channel**: [Affymetrix Expression](Tutorial Affymetrix Expression Microarray Normalization),  [Agilent](Tutorial Agilent One Color Microarray Normalization),  [Genepix](Tutorial Genepix One Color Microarray Normalization).
+     * **Two channels**:  [Agilent](Tutorial Agilent Two Colors Microarray Normalization),  [Genepix](Tutorial Genepix Two Colors Microarray Normalization).
 
 * **[[Edit]]**. Editing your data is the way to introduce information about the experimental design and the data factors into Babelomics.
 
