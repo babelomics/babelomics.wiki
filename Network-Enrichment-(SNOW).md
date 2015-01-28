@@ -37,7 +37,7 @@ The input for the Network Enrichment Analysis is a list of genes, transcripts or
 4. **Job information** Give a name to the job and tell the folder where the resulting files should be saved.
 [[images/snow/input/jobinfo.png]]
 
-5. **Launch job** Press launch button and wait until the results is finished. A normal job may last approximately less than two minutes but the time may vary depending on the size of the list. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. When the analysis is finished, you will see the label "Ready". Then, click on it and you will be redirected to the results page.
+5. **Launch job** Press launch button and wait until the analysis is finished. See the state of your job by clicking the jobs button on the top right at the panel menu. A box will appear at the right side listing all your jobs. When the analysis is finished, it will be labelled as "Ready". Then, click on it and you will be redirected to the results page. A normal job may last approximately less than two minutes but the time may vary depending on the size of the list.
 [[images/snow/input/launch.png]]
 
 
