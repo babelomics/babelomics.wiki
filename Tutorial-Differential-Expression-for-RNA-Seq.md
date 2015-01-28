@@ -2,6 +2,8 @@
 
 Input data should be a **raw counts matrix** upload as the data type *expression data matrix*. See data types [here](Data Types). It should have been edited in the *Edit* tool to include a **categorical attribute with two different cases**.
 
+<br>
+
 **STEPS**
 
 1. **Examples**: Prepared example data for testing the tool. For loading the example, click on *Differential expression example* and then on the *Launch job* button at the bottom of the page.
@@ -14,6 +16,8 @@ Input data should be a **raw counts matrix** upload as the data type *expression
  * Select the output folder. Babelomics will create a new folder for the job inside the specified folder. 
  * Choose job name and specify a description for the job if desired.
 7. Press the *Launch job* button.
+
+<br> 
 
 **OUTPUT**
 
