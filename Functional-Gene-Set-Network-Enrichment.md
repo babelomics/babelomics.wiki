@@ -3,6 +3,7 @@
 * [Input form](functional-gene-set-network-enrichment#input-form)
 * [Steps](functional-gene-set-network-enrichment#steps)
 * [Interpreting the output results](functional-gene-set-network-enrichment#interpreting-the-output-results)
+* [How to cite the tool](functional-gene-set-network-enrichment#how-to-cite)
 
 
 ***
@@ -79,9 +80,9 @@ By using the network toolbar, you can select nodes or edges and change its visua
 * **Interactors information** Finally you will see a table with information regarding your genes/transcripts/proteins in the MCN (test 2). The topological values account for the subnetwork represented in the network viewer (that is, the MCN). In the 'list' column you have the information telling you which protein is from your list or is an external intermediate.
 [[images/snow/output/inter_box.png]]
 
-## Citing
+## How to cite
 
-* Minguez P, Götz S, Montaner D, Al-Shahrour F, Dopazo J. (2009). SNOW, a web-based tool for the statistical analysis of protein-protein interaction networks. Nucleic Acids Res. 37(Web Server issue):W109-14.
+* Discovering the hidden sub-network component in a ranked list of genes or proteins derived from genomic experiments. García-Alonso L, Alonso R, Vidal E, Amadoz A, de María A, Minguez P, Medina I, Dopazo J. Nucleic Acids Res. 2012 Nov 1;40(20):e158 [Pubmed](http://www.ncbi.nlm.nih.gov/pubmed/22844098) [Cite](http://nar.oxfordjournals.org/content/40/20/e158.long)
 
 
 ***
