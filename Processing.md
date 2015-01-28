@@ -11,4 +11,4 @@ You will find the specific tutorial of each tool by clicking in its name.
 
 * **[[Edit]]**. Editing your data is the way to introduce information about the experimental design and the data factors into Babelomics.
 
-* **[Data matrix preprocessing](Tutorial Data matrix preprocessing)** 
+* **[Data matrix preprocessing](Tutorial Data matrix preprocessing)**.  In this section you can find many utilities for data matrix transformation
