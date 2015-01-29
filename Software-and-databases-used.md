@@ -12,4 +12,4 @@ For many of the analysis a cross reference database and a regulatory and pathway
 
 * _Ensembl 56_:http://sep2009.archive.ensembl.org/index.html and _Biomart_:http://sep2009.archive.ensembl.org/biomart/martview are used as a main biological database, many of the Xref IDs and SNPs inforamtion are extracted from theses databases.
 * _Gene Ontology_:http://www.geneontology.org/ used to build theses releases is from December of 2009.
-* _Kegg 52.1_:http://www.genome.jp/kegg/, _Reactome 31_:http://www.reactome.org/ and _Biocarta_:http://www.biocarta.com/ are used for pathway extraction.
+ 
