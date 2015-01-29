@@ -173,3 +173,7 @@ Spots within Agilent microarrays may be _flagged_ for spot quality. That is, if 
 * Flags as missing: if you tick this box, flagged spots will be returned as missing data.
 
 Hence you can combine this two options to deal with your flagged spots as you consider necessary.
+
+
+
+---
