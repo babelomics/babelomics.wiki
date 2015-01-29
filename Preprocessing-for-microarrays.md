@@ -138,3 +138,38 @@ Babelomics uses "Affymetrix Power Tools (APT)":http://www.affymetrix.com/partner
 See [here](affymetrix_expression_normalization_with_apt) for details of the implementation of APT into Babelomics.
 
 ---
+
+
+
+## Agilent One Color Arrays Normalization Methods
+
+Using Babelomics you can *normalize* one color [Agilent arrays](http://www.genomics.agilent.com/CollectionOverview.aspx?PageType=Application&SubPageType=ApplicationOverview&PageID=287).
+
+Agilent array designs usually include several _control spots_. See [Agilent Feature Extraction Software Reference Guide](http://www.genomics.agilent.com/files/Manual/G4460-90026_FE_Reference.pdf) for details. Babelomics _tries_ to remove those *control spots* from the data before normalization computation.
+
+
+### Background Correction Methods
+
+* *agilent*: Uses Agilent *ProcessedSignal* as returned by [Agilent Feature Extraction Software Reference Guide](http://www.genomics.agilent.com/files/Manual/G4460-90026_FE_Reference.pdf).
+* *normexp*: a convolution of normal and exponential distributions is fitted to the foreground intensities using the background intensities as a covariate. Similar to *rma* but uses maximum likelihood estimation to fit the model. Babelomics uses its implementation in the [limma](http://www.bioconductor.org/packages/release/bioc/html/limma.html) package form [Bioconductor](http://www.bioconductor.org).
+* *rma*: Robust Multi-Array Average (RMA) normalization proposed by [Irizarry et al. (2003)](http://biostatistics.oxfordjournals.org/cgi/content/abstract/4/2/249).  Babelomics uses its implementation in the [affy](http://www.bioconductor.org/packages/release/bioc/html/affy.html) package form [Bioconductor](http://www.bioconductor.org). 
+* *half*: like subtract but any intensity which is less than 0.5 after background subtraction is reset to be equal to 0.5.
+* *subtract*: subtracts the background intensities from the foreground intensities.
+* *none*: no background correction is applied. Just foreground intensities used. Background intensities are treated as zero.
+
+
+###  Scaling Methods
+
+* *quantiles*: quantile scale transformation proposed by [Bolstad et al. (2003) ](http://bioinformatics.oxfordjournals.org/cgi/content/abstract/19/2/185) Babelomics uses its implementation in the [affy](http://www.bioconductor.org/packages/release/bioc/html/affy.html) package form [Bioconductor](http://www.bioconductor.org).
+* *scale*: transforms array measurements to have the same median-abolute-deviation ([MAD](http://en.wikipedia.org/wiki/Median_absolute_deviation)) as proposed in [Yang et al. (2002) ](http://nar.oxfordjournals.org/cgi/content/full/30/4/e15). Babelomics uses its implementation as in the [limma](http://www.bioconductor.org/packages/release/bioc/html/limma.html) package form [Bioconductor](http://www.bioconductor.org).
+* *none*: no scaling is applied.
+
+
+###  Flagged spots
+
+Spots within Agilent microarrays may be _flagged_ for spot quality. That is, if a spot is considered to have bad quality because of its shape, size or any other parameter set by the scanner software, it is flagged as a _bad_ spot. You can decide to use or not this flagged spot in your normalization steps:
+
+* Flags not fitted: if you tick this box, flagged spots will not be used in the fitting algorithms of the normalization process 
+* Flags as missing: if you tick this box, flagged spots will be returned as missing data.
+
+Hence you can combine this two options to deal with your flagged spots as you consider necessary.
