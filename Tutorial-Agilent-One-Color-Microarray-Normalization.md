@@ -119,7 +119,7 @@ Generally reported feature characteristics are:
 For each of the normalization method you did use (RMA or/and PIER) Babelomics will provide:
 
 * **[Box-Plots](http://en.wikipedia.org/wiki/Boxplot)** representing the normalized intensity distribution for each of the samples (arrays). In general you want overall distributions across arrays to be very *similar* after normalization.
-* *[MA-Plots](http://en.wikipedia.org/wiki/MA_plot)** representing the normalized intensity distribution of each sample against a _consensus mean sample_. A "LOESS":http://en.wikipedia.org/wiki/LOESS line fitting the trend between M and A values is drawn in red. After normalization you expect *no trend* in the LOESS line, that is, you expect it to be as close as possible tho the horizontal 0 axis. 
+* **[MA-Plots](http://en.wikipedia.org/wiki/MA_plot)** representing the normalized intensity distribution of each sample against a _consensus mean sample_. A **[LOESS](http://en.wikipedia.org/wiki/LOESS) line fitting the trend between M and A values is drawn in red. After normalization you expect *no trend* in the LOESS line, that is, you expect it to be as close as possible tho the horizontal 0 axis. 
 * *Pseudo Image Plots*: represent the normalized intensity of each spot within the array coordinates, creating a pseudo _photo_ of the normalized array. _High_ intensities are represented in _red_ colors, _low_ intensities are represented in _blue_ colors. Ideally you will see an evenly colored image, meaning that, after normalization, there is no _spatial_ effect in the array measurements.
 
 
