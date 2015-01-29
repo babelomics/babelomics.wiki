@@ -10,7 +10,7 @@
 <br>
 #### STEPS
 [1. Select your data](tutorial-affymetrix-expression-microarray-normalization#select-your-data)<br>
-[2. Selecti analysis](tutorial-affymetrix-expression-microarray-normalization#select-analysis)<br>
+[2. Select analysis](tutorial-affymetrix-expression-microarray-normalization#select-analysis)<br>
 [3. Fill information job](tutorial-affymetrix-expression-microarray-normalization#fill-information-job)<br>
 [4. Press *Launch job* button](tutorial-affymetrix-expression-microarray-normalization#press-launch-job-button)<br>
 
