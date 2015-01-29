@@ -10,7 +10,7 @@
 <br>
 #### STEPS
 [1. Select your data](tutorial-genepix-two-colors-microarray-normalization#select-your-data)<br>
-[2. Selecti analysis](tutorial-genepix-two-colors-microarray-normalization#select-analysis)<br>
+[2. Select analysis](tutorial-genepix-two-colors-microarray-normalization#select-analysis)<br>
 [3. Fill information job](tutorial-genepix-two-colors-microarray-normalization#fill-information-job)<br>
 [4. Press *Launch job* button](tutorial-genepix-two-colors-microarray-normalization#press-launch-job-button)<br>
 
