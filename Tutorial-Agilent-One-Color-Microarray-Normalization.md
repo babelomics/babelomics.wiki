@@ -29,9 +29,9 @@
 #####Input data
 *Input data* should be a matrix upload as the data type *Microarray One chnanel Agilent* data type. See data types [here](Data Types).
 
-Using Babelomics you can process ["Affymetrix expression arrays"](http://www.affymetrix.com/support/technical/byproduct.affx?cat=exparrays) *3'* Gene Expression Analysis Arrays (the _old_ style chips) and *Whole-Transcript* Expression Exon and Gene Level Arrays (the _newer_ microarrays). At the moment *Whole-Transcript* Affymetrix arrays are only processed at *gene Level* in Babelomics.
+Using Babelomics you can process single channel [Agilent arrays](http://www.genomics.agilent.com/CollectionOverview.aspx?PageType=Application&SubPageType=ApplicationOverview&PageID=287).
 
-In this section of the form you can select the dataset you want to normalize. You may have uploaded it previously using the **Upload Menu** in Babelomics and *tagged* it with the *Microarray One chnanel Affymetrix* data type. Datasets that are not tagged as _Microarray One chnanel Affymetrix_ data type cannot be normalized using the Affymetrix Normalization Tool.
+In this section of the form you can select the dataset you want to normalize. You may have uploaded it previously using the **Upload Menu** in Babelomics and *tagged* it with the *Microarray One chnanel Agilent* data type. Datasets that are not tagged as _Microarray One chnanel Agilent_ data type cannot be normalized using the Agilent Normalization Tool.
 
 
 #####Online example
@@ -46,12 +46,26 @@ Here you can load a dataset from our server. You can use them to run this exampl
 First step is to select your data to analyze.
 
 #####Select analysis
-Select the analysis you want to perform. *More than one* option can be selected here so several analyses can be processed at a time. Despite of this, the methods work independently hence, the results you will get will be the same running all of them at a time or one after the other one.
+Normalization of Agilent one color microarrays is a two stage process:
 
-* *RMA* and *PIER* are proper normalization methods that will yield _continuous_ intensity measurements.
-* *Present-absent calls* will provide a classification of the genes as present or absent within each sample.
+* *Background correction*: this step corrects background effects within each array so all features are measured over the same starting intensity.
+* *Between array scaling*: in this step measurements from all microarray are rescaled into a unique final distribution so that they can all be compared between them.
+
+
+**Flagged Features**
+
+[Agilent Feature Extraction Software](http://www.chem.agilent.com/en-US/Products/Instruments/dnamicroarrays/featureextractionsoftware/Pages/default.aspx) has some options for *flagging* abnormal features. If you have created this quality flags when scanning your arrays, you may choose to exclude them when fitting the normalization parameters. Doing so, this _bad_ features will not influence your data. The *first check box* in the Analysis section lets you set this option.
+
+Even if you did not use flagged features to fit the normalization parameters, you may still want to get a normalized value for them. In the *second check box* in the Analysis section, Babelomics lets you choose if you want to get normalized values for the flagged features or you rather setting them as *missing* values.
+
+
+
+
 
 See *[microarray normalization methods](Main areas. Processing)* section for details on the algorithms.
+
+
+
 
 
 
@@ -71,22 +85,43 @@ In this section you will find a reminder of the parameters or settings you have 
 
 #### Output results
 
-Here you will find result data *files* containing either normalized data or present-absent calls.
+In this section of the results page you will find normalized data files.
 
-If you did run a normalization (RMA or PIER) Babelomics will also provide some *plots* to asses its performance.
+After Agilent one color normalization procedures *two* results files are created. These files are *text* files *tab* delimited.
 
-##### Files 
+##### Normalized Data File 
 
-* After *RMA* or *PLIER* you will get a link to the normalized expression matrix file. This file contains the normalized intensities for all the _genes_ and samples (arrays) of your dataset.
-* After *Present-absent calls* you will get links to two files. The firs one contains the present-absent matrix file. The second one, the p-values of the "Wilcoxon’s rank test": http://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test used to derive the calls. See [microarray normalization methods](Main areas. Processing).
+* Contains the normalized intensity measurements for all arrays in the dataset and for all _biological_ features in the arrays.
+* Babelomics tries to identify *non biological* features and to exclude them from all steps of the analysis. If we succeeded in finding out the non biological features of your arrays they will not be represented in the normalized data. If we cannot distinguish non biological spots, all the features will be used in the normalization and reported in the normalized data file.
+* In this file:
+  * Arrays or samples are arranged in *columns*.
+  * Genes, spots or features are set in *rows*.
+  * Some *header lines* may be included at the beginning of the file. They will all start by *#.*
+  * One of those _header lines_, starting by *#NAMES* will contain the *names* of the arrays in your dataset.
+  * The first column contains *feature identifiers*. For Agilent one color arrays, Babelomics tries to figure out which is the _best_ feature id among those provided within the raw data files. Some other feature ids will we reported in the Feature Data File.
+
+
+##### Feature Data File:
+
+The rows in this file _match_ the rows in the normalized data file. The columns, contain some additional array design information about the features in the data you have normalized.
+
+Generally reported feature characteristics are:
+
+* Any *feature ID* we find in the raw data files.
+* Any *gene* or *transcript* *ID* we find in the raw data files.
+* Row and Column position of the features within the array layout.
+* Chromosomal position of the target genes or transcripts of each feature in the array (when this information is available within the raw data)
+
 
 
 ##### Plots
 
 For each of the normalization method you did use (RMA or/and PIER) Babelomics will provide:
 
-* **[Box-Plots](http://en.wikipedia.org/wiki/Boxplot)** representing the normalized intensity distribution for each of the samples (arrays).
-* **[MA-Plots](http://en.wikipedia.org/wiki/MA_plot)** representing the normalized intensity distribution of each sample against a _consensus mean sample_.
+* **[Box-Plots](http://en.wikipedia.org/wiki/Boxplot)** representing the normalized intensity distribution for each of the samples (arrays). In general you want overall distributions across arrays to be very *similar* after normalization.
+* *[MA-Plots](http://en.wikipedia.org/wiki/MA_plot)** representing the normalized intensity distribution of each sample against a _consensus mean sample_. A "LOESS":http://en.wikipedia.org/wiki/LOESS line fitting the trend between M and A values is drawn in red. After normalization you expect *no trend* in the LOESS line, that is, you expect it to be as close as possible tho the horizontal 0 axis. 
+* *Pseudo Image Plots*: represent the normalized intensity of each spot within the array coordinates, creating a pseudo _photo_ of the normalized array. _High_ intensities are represented in _red_ colors, _low_ intensities are represented in _blue_ colors. Ideally you will see an evenly colored image, meaning that, after normalization, there is no _spatial_ effect in the array measurements.
+
 
 
 <br>
@@ -97,4 +132,7 @@ For each of the normalization method you did use (RMA or/and PIER) Babelomics wi
 
 |Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
 | -----------:|
+
+
+
 
