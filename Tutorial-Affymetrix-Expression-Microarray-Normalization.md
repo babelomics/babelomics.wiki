@@ -35,7 +35,7 @@ In this section of the form you can select the dataset you want to normalize. Yo
 
 
 #####Online example
-Here you can load   small datasets from our server. You can use them to run this example and see how the tool works. Click on the links to load the data: *preprocessing a two classes matrix* or *preprocessing a correlation matrix*. 
+Here you can load   small datasets from our server. You can use them to run this example and see how the tool works. Click on the links to load the data: *preprocessing a two classes matrix* or *Affy sample 1*. 
 
  
 
