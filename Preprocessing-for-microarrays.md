@@ -131,8 +131,10 @@ Only *PM* probes are used in the computation (MM probes are discarded) and [medi
 
 The *present-absent call* algorithm uses a [Wilcoxon’s rank test](http://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test) to detect which probe-sets are expressed well above the MisMatch (in 3' arrays or the background control intensities in the WT arrays). For *Whole-Transcript* arrays the algorithm works only at *gene level* not at exon level. See [Affymetrix Whitepaper](http://www.affymetrix.com/support/technical/whitepapers/sadd_whitepaper.pdf) for details.
 
----
+
 
 Babelomics uses "Affymetrix Power Tools (APT)":http://www.affymetrix.com/partners_programs/programs/developer/tools/powertools.affx for normalizing Affymetrix expression microarrays. Babelomics imports all "Affymetrix expression library files":http://www.affymetrix.com/support/technical/libraryfilesmain.affx so you hsould be able to normalize any Affymetrix standard array. Nevertheless you will not be able to use Babelomics with _custom_ arrays as library files are not available.
 
 See [here](affymetrix_expression_normalization_with_apt) for details of the implementation of APT into Babelomics.
+
+---
