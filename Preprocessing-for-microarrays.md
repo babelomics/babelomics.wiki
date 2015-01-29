@@ -108,3 +108,31 @@ General plots provided after normalization will be:
   * [[maplot|MA plots]] representing the normalized intensity distribution of each sample against a consensus mean sample. A LOESS line fitting the trend between M and A values is drawn in red. After normalization you expect no trend in the LOESS line, that is, you expect it to be as close as possible tho the horizontal 0 axis.
 
   * [[image_plots|Pseudo Image Plots]]: represent the normalized intensity of each spot within the array coordinates, creating a pseudo photo of the normalized array. High intensities are represented in red colors, low intensities are represented in blue colors. Ideally you will see an evenly colored image, meaning that, after normalization, there is no spatial effect in the array measurements. M-values ie. log ratios of the two channel intensities are represented in this plots.
+
+---
+
+## Affymetrix Expression Arrays Normalization Methods
+
+
+Using Babelomics you can *normalize* and compute *present-absent calls* for [Affymetrix expression arrays](http://www.affymetrix.com/support/technical/byproduct.affx?cat=exparrays). 
+
+
+Either *3'* Gene Expression Analysis Arrays (the _old_ style chips) or *Whole-Transcript* Expression Exon and Gene Level Arrays (the _newer_ microarrays) can be processed in Babelomics. At the moment *Whole-Transcript* Affymetrix arrays are only processed at *gene Level* in Babelomics.
+
+
+Available *normalization* methods are:
+
+
+* *RMA*: [Robust Multi-Array](http://biostatistics.oxfordjournals.org/cgi/content/abstract/4/2/249) background correction is followed by a [quantile](http://bioinformatics.oxfordjournals.org/cgi/content/abstract/19/2/185) scale transformation to get similar intensity distribution across arrays. 
+Only *PM* probes are used in the computation (MM probes are discarded) and [median polish](http://en.wikipedia.org/wiki/Median_polish) is used to summarize probe-sets into a unique intensity measuremen. RMA returns normalized data in *log2* scale, as in the original RMA implementation.
+
+
+* *PLIER*: [quantile](http://bioinformatics.oxfordjournals.org/cgi/content/abstract/19/2/185) scale transformation of probe intensities is followed by a **PM-MM**. IN this correction MisMatch probe intensity (in 3' arrays or some control in WT arrays) is subtracted from the Perfect Match measurement. Then a [Probe Logarithmic Intensity Error](http://www.affymetrix.com/support/technical/technotes/plier_technote.pdf) summarization step is taken. In Babelomics PLIER also returns normalized data in *log2* scale; notice that it was not so in the original implementation of the algorithm.
+
+The *present-absent call* algorithm uses a [Wilcoxon’s rank test](http://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test) to detect which probe-sets are expressed well above the MisMatch (in 3' arrays or the background control intensities in the WT arrays). For *Whole-Transcript* arrays the algorithm works only at *gene level* not at exon level. See [Affymetrix Whitepaper](http://www.affymetrix.com/support/technical/whitepapers/sadd_whitepaper.pdf) for details.
+
+---
+
+Babelomics uses "Affymetrix Power Tools (APT)":http://www.affymetrix.com/partners_programs/programs/developer/tools/powertools.affx for normalizing Affymetrix expression microarrays. Babelomics imports all "Affymetrix expression library files":http://www.affymetrix.com/support/technical/libraryfilesmain.affx so you hsould be able to normalize any Affymetrix standard array. Nevertheless you will not be able to use Babelomics with _custom_ arrays as library files are not available.
+
+See [[affymetrix_expression_normalization_with_apt|here]] for details of the implementation of APT into Babelomics.
