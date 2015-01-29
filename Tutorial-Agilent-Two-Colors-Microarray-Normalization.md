@@ -10,7 +10,7 @@
 <br>
 #### STEPS
 [1. Select your data](tutorial-agilent-two-colors-microarray-normalization#select-your-data)<br>
-[2. Selecti analysis](tutorial-agilent-two-colors-microarray-normalization#select-analysis)<br>
+[2. Select analysis](tutorial-agilent-two-colors-microarray-normalization#select-analysis)<br>
 [3. Fill information job](tutorial-agilent-two-colors-microarray-normalization#fill-information-job)<br>
 [4. Press *Launch job* button](tutorial-agilent-two-colors-microarray-normalization#press-launch-job-button)<br>
 
