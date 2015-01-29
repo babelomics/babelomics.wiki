@@ -32,17 +32,17 @@ Finding this files in the Affymetrix Page may be a bit confusing. Here is a tip:
 ### Babelomics Normalization Pipeline for Affymetrix Arrays
 
 The Pipeline will be:
-# Convert CEL files to a text format.
-## From the text formatted files extract the *array-type* and check that all arrays in a data set are from the same type. PODRIAMOS HACER ESTO TAMBIEN CON BIOCONDUCTOR.
-## Check that the type of chip is among those that Babelomics can deal with.
-## Classify the chip as *3'* o *WT* in order to set the kind of analysis that can be done (in the future Babelomics will offer the possibility of normalizing *WT* arrays at exon level)
-## Extract the *array-dimension* from the text formatted files and check that the array information is complete; ie. the number of lines in the array is the expected one. NO ES TAN FACIL PORQUE EL FICHERO CEL TIENE UNA ESPECIE DE FOOTER. PODRIAMOS HACER ESTO TAMBIEN CON BIOCONDUCTOR.
-# Generate a matrix of *raw data* to be used afterwards (is given at a *probe level*)
-# Normalize the data (including *present-absent* calls if required). The user will be able to choose the options:
+- Convert CEL files to a text format.
+  - From the text formatted files extract the *array-type* and check that all arrays in a data set are from the same type. 
+  - Check that the type of chip is among those that Babelomics can deal with.
+  - Classify the chip as *3'* o *WT* in order to set the kind of analysis that can be done (in the future Babelomics will offer the possibility of normalizing *WT* arrays at exon level)
+  - Extract the *array-dimension* from the text formatted files and check that the array information is complete; ie. the number of lines in the array is the expected one. NO ES TAN FACIL PORQUE EL FICHERO CEL TIENE UNA ESPECIE DE FOOTER. PODRIAMOS HACER ESTO TAMBIEN CON BIOCONDUCTOR.
+- Generate a matrix of *raw data* to be used afterwards (is given at a *probe level*)
+- Normalize the data (including *present-absent* calls if required). The user will be able to choose the options:
 ** *RMA*: <pre> -a rma </pre> or, when the dataset is big <pre> -a rma-sketch </pre>
 ** *Plier*: if the chip type is *3'* <pre> -a plier-mm </pre> or, when the dataset is big <pre> -a plier-mm-sketch </pre> if the chip type is *Whole-Transcript* <pre> -a plier-gcbg</pre> or, when the dataset is big <pre> -a plier-gcbg-sketch </pre>
 ** *Present-Absent Calls*: if the chip type is *3'* <pre> -a pm-mm,mas5-detect.calls=1.pairs=1 </pre> if the chip type is *Whole-Transcript* <pre> -a dabg </pre>
-# Properly *derive the calls* in the _Present-Absent Calls_ option
+- Properly *derive the calls* in the _Present-Absent Calls_ option
 ** for *3'* arrays p-values and proper calls (A, M, P values) are returned by apt-probeset-summarize so no more transformation is needed.
 ** for *WT* arrays only p-values are returned by apt-probeset-summarize. Hence calls have to be derived form p-values as follows:
 *** IF p-value < 0.05 THEN call is *P*
