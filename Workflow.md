@@ -1,6 +1,6 @@
 [[images/babelomics_main.png|width=900px]]
 
-Babelomics data is organized in folders as if it were a personal computer. You can upload data to any folder to organize your data as desired (**1**). To learn how to upload data to Babelomics, please visit [[Upload]].
+Babelomics data is organized in folders as if it were a personal computer. You can upload data to any folder to organize your data as desired (**1**). To learn how to upload data to Babelomics, please visit [[Upload your data]].
 
 Babelomics analysis tools are organized in [5 main areas](Main working areas). Each area has a tool menu on the left part of the menu bar (**2**). By clicking on a tool menu a drop down menu will appear, showing all the tools included in this area (**3**). You can access the input form of any tool of this area simply by clicking on it (**4**).
 
