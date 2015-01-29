@@ -32,7 +32,7 @@
 Using Babelomics you can process ["Affymetrix expression arrays"](http://www.affymetrix.com/support/technical/byproduct.affx?cat=exparrays) *3'* Gene Expression Analysis Arrays (the _old_ style chips) and *Whole-Transcript* Expression Exon and Gene Level Arrays (the _newer_ microarrays). At the moment *Whole-Transcript* Affymetrix arrays are only processed at *gene Level* in Babelomics.
 
 In this section of the form you can select the dataset you want to normalize. There are two options to upload your data:
-* from this form: _Select your data / File browser / Upload_ 
+* from this form: **Select your data / File browser / Upload** 
 * previously using the **Upload Menu** in Babelomics and *tagged* it with the *Microarray One chnanel Affymetrix* data type. Datasets that are not tagged as _Microarray One chnanel Affymetrix_ data type cannot be normalized using the Affymetrix Normalization Tool.
 
 
