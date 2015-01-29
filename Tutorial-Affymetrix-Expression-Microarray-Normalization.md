@@ -10,7 +10,7 @@
 <br>
 #### STEPS
 [1. Select your data](tutorial-affymetrix-expression-microarray-normalization#select-your-data)<br>
-[2. Select analysis](tutorial-affymetrix-expression-microarray-normalization#select-analysis)<br>
+[2. Selecti analysis](tutorial-affymetrix-expression-microarray-normalization#select-analysis)<br>
 [3. Fill information job](tutorial-affymetrix-expression-microarray-normalization#fill-information-job)<br>
 [4. Press *Launch job* button](tutorial-affymetrix-expression-microarray-normalization#press-launch-job-button)<br>
 
@@ -78,15 +78,15 @@ If you did run a normalization (RMA or PIER) Babelomics will also provide some *
 ##### Files 
 
 * After *RMA* or *PLIER* you will get a link to the normalized expression matrix file. This file contains the normalized intensities for all the _genes_ and samples (arrays) of your dataset.
-* After *Present-absent calls* you will get links to two files. The firs one contains the present-absent matrix file. The second one, the p-values of the "Wilcoxon’s rank test": http://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test used to derive the calls. See [[normalization_affymetrix_expression_methods|methods section]].
+* After *Present-absent calls* you will get links to two files. The firs one contains the present-absent matrix file. The second one, the p-values of the "Wilcoxon’s rank test": http://en.wikipedia.org/wiki/Wilcoxon_signed-rank_test used to derive the calls. See [microarray normalization methods](Main areas. Processing).
 
 
 ##### Plots
 
 For each of the normalization method you did use (RMA or/and PIER) Babelomics will provide:
 
-* "Box-Plots":http://en.wikipedia.org/wiki/Boxplot representing the normalized intensity distribution for each of the samples (arrays).
-* "MA-Plots":http://en.wikipedia.org/wiki/MA_plot representing the normalized intensity distribution of each sample against a _consensus mean sample_.
+* **[Box-Plots]**(http://en.wikipedia.org/wiki/Boxplot) representing the normalized intensity distribution for each of the samples (arrays).
+* **[MA-Plots]**(http://en.wikipedia.org/wiki/MA_plot) representing the normalized intensity distribution of each sample against a _consensus mean sample_.
 
 
 <br>
@@ -97,6 +97,7 @@ For each of the normalization method you did use (RMA or/and PIER) Babelomics wi
 
 |Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
 | -----------:|
+
 
 
 
