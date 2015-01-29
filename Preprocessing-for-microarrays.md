@@ -135,4 +135,4 @@ The *present-absent call* algorithm uses a [Wilcoxon’s rank test](http://en.wi
 
 Babelomics uses "Affymetrix Power Tools (APT)":http://www.affymetrix.com/partners_programs/programs/developer/tools/powertools.affx for normalizing Affymetrix expression microarrays. Babelomics imports all "Affymetrix expression library files":http://www.affymetrix.com/support/technical/libraryfilesmain.affx so you hsould be able to normalize any Affymetrix standard array. Nevertheless you will not be able to use Babelomics with _custom_ arrays as library files are not available.
 
-See [[affymetrix_expression_normalization_with_apt|here]] for details of the implementation of APT into Babelomics.
+See [here](affymetrix_expression_normalization_with_apt) for details of the implementation of APT into Babelomics.
