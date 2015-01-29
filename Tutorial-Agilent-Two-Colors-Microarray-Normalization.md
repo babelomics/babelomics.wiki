@@ -31,7 +31,9 @@
 
 Using Babelomics you can process single channel [Agilent arrays](http://www.genomics.agilent.com/CollectionOverview.aspx?PageType=Application&SubPageType=ApplicationOverview&PageID=287).
 
-In this section of the form you can select the dataset you want to normalize. You may have uploaded it previously using the **Upload Menu** in Babelomics and *tagged* it with the *Microarray Two channels Agilent* data type. Datasets that are not tagged as _Microarray Two channels Agilent_ data type cannot be normalized using the Agilent Normalization Tool.
+In this section of the form you can select the dataset you want to normalize.  There are two options to upload your data:
+* from this form: **Select your data / File browser / Upload** 
+* previously using the **Upload Menu** in Babelomics and *tagged* it with the *Microarray Two channels Agilent* data type. Datasets that are not tagged as _Microarray Two channels Agilent_ data type cannot be normalized using the Agilent Normalization Tool.
 
 
 #####Online example
