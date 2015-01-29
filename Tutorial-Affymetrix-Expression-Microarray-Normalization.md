@@ -17,7 +17,7 @@
 <br>
 #### OUTPUT 
 - [Input parameters](tutorial-affymetrix-expression-microarray-normalization#input-parameters)
-- [Output files](tutorial-affymetrix-expression-microarray-normalization#output)
+- [Output results](tutorial-affymetrix-expression-microarray-normalization#output-results)
 
 
 
