@@ -61,24 +61,23 @@ Remember that **Network Enrichment tool** performs two different and complementa
 The results page contains the following sections:
 
 * **Job information and input parameters** used. A short description of your analysis. 
-[[images/snow/output/info.png]]
+[[images/networkminer/output/info.png]]
 
 * **Results from test 1:** *Role of list within interactome of reference*. Evaluates the role of the list within the interactome. It evaluates the global degree of connections, centrality and clustering by comparing the distributions of nodes of the list versus the complete distribution of these parameters among the interactome. The topological parameters calculated here account for different biological properties. For example, essential genes tend to code for proteins with high betweenness centrality, connection degree but low clustering coefficient, however, genes coding for protein complexes show high clustering coefficient but lower betweenness centrality.
 `In the example seen in the image, all the parameters (betweenness centrality, connection degree but low clustering coefficient) are significantly greater when comparing your proteins to the rest of the interactomne, which tells you that your proteins display a greater centrality, connectivity and clustering than the rest of proteins. This gives you a clue that the proteins in your list can be part of protein complexes that are centrally located in the whole network of protein-protein interactions, and are likely to carry essential functions.`
-[[images/snow/output/test1.png]]
+[[images/networkminer/output/test.png]]
 
-
-* **Results from test 2:**  *Minimal Connected Network topological evaluation*. Evaluates the list’s cooperative behaviour as a functional module. Network Enrichment calculates the MCN, the minimum network that connects the proteins/genes in the list using or without using an external nodes (a non-listed protein) to connect nodes in the list. The topology of this network is evaluated by comparing distributions of node parameters of this MCN against a set of random MCNs with same size range. The number of components will tell you whether your MCN is within the 95% confidence interval. If it is below, then your MCN is highly relevant. NOTE that for the same input list, the results may differ slightly (but not significantly) due to that the random MCNs that are used in the comparison are computed on-the-fly and will change from one analysis to another.
-`In the example seen in the image, the number of components is 11, whereas the minimum number of components expected by chance (generating MCN with list of random genes, with the same size as your input list) would be 18. 11 is significantly smaller that 18, indicating that your genes tend to interact between them generating connected subnetworks and, therefore, are indicative of being involved in a common biological process.`
-[[images/snow/output/test2.png]]
 
 
 * **Network viewer:** The resulting MCN (from test 2) is presented in a network viewer box. Note that the nodes from your list are rounded and coloured in grey, whereas the external nodes added as intermediate are squares with white color.
-[[images/snow/output/viewer.png]]
+[[images/networkminer/output/viewer.png]]
 By using the network toolbar, you can select nodes or edges and change its visual properties such as the color, size, shape, etc. For a detailed information on how to use the network viewer, you can have a look at the [network viewer toolbar](https://github.com/opencb/cell-maps/wiki/User-Manual#tool-bar) documentation. The network viewer is a module of [CellMaps](http://cellmaps.babelomics.org/), a web platform for visualising biological networks developed in our lab. Then, if you aim to integrate the subnetwork obtained in this analysis with additional data from a more sophisticated and complex study, you can download the subnetwork (result_subnetwork1.sif file), the protein attributes (result_mcn_interactors_list1.txt) and move to [CellMaps](http://cellmaps.babelomics.org/) to continue your analysis. 
 
 * **Interactors information** Finally you will see a table with information regarding your genes/transcripts/proteins in the MCN (test 2). The topological values account for the subnetwork represented in the network viewer (that is, the MCN). In the 'list' column you have the information telling you which protein is from your list or is an external intermediate.
 [[images/snow/output/inter_box.png]]
+
+* **Continue processing** 
+[[images/networkminer/output/continue.png]]
 
 ## How to cite
 
