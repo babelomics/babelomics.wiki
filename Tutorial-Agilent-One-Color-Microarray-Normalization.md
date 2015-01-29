@@ -116,7 +116,7 @@ Generally reported feature characteristics are:
 
 ##### Plots
 
-For each of the normalization method you did use (RMA or/and PIER) Babelomics will provide:
+In this section you will find some plots representing the normalized data. You can use them to asses how good the normalization process performed in your dataset. Generally you may compare different normalization options between them using this plots. Also you may want to compare the plots of the normalized data to those of the raw data and check if noise levels are lowered down after normalization. 
 
 * **[Box-Plots](http://en.wikipedia.org/wiki/Boxplot)** representing the normalized intensity distribution for each of the samples (arrays). In general you want overall distributions across arrays to be very *similar* after normalization.
 * **[MA-Plots](http://en.wikipedia.org/wiki/MA_plot)** representing the normalized intensity distribution of each sample against a _consensus mean sample_. A **[LOESS](http://en.wikipedia.org/wiki/LOESS)** line fitting the trend between M and A values is drawn in red. After normalization you expect *no trend* in the LOESS line, that is, you expect it to be as close as possible tho the horizontal 0 axis. 
@@ -132,7 +132,6 @@ For each of the normalization method you did use (RMA or/and PIER) Babelomics wi
 
 |Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
 | -----------:|
-
 
 
 
