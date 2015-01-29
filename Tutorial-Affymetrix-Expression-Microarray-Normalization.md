@@ -85,8 +85,8 @@ If you did run a normalization (RMA or PIER) Babelomics will also provide some *
 
 For each of the normalization method you did use (RMA or/and PIER) Babelomics will provide:
 
-* **[Box-Plots]**(http://en.wikipedia.org/wiki/Boxplot) representing the normalized intensity distribution for each of the samples (arrays).
-* **[MA-Plots]**(http://en.wikipedia.org/wiki/MA_plot) representing the normalized intensity distribution of each sample against a _consensus mean sample_.
+* **[Box-Plots](http://en.wikipedia.org/wiki/Boxplot)** representing the normalized intensity distribution for each of the samples (arrays).
+* **[MA-Plots](http://en.wikipedia.org/wiki/MA_plot)** representing the normalized intensity distribution of each sample against a _consensus mean sample_.
 
 
 <br>
