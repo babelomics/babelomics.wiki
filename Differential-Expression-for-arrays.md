@@ -8,11 +8,11 @@ Babelomics' set of tools for differential gene expression analysis can be found 
    *Also, it is possible indeed, to analyze differential expression among **more than two conditions**. For instance, if you are *studding three different types of tumor cells*, you can find the genes that have expression patterns more differentiated among them.
 - Another kind of data that you can handle with our tools are those concerned with differential **gene expression related to a continuous variable**. For example, if you treat some cells with different doses of a drug and you also measure their gene expression levels, you can find genes which expression increases or decreases with the level of treatment.
 - Other analysis that can be done is to explore **gene expression related to a survival time**. You can study for example which genes are more directly related to the death of your cells by analyzing the relationships between the expression of the genes and the survival time of the cells.
-- Finally, you can also analyze **time or dosage series**. The module finds genes with a changing pattern along time or increasing dose concentrations, and with different profile evolutions between different series (i.e. treatments, strains, tissues, etc).
+
 
 There are many different statistical approaches to the aforementioned scenarios. Babelomics implements some classical methodologies as well as some of the newer algorithms that are known to have enhanced performance in dealing with gene expression data.
 
-Estimates for statistics and p-values  are used to order genes in terms of their pattern of differential expression. When it is desirable, [[adjustedpvalues|p-values adjusted for multiple testing]] are provided. 
+Estimates for statistics and p-values  are used to order genes in terms of their pattern of differential expression. When it is desirable, [[p-values adjusted for multiple testing]] are provided. 
 
 All your data are supposed to have been **pre-processed and normalized** before analyzing them with the [[differential_expression|differential gene expression]] module in Babelomics. For some microarray platforms you can do this using Babelomics' [[microarray_normalization|normalizing]] and [[Preprocessing|pre-processing]] tools, but for some other you will need to use external software and then introduce the preprocessed data in Babelomics.
 
