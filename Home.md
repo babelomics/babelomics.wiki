@@ -26,7 +26,7 @@ The general pipeline of the **Babelomics** main working areas can be easily visu
 
 * **[Processing](Main areas. Processing)**. You can find in this menu all tools for data preprocessing (transformations, missing value imputation, merging replicates...), microarray and RNA-seq *normalization*. From here you can edit variables for your uploaded data.
 
-* **[Expression](Main areas. Expression)**. Under this section you will find the tools for *gene expression* analysis including *differential gene expression* (RNA-Seq and microarrays data), supervised and unsupervised analysis (*class discovery* and *clustering*).  
+* **[Expression](Main areas. Expression)**. Under this section you will find the tools for *gene expression* analysis as *differential gene expression* (RNA-Seq and microarrays data), supervised and unsupervised analysis (*class discovery* and *clustering*).  
 
 * **[Genomics](Main areas. Genomics)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs.  Also there is an approach in association studies when using sequence data.
 
