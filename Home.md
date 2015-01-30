@@ -28,7 +28,7 @@ The general pipeline of the **Babelomics** main working areas can be easily visu
 
 * **[Expression](Main areas. Expression)**. Under this section you will find the tools for *gene expression* analysis including *differential gene expression* (RNA-Seq and microarrays data), *predictors* and *class discovery*.  
 
-* **[Genomics](Main areas. Genomics)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs.  Also there is an approach to evaluate rare variants in Association Studies.
+* **[Genomics](Main areas. Genomics)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs.  Also there is an approach in association studies when using sequence data.
 
 * **[Cancer](Main areas. Cancer)**.  Two different approaches to exploit the feature that mutations in cancer genes.  
 
@@ -80,4 +80,3 @@ You can browse the most typical questions **[FAQ](wiki/FAQ)**.
 ## Citation
 
 [Medina I, Carbonell J, Pulido L, Madeira S, Goetz S, Conesa A, Tárraga J, Pascual-Montano A, Nogales-Cadenas R, Santoyo J, García F, Marbà M, Montaner D and Dopazo J. **Babelomics: an integrative platform for the analysis of transcriptomics, proteomics and genomic data with advanced functional profiling**. *Nucl. Acids Res. (2010) 38 (suppl 2): W210-W213. doi: 10.1093/nar/gkq388*](http://nar.oxfordjournals.org/content/38/suppl_2/W210.abstract?keytype=ref&ijkey=olqAJ07CghJfUdA)
-
