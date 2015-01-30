@@ -42,7 +42,6 @@ In the **[tutorial](wiki/Tutorial)** you will learn how to use Babelomics. Tutor
 * User interface functionality.
 * Creating an account.
 * WEB forms:  inputs, steps and outputs.
-* Worked examples.
 
 
 
