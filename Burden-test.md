@@ -17,6 +17,8 @@ to the collection formed by the common variants and the collapsed super-variant.
 
 * Li B, Leal SM. Methods for Detecting Associations with Rare Variants for Common Diseases: Application to Analysis of Sequence Data. American Journal of Human Genetics 2008;83(3):311-321. doi:10.1016/j.ajhg.2008.06.024.
 
+* Tang Z-Z, Lin D-Y. MASS: meta-analysis of score statistics for sequencing studies. Bioinformatics 2013;29(14):1803-1805. doi:10.1093/bioinformatics/btt280.
+
 * http://cran.r-project.org/web/packages/AssotesteR/AssotesteR.pdf
 
 
