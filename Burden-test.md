@@ -1,5 +1,7 @@
 Although whole-genome association studies using tagSNPs are a powerful approach for detecting common variants, they are underpowered for detecting associations with rare variants. 
 
+For association testing with rare variants, it is customary to aggregate information across several variant sites within a gene to enrich association signals and to reduce the penalty of multiple testing. The simplest approach is the **burden test**, which creates a burden score for each subject (by taking a weighted linear combination of the mutation counts within a gene or indicating whether there is any mutation within a gene)
+
 
 Some methods used for analysis of common variants are applicable to sequence data but their performance might not be optimal. Collapsing methods, which involves collapsing genotypes across variants and applying a univariate test, are powerful for analyzing rare variants, whereas multivariate analyses are robust against inclusion of noncausal variants. Both methods are superior to analyzing each variant individually with univariate tests.
 
