@@ -1,4 +1,4 @@
-Babelomics presents several approaches to analyze Genomics Data when using arrays or sequences data.  
+Babelomics presents several approaches to analyze Genomics Data when using arrays or sequences data:  
 <br>
 
 ####Association Analysis for SNPs microarrays
