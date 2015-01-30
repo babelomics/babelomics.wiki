@@ -30,7 +30,7 @@ The general pipeline of the **Babelomics** main working areas can be easily visu
 
 * **[Genomics](Main areas. Genomics)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs.  Also there is an approach in association studies when using sequence data.
 
-* **[Cancer](Main areas. Cancer)**.  Two different approaches to exploit the feature that mutations in cancer genes.  
+* **[Cancer](Main areas. Cancer)**.  Two different approaches to analyse cancer genomic sequences.
 
 * **[Functional](Main areas. Functional)**.  Different options for the functional interpretation of the genomic data previously analyzed in the above sections. 
 
