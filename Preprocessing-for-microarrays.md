@@ -269,8 +269,7 @@ Spots within GenePix microarrays may be _flagged_ for spot quality. That is, if 
 
 Hence you can combine this two options to deal with your flagged spots as you consider necessary.
 
-----
 
-Two color normalization methods for GenePix microarrays are those implemented in the [limma](http://www.bioconductor.org/packages/release/bioc/html/limma.html)  package form [Bioconductor](http://www.bioconductor.org). See "Smyth and Speed (2003) ":http://www.sciencedirect.com/science/article/B6WN5-49W60TF-3/2/b7711b3b2989cde762c0b2c66590b8b4 for details of the method implementation.
+Two color normalization methods for GenePix microarrays are those implemented in the [limma](http://www.bioconductor.org/packages/release/bioc/html/limma.html)  package form [Bioconductor](http://www.bioconductor.org). See [Smyth and Speed (2003)](http://www.sciencedirect.com/science/article/B6WN5-49W60TF-3/2/b7711b3b2989cde762c0b2c66590b8b4) for details of the method implementation.
 
 See [MA-plot](http://en.wikipedia.org/wiki/MA_plot) description for a better understanding of M-values and A-values.
