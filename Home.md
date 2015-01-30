@@ -41,8 +41,8 @@ The general pipeline of the **Babelomics** main working areas can be easily visu
 In the **[tutorial](wiki/Tutorial)** you will learn how to use Babelomics. Tutorial covers main functionalities such as:
 * User interface functionality.
 * Creating an account.
-* WEB forms: methods, inputs, outputs.
-* Worked examples and exercises.
+* WEB forms:  inputs, steps and outputs.
+* Worked examples.
 
 
 
