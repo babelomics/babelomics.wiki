@@ -1,3 +1,13 @@
+This tool allows the study of *SNPs* applying microarray technology from GWAS (Genome-Wide Association Studies) and TDTs.
+
+The basic association test is for a disease trait and is based on **comparing allele frequencies between cases and controls** (empirical p-values are available). Also implemented are the Chi-square case/control association test, Fisher's exact test, Linear, Logistic regression and TDT test (only for family-based analysis). As well some modifications are implemented as the SNP filtering on the basis of minor allele frequency.
+
+In general, the idea of population association studies is to identify patterns of polymorphisms that vary systematically between individuals with different disease states and could therefore represent the effects of risk-enhancing or protective alleles.
+
+The statistical determination of how associated the genotype and phenotype are, it can be analysed with different tests that we propose in this section, where the use of one test or other principally depends on the type of incoming data. 
+
+
+
 There are several implemented tests for Association Analysis:
 
  
