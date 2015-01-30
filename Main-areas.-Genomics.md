@@ -6,7 +6,7 @@ This tool allows the study of *SNPs* applying *microarray* technology through  d
 
 * **[More information](Association Analysis doc)**
 
-
+<br>
 ####Association Analysis for sequence data
 This module is addressed to detect rare variants in *sequencing data* (VCF files), combining collapsing and multivariate methods (*Burden test*).
 
