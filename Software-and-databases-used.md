@@ -2,10 +2,10 @@
 Babelomics 5.0 has been mainly written in Java, but for some of the functionalities we have used [_R 3.1.2_](http://cran.r-project.org/) and [_Bioconductor 3.0_](http://www.bioconductor.org/), and also some external Java libraries.
 
 * For *Affymetrix Microarray normalization* [APT 1.12](http://www.affymetrix.com/partners_programs/programs/developer/tools/powertools.affx) and [Affy 1.44.0](http://www.bioconductor.org/packages/release/bioc/html/affy.html) packages are used. For the rest of *microarrays data normalization* we have used some homemade scripts build using [Limma](http://www.bioconductor.org/packages/release/bioc/html/limma.html) 3.22.4 and [Biobase 2.26.0](http://bioconductor.org/packages/2.5/bioc/html/Biobase.html)* , [Limma](http://www.bioconductor.org/packages/release/bioc/html/limma.html) 3.22.4 and [Apache Commons Math 2.1](http://commons.apache.org/math/) are used for *differential expression and correlation analysis*.
-* [Weka 3.7](http://www.cs.waikato.ac.nz/ml/weka/) library has been used for some *predictors and clustering analysis*.
+  [Weka 3.7](http://www.cs.waikato.ac.nz/ml/weka/) library has been used for some *predictors and clustering analysis*.
 * In Genomics Data, we have used  for  *Association Analysis**: 
-    *microarrays data:  [Plink](http://pngu.mgh.harvard.edu/~purcell/plink/) v1.07 
-    *sequence data: [AssotesteR 0.1-10](http://cran.r-project.org/web/packages/AssotesteR/AssotesteR.pdf) 
+    * microarrays data:  [Plink](http://pngu.mgh.harvard.edu/~purcell/plink/) v1.07 
+    * sequence data: [AssotesteR 0.1-10](http://cran.r-project.org/web/packages/AssotesteR/AssotesteR.pdf) 
 
 
 
