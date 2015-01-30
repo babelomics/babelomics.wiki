@@ -47,6 +47,15 @@ When performing an experiment with different conditions, scientists are expectin
 * **[More information](Differential Expression for arrays)**
 
 #### References
+* Bolstad, B, Irizarry, R, Astrand, M, & Speed, T. (2003). A comparison of normalization methods for high density oligonucleotide array data based on variance and bias. Bioinformatics, 19(2), 185-193. doi: 10.1093/bioinformatics/19.2.185.
+
+* Benjamini, Y, & Hochberg, Y. (1995). Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. Journal of the Royal Statistical Society. Series B (Methodological), 57(1), 289-300. doi: 10.2307/2346101.
+
+* Benjamini, Y, & Yekutieli, D. (2001). The control of the false  discovery rate in multiple testing under dependency. The Annals of Statistics. Volume 29, Number 4, 1165-1188.
+
+* Smyth GK. (2004). Linear Models and Empirical Bayes Methods for Assessing Differential Expression in Microarray Experiments. Statistical Applications in Genetics and Molecular Biology, 3(1). doi: 10.2202/1544-6115.1027.
+
+* http://www.bioconductor.org/
 
 
 
