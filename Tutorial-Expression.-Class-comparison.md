@@ -94,12 +94,18 @@ In this section you will find a reminder of the parameters or settings you have 
 
 * When studying **differential expression** under two or more conditions arrays are sorted by class. The first class on the left will be the one that appears first in the specified value of class variable. The second class on the left will be the second one to appear in the selected values of class variable.
 
+* **Network viewer**. *Cell Maps* visualization of the protein network of significant results. You can choose the number of significant UP- or DOWN-regulated genes to show in the *Select number of nodes in the top (resp. bottom) list of the differential expression result* box. Colored nodes represent the significant results, whereas not colored ones represent nodes connected to them directly. You can choose different options to visualize in the tool bar of the embedded application. For further information about how to use Cell Maps, visit the [Cell Maps User Manual](https://github.com/opencb/cell-maps/wiki/User-Manual).
+
 #### Continue processing
 You can redirect the output data to other Babelomics tools to continue with your specific analysis pipeline. Concretely, you can
  * Redirect files to the *Single enrichment* analysis. For more information about the Single enrichment tool please visit [Single Enrichment Tool](main-areas.-functional#single-enrichment). For specific information about how to use the tool, see the [[Single Enrichment]] page of the tutorial. You can redirect the file of the most UP-regulated genetic features vs. the whole genome, the file of the most DOWN-regulated genetic features vs. the whole genome and the files of the most UP-regulated and DOWN-regulated genetic features.
+
  * Redirect the file with the statistics to the *Gene set enrichment* tool. For further information on the Gene set enrichment tool, see [Gene Set Enrichment Tool](main-areas.-functional#gene-set-enrichment). For specific information about how to use the tool, see the [[Gene Set Enrichment]] page of the tutorial.
+
  * Redirect files to the *Network enrichment* analysis. For more information about the Network enrichment tool please visit [Network Enrichment](main-areas.-functional#network-enrichment). For specific information about how to use the tool, see the [[Network Enrichment (SNOW)]] page of the tutorial. You can redirect the file of the most UP-regulated genetic features vs. the whole genome, the file of the most DOWN-regulated genetic features vs. the whole genome and the files of the most UP-regulated and DOWN-regulated genetic features.
+
  * Redirect the file with the statistics to the *Gene set network enrichment* tool. For further information on the Gene set network enrichment tool, see [Gene Set Network Enrichment](main-areas.-functional#gene-set-network-enrichment). For specific information about how to use the tool, see the [[Functional Gene Set Network Enrichment]] page of the tutorial.
+
  * Redirect the truncated data matrix of the significant genetic features to the *Clustering* tool. For further information on the Clustering tool, see [[Clustering]]. For specific information about how to use the tool, see the [Clustering](Tutorial Clustering) page of the tutorial.
 
 
