@@ -55,7 +55,7 @@ Select test that you want to perform:
 
 See **[Differential Expression]((Differential Expression for arrays))** section for detailed information about methods.
 
-See **[Correlation](Differential Expression for arrays)** section for detailed information about methods.
+See **[Correlation](Differential Expression for arrays#correlation)** section for detailed information about methods.
 
 #####Choose multiple-test correction
 * Several methods are implemented to adjust p.values for multiple statistical tests. This is a significance adjustment when many genes are tested in the same.
