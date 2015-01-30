@@ -108,7 +108,6 @@ You can redirect the output data to other Babelomics tools to continue with your
 
  * Redirect the truncated data matrix of the significant genetic features to the *Clustering* tool. For further information on the Clustering tool, see [[Clustering]]. For specific information about how to use the tool, see the [Clustering](Tutorial Clustering) page of the tutorial.
 
-
 <br>
 
 ***
