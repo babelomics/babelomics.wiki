@@ -16,7 +16,7 @@ There are many different statistical approaches to the aforementioned scenarios.
 
 Estimates for statistics and p-values  are used to order genes in terms of their pattern of differential expression. When it is desirable, [[p-values adjusted for multiple testing]] are provided. 
 
-All your data are supposed to have been **pre-processed and normalized** before analyzing them with the [[differential_expression|differential gene expression]] module in Babelomics. For some microarray platforms you can do this using Babelomics' normalizing and pre-processing tools, but for some other you will need to use external software and then introduce the preprocessed data in Babelomics.
+All your data are supposed to have been **pre-processed and normalized** before analyzing them with the differential gene expression module in Babelomics. For some microarray platforms you can do this using Babelomics' normalizing and pre-processing tools, but for some other you will need to use external software and then introduce the preprocessed data in Babelomics.
 
 In general, missing_data are not allowed in your data. See the Babelomics' Preprocessing tool to deal with missing data and other data handling options.
 
