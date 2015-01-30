@@ -166,7 +166,7 @@ Press launch button and wait until the results is finished. A normal job may las
 #### Train
 #####Summary
 - **Selection of best 5 classifiers by algorithm**. This table shows a table where comparing different classifiers using several indicators: [accuracy](http://en.wikipedia.org/wiki/Accuracy_and_precision), [MCC](http://en.wikipedia.org/wiki/Matthews_correlation_coefficient),  [AUC](http://en.wikipedia.org/wiki/Receiver_operating_characteristic) and [RMSE](http://en.wikipedia.org/wiki/Root-mean-square_deviation). 
-- **Percentages of correct classification per sample and classifier**
+- **Percentages of correct classification per sample and classifier**.
 
 
 #####Results
@@ -186,7 +186,7 @@ Class prediction for 5 best classifiers  by selected algorithms.
 ### Worked example  
 
 
-In this example we are going to analyse a dataset from *Golub et al. (1999)*. In that paper they were studying two different types of leukaemia (acute myeloid leukemia (AML) and acute lymphoblastic leukemia (ALL) in order to detect differences between them. This dataset have 3051 genes and 38 arrays, 27 of them labeled as ALL and 11 of them as AML.
+In this example we are going to analyse a dataset from *Golub et al. (1999)*. In that paper they were studying two different types of leukemia (acute myeloid leukemia (AML) and acute lymphoblastic leukemia (ALL) in order to detect differences between them. This dataset have 3051 genes and 38 arrays, 27 of them labeled as ALL and 11 of them as AML.
 
 Using *Class prediction** we are going to build a predictor to try to distinguish between both classes. In the train file we can see 30 arrays, 22 ALL and 9 AML. The rest, 6 ALL and 2 AML, are in the test file for predicting.
 
