@@ -1,5 +1,5 @@
 Babelomics presents several approaches to analyze Genomics Data when using arrays or sequences data.  
-
+<br>
 
 ####Association Analysis for SNPs microarrays
 This tool allows the study of *SNPs* applying *microarray* technology through  different approaches for *Association Analysis*.  
