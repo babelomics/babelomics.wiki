@@ -14,10 +14,10 @@ In what concerns normalization:
 In general Babelomics has to discover the type of chip the user is sending and to be able to classify it as *3'* or *WT*. To do this we need to create a list of all array names that Babelomics accepts together with their classification.
 
 
-See all "Affymetrix expression arrays":http://www.affymetrix.com/support/technical/byproduct.affx?cat=exparrays and their classification into  *3'* or *WT*.
+See all [Affymetrix expression arrays](http://www.affymetrix.com/support/technical/byproduct.affx?cat=exparrays) and their classification into  *3'* or *WT*.
 
 
-Several *Library Files* are needed to normalize each kind of chip using APT. This is the complete list of "Library Files provided by Affymetrix":http://www.affymetrix.com/support/technical/libraryfilesmain.affx. Babelomics should export all of them.
+Several *Library Files* are needed to normalize each kind of chip using APT. This is the complete list of [Library Files provided by Affymetrix](http://www.affymetrix.com/support/technical/libraryfilesmain.affx). Babelomics should export all of them.
 
 
 In general Babelomics will will need...
@@ -25,7 +25,7 @@ In general Babelomics will will need...
 * for normalizing *WT* arrays: several files with the extensions *.clf .pgf .bgp .qcc*. In addition, if the normalization is to be done at a *gene* level, Babelomics will need also a file with the extension *.mps*
 
 Finding this files in the Affymetrix Page may be a bit confusing. Here is a tip:
-* For *Whole-Transcript GENE* arrays: all this files (including *.mps*) can be found in the "Affymetrix web":http://www.affymetrix.com/support/technical/libraryfilesmain.affx, in the compressed files displayed with the tag *Array, Analysis* (the file name is tagged as _analysis-lib-files_).
+* For *Whole-Transcript GENE* arrays: all this files (including *.mps*) can be found in the [Affymetrix web](http://www.affymetrix.com/support/technical/libraryfilesmain.affx), in the compressed files displayed with the tag *Array, Analysis* (the file name is tagged as _analysis-lib-files_).
 * For *Whole-Transcript EXON* arrays also most of the necessary files come in the same *Array Analysis* zipped file. Only the *.mps* files are in a separated compressed file tagged as *Meta Probeset* for instance _Human Exon 1.0 ST Array Probeset, and Meta Probeset Files, core, full, extended and comprehensive hg18_. *Notice* that There are *3 .mps* files here; Babelomics should use the one called *corre.mps*. There are also *2 .bgp* files; Babelomics should use the one called *.antigenomic.bgp*.
 
 
@@ -36,7 +36,7 @@ The Pipeline will be:
   - From the text formatted files extract the *array-type* and check that all arrays in a data set are from the same type. 
   - Check that the type of chip is among those that Babelomics can deal with.
   - Classify the chip as *3'* o *WT* in order to set the kind of analysis that can be done (in the future Babelomics will offer the possibility of normalizing *WT* arrays at exon level)
-  - Extract the *array-dimension* from the text formatted files and check that the array information is complete; ie. the number of lines in the array is the expected one. NO ES TAN FACIL PORQUE EL FICHERO CEL TIENE UNA ESPECIE DE FOOTER. PODRIAMOS HACER ESTO TAMBIEN CON BIOCONDUCTOR.
+  - Extract the *array-dimension* from the text formatted files and check that the array information is complete; ie. the number of lines in the array is the expected one. 
 - Generate a matrix of *raw data* to be used afterwards (is given at a *probe level*)
 - Normalize the data (including *present-absent* calls if required). The user will be able to choose the options:
 ** *RMA*: <pre> -a rma </pre> or, when the dataset is big <pre> -a rma-sketch </pre>
@@ -50,7 +50,7 @@ The Pipeline will be:
 *** IF p-value > 0.065 THEN call is *A*
 
 
-See "APT complete documentation":http://www.affymetrix.com/support/developer/powertools/changelog/index.html for more details.
+See [APT complete documentation](http://www.affymetrix.com/support/developer/powertools/changelog/index.html) for more details.
 
 The following sections explain how to carry on each of this *three* steps using APT. 
 
