@@ -1,4 +1,4 @@
-Although whole-genome association studies using tagSNPs are a powerful approach for detecting common variants, they are underpowered for detecting associations with rare variants. 
+Although whole-genome association studies using SNPs are a powerful approach for detecting common variants, they are underpowered for detecting associations with rare variants. 
 
 
 Some methods used for analysis of common variants are applicable to sequence data but their performance might not be optimal. Collapsing methods, which involves collapsing genotypes across variants and applying a univariate test, are powerful for analyzing rare variants, whereas multivariate analyses are robust against inclusion of noncausal variants. Both methods are superior to analyzing each variant individually with univariate tests.
