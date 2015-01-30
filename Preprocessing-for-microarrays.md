@@ -254,7 +254,7 @@ In two color arrays the scaling step is done over the M-values.
 Available methods are:
 
 * *quantiles*: quantile scale transformation proposed by [Bolstad et al. (2003)](http://bioinformatics.oxfordjournals.org/cgi/content/abstract/19/2/185) Babelomics uses its implementation in the [affy](http://www.bioconductor.org/packages/release/bioc/html/affy.html) package form [Bioconductor](http://www.bioconductor.org).
-* *scale*: transforms array measurements to have the same median-abolute-deviation ("MAD":http://en.wikipedia.org/wiki/Median_absolute_deviation) as proposed in [Yang et al. (2002)](http://nar.oxfordjournals.org/cgi/content/full/30/4/e15). Babelomics uses its implementation as in the [limma](http://www.bioconductor.org/packages/release/bioc/html/limma.html)  package from [Bioconductor](http://www.bioconductor.org).
+* *scale*: transforms array measurements to have the same median-abolute-deviation ([MAD](http://en.wikipedia.org/wiki/Median_absolute_deviation)) as proposed in [Yang et al. (2002)](http://nar.oxfordjournals.org/cgi/content/full/30/4/e15). Babelomics uses its implementation as in the [limma](http://www.bioconductor.org/packages/release/bioc/html/limma.html)  package from [Bioconductor](http://www.bioconductor.org).
 * *vsn*: variance stabilization and calibration for microarray data. [Huber et al. (2003)](http://www.bepress.com/sagmb/vol2/iss1/art3/). Babelomics uses its implementation as in the [vsn](http://www.bioconductor.org/packages/release/bioc/html/vsn.html) package form [Bioconductor](http://www.bioconductor.org).
 * *none*: no scaling is applied.
 
