@@ -32,10 +32,10 @@ Hence, first think we will require from a normalization software is that it is a
 Babelomics can read **5** file formats from **3** different _platforms_ (or, more appropriately, from 3 different scanners):
 
   * Affymetrix raw data files: .CEL files. (Affymetrix are always **one color** arrays).
-  * Agilent **one color** raw data files: one channel agilent_txt_files|Agilent .TXT files.
-  * Agilent **two color** raw data files: two channel agilent_txt_files|Agilent .TXT files.
+  * Agilent **one color** raw data files: one channel gilent .TXT files.
+  * Agilent **two color** raw data files: two channels Agilent .TXT files.
   * GenePix **one color** raw data files: one channel GPR files.
-  * GenePix **two color** raw data files: two channel GPR files.
+  * GenePix **two color** raw data files: two channels GPR files.
 
 In Babelomics (as in general microarray contexts) we consider such files to be the raw data of the microarray experiment; the starting point of the data analysis process. However, this does not mean you have to normalize your data using Babelomics. If you have already pre-processed data you can input the normalized values into Babelomics to perform further steps in your analysis.
 
@@ -52,21 +52,21 @@ This steps are described below in a particular order which is useful to understa
 
 The aim of this step is to correct for what is usually known as the _background effect_. That is, any source of technical variation reflected in an **spatial** pattern of the intensity measurements.
 
-array_features|Probes or features are usually randomly scattered in the surface of the microarray. Therefore, there is no biological reason to expect such _spatial_ effect or trend in the intensity measurements; it may be caused then, by irregularities in the glass surface, differences in the hybridization efficiency, array washing problems or scanner effects.
+Probes or features are usually randomly scattered in the surface of the microarray. Therefore, there is no biological reason to expect such _spatial_ effect or trend in the intensity measurements; it may be caused then, by irregularities in the glass surface, differences in the hybridization efficiency, array washing problems or scanner effects.
 
 In **two color** microarrays the _background effect_ may affect differently to each of the intensity channels. Hence, the background correction has to deal separately with each of the colors. Similarly, the _background effect_ will differ between arrays in the experiment, therefore, each array needs its own correction. Nevertheless, this does not mean that the algorithms used in the background correction are going to deal with the arrays one at a time. Some background correction methodologies, like RMA use information form all the arrays in the experiment in order to correct each of them. Hence the final corrected values for one array will change if it is normalized within a different dataset.
 
-Some array platforms like Agilent or other spotted arrays scanned using GenePix, provide a local background estimate for each of the array_features|features. In the background correction step, such information is used by the normalization algorithms to do a first correction of the foreground measurements. This first correction affects to each array_features|feature (within each color) independently of the other ones.
+Some array platforms like Agilent or other spotted arrays scanned using GenePix, provide a local background estimate for each of the features. In the background correction step, such information is used by the normalization algorithms to do a first correction of the foreground measurements. This first correction affects to each feature (within each color) independently of the other ones.
 
-Affymetrix arrays design do not have a background estimate for each probe but instead a mismatch probe (MM) or set of probes to correct for cross-hybridization or cross-hybridization|non-specific binding. Background correction algorithms may take advantage of such features in their action to do background correction.
+Affymetrix arrays design do not have a background estimate for each probe but instead a mismatch probe (MM) or set of probes to correct for cross-hybridization or non-specific binding. Background correction algorithms may take advantage of such features in their action to do background correction.
 
 ###  Within Array Correction 
 
 In **two color** microarray technologies, two biological samples, each of them labeled with a different _dye_, are hybridized into the same chip. Ideally, the ratios of the two intensities are representative of the ratio concentration of the genes in both samples. 
 
-But differences in the processing of the two samples, in the eficiency of the _dying_ or in the scanner reading the _red_ or the _green_ channel may end up distorting such ratios. A dye_bias|dye bias.
+But differences in the processing of the two samples, in the eficiency of the _dying_ or in the scanner reading the _red_ or the _green_ channel may end up distorting such ratios. A dye bias.
 
-dye_bias|Dye bias correction deals with non biological differences in the two channel intensities of each array. It is the firs aim of the _within array correction_ but there is also a second purpose of _summarization_ in this step. The two color signals of each gene or feature in the array are merged into a unique measurement. This is achieved by computing the **log ratio** of the two intensity measurements. This log ratio value is generally called **M-value**.
+Dye bias correction deals with non biological differences in the two channel intensities of each array. It is the firs aim of the _within array correction_ but there is also a second purpose of _summarization_ in this step. The two color signals of each gene or feature in the array are merged into a unique measurement. This is achieved by computing the **log ratio** of the two intensity measurements. This log ratio value is generally called **M-value**.
 
 After **log ratio** transformation the **M-values** should have a distribution **centered around zero**. This is used by some normalization algorithms like the _loess_ normalization to be able to fit the trend of the noise and to correct for it. This transformation relies up on the general assumption that a similar amount of genes will have increased or decreased expression levels in on channel related to the other.
 
@@ -78,7 +78,7 @@ In this step measurements from all microarray are rescaled into a unique final d
 
 Generally a _consensus_ distribution is defined from the dataset and then, data from each array is transformed into that distribution. This is the basis, for instance of the **quantile** distribution.
 
-If wee succeed to remove dye_bias|die bias in two color arrays, then, all array median values should be centered in zero. Then the only thing that the Between Array Scaling will do is to standardize their variabilities.
+If wee succeed to remove dye bias in two color arrays, then, all array median values should be centered in zero. Then the only thing that the Between Array Scaling will do is to standardize their variabilities.
 
 
 ### Summarization 
@@ -97,17 +97,17 @@ A good example to show that the steps above mentioned are not always performed i
 
 Babelomics stores normalized intensity measurements from **all** arrays into a **unique** normalized data matrix. In this matrix **genes** are arranged by **rows** and **arrays** (or experiments) are ordered in **columns**.
 
-This matrix can be downloaded in a Babelomics_expression_data| tab delimited text file or redirected to some other Babelomics' modules for further analysis.
+This matrix can be downloaded in a tab delimited text file or redirected to some other Babelomics' modules for further analysis.
 
 In order to asses how well the normalization has perform in your data some plots are also provided with the normalized data. This plots are devised to represent array data distribution and can be used to compare datasets normalized using different methodologies. They can also be used to compare normalized data with raw data and see how much the normalization reduced the noise.
 
 General plots provided after normalization will be:
 
-  * Box-plots of the normalized data are displayed to help you assessing performance of the normalization method used. Each box-plots|Box-plot represents the distribution of intensity measurements of one array. You would expect all of them to show the same shape. If you are normalizing two color arrays you will also expect all of the boxes to be centered in zero.
+  * Box-plots of the normalized data are displayed to help you assessing performance of the normalization method used. Each Box-plot represents the distribution of intensity measurements of one array. You would expect all of them to show the same shape. If you are normalizing two color arrays you will also expect all of the boxes to be centered in zero.
 
-  * maplot|MA plots representing the normalized intensity distribution of each sample against a consensus mean sample. A LOESS line fitting the trend between M and A values is drawn in red. After normalization you expect no trend in the LOESS line, that is, you expect it to be as close as possible tho the horizontal 0 axis.
+  * MA plots representing the normalized intensity distribution of each sample against a consensus mean sample. A LOESS line fitting the trend between M and A values is drawn in red. After normalization you expect no trend in the LOESS line, that is, you expect it to be as close as possible tho the horizontal 0 axis.
 
-  * image_plots|Pseudo Image Plots: represent the normalized intensity of each spot within the array coordinates, creating a pseudo photo of the normalized array. High intensities are represented in red colors, low intensities are represented in blue colors. Ideally you will see an evenly colored image, meaning that, after normalization, there is no spatial effect in the array measurements. M-values ie. log ratios of the two channel intensities are represented in this plots.
+  * Pseudo Image Plots: represent the normalized intensity of each spot within the array coordinates, creating a pseudo photo of the normalized array. High intensities are represented in red colors, low intensities are represented in blue colors. Ideally you will see an evenly colored image, meaning that, after normalization, there is no spatial effect in the array measurements. M-values ie. log ratios of the two channel intensities are represented in this plots.
 
 ---
 
