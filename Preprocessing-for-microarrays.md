@@ -213,6 +213,69 @@ Hence you can combine this two options to deal with your flagged spots as you co
 ---
 ## Agilent Two Colors Arrays Normalization Methods
 
+
+Using Babelomics you can *normalize* two colors [Agilent arrays](http://www.genomics.agilent.com/CollectionOverview.aspx?PageType=Application&SubPageType=ApplicationOverview&PageID=287).
+
+Agilent array designs usually include several _control spots_. See [Agilent Feature Extraction Software Reference Guide](http://www.genomics.agilent.com/files/Manual/G4460-90026_FE_Reference.pdf) for details. Babelomics _tries_ to remove those *control spots* from the data before normalization computation.
+
+
+### Background Correction Methods
+
+* *normexp*: a convolution of normal and exponential distributions is fitted to the foreground intensities using the background intensities as a covariate. Similar to *rma* but uses maximum likelihood estimation to fit the model. Babelomics uses its implementation in the [limma](http://www.bioconductor.org/packages/release/bioc/html/limma.html) package from [Bioconductor](http://www.bioconductor.org).
+* *rma*: Robust Multi-Array Average (RMA) normalization proposed by [Irizarry et al. (2003)](http://biostatistics.oxfordjournals.org/cgi/content/abstract/4/2/249).  Babelomics uses its implementation in the [affy](http://www.bioconductor.org/packages/release/bioc/html/affy.html) package from [Bioconductor](http://www.bioconductor.org).
+* *half*: like subtract but any intensity which is less than 0.5 after background subtraction is reset to be equal to 0.5.
+* *subtract*: subtracts the background intensities from the foreground intensities.
+* *minimum*: like subtract but any intensity which is zero or negative after background subtraction is set equal to half the minimum of the positive corrected intensities for that array.
+* *movingmin*: like subtract but the background estimates are replaced with the minimums of the backgrounds of the spot and its eight neighbors, i.e., the background is replaced by a moving minimum of 3x3 grids of spots.
+* *edwards*: a log-linear interpolation method is used to adjust lower intensities. Edwards (2003).
+* *none*: no background correction is applied. Just foreground intensities used. Background intensities are treated as zero.
+
+
+### Within array normalization Methods
+
+There are two objectives in this step of the normalization process for two color microarrays. The first one is to do a *dye-bias* correction: rectify artifacts produced by differences in the measurements of the two signal channels. The second one is to *summarize* the two color signals into a unique measurement for each gene or feature. This second objective is achieved by computing, for each feature in the array, the log ratio of the two intensity measurements. This log ratio value is generally called *M-value*. M-values in  In Babelomics are computed doing the logarithm in *base2* of the *red* signal over the *green* one.  
+
+*Dye-bias* correction *methods* available are:
+
+* *loess*: loess normalization is applied globally to all spots in the array. [Yang et al. (2002) ](http://nar.oxfordjournals.org/cgi/content/full/30/4/e15). Babelomics uses its implementation in the [limma](http://www.bioconductor.org/packages/release/bioc/html/limma.html)  package form [Bioconductor](http://www.bioconductor.org).
+* *median*: subtracts the weighted median from the log-ratios (M-values) for each array.
+* *none*: log-ratios (M-values) are computed without any other correction.
+
+
+### Between Array Scaling Methods
+
+In two color arrays the scaling step is done over the M-values.
+
+Available methods are:
+
+* *quantiles*: quantile scale transformation proposed by [Bolstad et al. (2003)](http://bioinformatics.oxfordjournals.org/cgi/content/abstract/19/2/185) Babelomics uses its implementation in the [affy](http://www.bioconductor.org/packages/release/bioc/html/affy.html) package form [Bioconductor](http://www.bioconductor.org).
+* *scale*: transforms array measurements to have the same median-abolute-deviation ([MAD](http://en.wikipedia.org/wiki/Median_absolute_deviation)) as proposed in [Yang et al. (2002)](http://nar.oxfordjournals.org/cgi/content/full/30/4/e15). Babelomics uses its implementation as in the [limma](http://www.bioconductor.org/packages/release/bioc/html/limma.html)  package from [Bioconductor](http://www.bioconductor.org).
+* *vsn*: variance stabilization and calibration for microarray data. [Huber et al. (2003)](http://www.bepress.com/sagmb/vol2/iss1/art3/). Babelomics uses its implementation as in the [vsn](http://www.bioconductor.org/packages/release/bioc/html/vsn.html) package form [Bioconductor](http://www.bioconductor.org).
+* *none*: no scaling is applied.
+
+
+
+### Flagged spots
+
+Spots within Agilent microarrays may be _flagged_ for spot quality. That is, if a spot is considered to have bad quality because of its shape, size or any other parameter set by the scanner software, it is flagged as a bad spot. You can decide to use or not this flagged spot in your normalization steps:
+
+* Flags not fitted: if you tick this box, flagged spots will not be used in the fitting algorithms of the normalization process 
+* Flags as missing: if you tick this box, flagged spots will be returned as missing data.
+
+Hence you can combine this two options to deal with your flagged spots as you consider necessary.
+
+
+Two color normalization methods for Agilent microarrays are those implemented in the [limma](http://www.bioconductor.org/packages/release/bioc/html/limma.html)  package form [Bioconductor](http://www.bioconductor.org). See [Smyth and Speed (2003)](http://www.sciencedirect.com/science/article/B6WN5-49W60TF-3/2/b7711b3b2989cde762c0b2c66590b8b4) for details of the method implementation.
+
+See [MA-plot](http://en.wikipedia.org/wiki/MA_plot) description for a better understanding of M-values and A-values.
+
+
+
+
+
+
+
+
 ---
 ## Genepix Two Colors Arrays Normalization Methods
 
