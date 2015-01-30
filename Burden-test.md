@@ -3,7 +3,7 @@ Although whole-genome association studies using tagSNPs are a powerful approach 
 
 Some methods used for analysis of common variants are applicable to sequence data but their performance might not be optimal. In this study, it is shown that the collapsing method, which involves collapsing genotypes across variants and applying a univariate test, is powerful for analyzing rare variants, whereas multivariate analysis is robust against inclusion of noncausal variants. Both methods are superior to analyzing each variant individually with univariate tests.
 
-In order to unify the advantages of both collapsing and multiple-marker tests, we have implemented in Babelomics a **Combined Multivariate and Collapsing (CMC)** method using [AssotesteR R packagehttp](//cran.r-project.org/web/packages/AssotesteR/AssotesteR.pdf). 
+In order to unify the advantages of both collapsing and multiple-marker tests, we have implemented in Babelomics a **Combined Multivariate and Collapsing (CMC)** method using [AssotesteR  package](//cran.r-project.org/web/packages/AssotesteR/AssotesteR.pdf). 
 
 The **CMC** method is a pooling approach proposed by Li and Leal (2008) that uses allele frequencies
 to determine the partition of the variants into groups. After the rare variants are selected, they are
