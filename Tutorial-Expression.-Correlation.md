@@ -49,7 +49,7 @@ Select the test you want to perform:
 * *Regression*
 
 
-See **[Correlation](Differential Expression for arrays#2.-correlation)** section for detailed information about methods.
+See **[Correlation](Differential Expression for arrays# 2.-correlation)** section for detailed information about methods.
 
 #####Choose multiple-test correction
 * Several methods are implemented to adjust p.values for multiple statistical tests. This is a significance adjustment when many genes are tested in the same.
