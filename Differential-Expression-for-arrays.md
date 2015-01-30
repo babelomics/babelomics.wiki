@@ -47,7 +47,7 @@ According to each test, genes are ranked from more expressed in one class (the f
 
 **t-test**
 This option performs, for each gene, a t-test for the difference in mean expression between the two groups of arrays. T-statistics and p-values are reported.
-In the output file as well as in the image, genes are ranked according to the t-statistic. Genes in the top of the results list are those more expressed in your first class. Genes in the bottom part of the list are those more expressed in the second class.  [More information](http:*en.wikipedia.org/wiki/Student%27s_t-test)
+In the output file as well as in the image, genes are ranked according to the t-statistic. Genes in the top of the results list are those more expressed in your first class. Genes in the bottom part of the list are those more expressed in the second class.  [More information](http://en.wikipedia.org/wiki/Student%27s_t-test)
 
 **limma**
 Interpretation of limma results is like t-test results.
@@ -63,7 +63,7 @@ In another case, you can calculate fold-change as log2 of ratio between means of
 
 
 
-#### 1.3. Multi-classes 
+#### 1.3. More than two classes 
 
 The purpose of this set of tests is to study differential expression among more than two groups or classes of arrays. The methods implemented here allow you finding genes differentially expressed between more than two classes.  If you want to analyze just two classes go to the two class set of tests.
 
@@ -71,7 +71,7 @@ While the mathematical treatment of this kind of data is similar to that of two 
 
 **ANOVA**
 For each gene, this option performs a classical analysis of variance to test for mean differences between the array groups defined by the class labels.
-In the output file as well as in the image, genes are ranked by their estimated p-values, from more differentiated between groups to more similar among them.  [More information](http:*en.wikipedia.org/wiki/Analysis_of_variance).
+In the output file as well as in the image, genes are ranked by their estimated p-values, from more differentiated between groups to more similar among them.  [More information](http://en.wikipedia.org/wiki/Analysis_of_variance).
 
 **limma**
 Interpretation of limma results is like anova results.
@@ -84,23 +84,23 @@ The purpose of this section is to study gene expression related to some continuo
 In the output file as well as in the image, genes are arranged first according to the sign of the correlation coefficient (or the slope in the case of regression analysis) and second by p-values. Genes in the top of the results list are those with stronger positive linear dependence of the explanatory variable. Genes in the bottom part of the list are those with negative linear dependence of the explanatory variable.
 
 **Pearson's test**.
-Pearson's correlation coefficient is computed between the intensities measured for each gene and the values of the independent variable. P-values to test for the null hypothesis that the correlation is zero are provided. [More information] (http:*en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient).
+Pearson's correlation coefficient is computed between the intensities measured for each gene and the values of the independent variable. P-values to test for the null hypothesis that the correlation is zero are provided. [More information] (http://en.wikipedia.org/wiki/Pearson_product-moment_correlation_coefficient).
 
 
 **Spearman's test**.
 Calculation of the Spearman rank order correlation coefficient is performed. P-values to test for the null hypothesis that the correlation is zero are provided.
-[More information] (http:*en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient).
+[More information] (http://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient).
 
 
 **Regression**.
-A regression analysis is performed for each gene; measured intensities being regressed on the independent variable. Estimates for the intercept and slope are provided together with the statistic and p-value to test for the null hypothesis that the slope is zero.  [More information] (http:*en.wikipedia.org/wiki/Linear_regression).
+A regression analysis is performed for each gene; measured intensities being regressed on the independent variable. Estimates for the intercept and slope are provided together with the statistic and p-value to test for the null hypothesis that the slope is zero.  [More information] (http://en.wikipedia.org/wiki/Linear_regression).
 
 
 
 ### 3. Survival Analysis 
 
 The purpose of this tool is studying gene expression as explanatory variable for survival times associated to each array. A **Cox proportional hazards regression model** is fitted for each gene. We report estimates of the regression coefficient modeling the hazard function (in the log scale). We also provide p-values to test for the null hypothesis that the coefficient is zero. 
-[More information] (http:*en.wikipedia.org/wiki/Survival_analysis).
+[More information] (http://en.wikipedia.org/wiki/Survival_analysis).
 
 In the results file an in the image, genes are ranked first according to the sign of the coefficient and second by p-values. Genes on the top of this arrangement are those for which high expression is associated to higher values of the hazard function (shorter survival times). In the bottom of the arrangement are allocated the genes for which high expression is associated to lower values of the hazard function (longer survival times).
 
