@@ -22,7 +22,9 @@ This tool builds prediction rules and allows using them for further sample class
 * **[More information](Class prediction)**
 
 #### References
-
+  * Tibshirani, R., Hastie, T., Narasimhan, B., and Chu, G., (2002). Diagnosis of multiple cancer types by shrunken centroids of gene expression. Proc Natl Acad Sci USA, 99:6567-6572.
+  * Vapnik, V (1999) Statistical learning theory. John Wiley and Sons. New York.
+  * Wessels LF, Reinders MJ, Hart AA, Veenman CJ, Dai H, He YD, van't Veer LJ(2005)  A protocol for building and evaluating predictors of disease state based on microarray data. Bioinformatics.21(19):3755-62.
 
 
 <br>
