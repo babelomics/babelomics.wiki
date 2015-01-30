@@ -6,14 +6,22 @@ Typical examples of unsupervised problems would be the definition of the molecul
 
 * **[More information](Clustering)**
 
+#### References
 
+
+
+<br>
 ## Class prediction
 Supervised learning is the machine learning task of inferring a function from labeled training data. 
 This tool builds prediction rules and allows using them for further sample classification. An example:  we have two groups of samples relates to control and lung cancer people. We want to build a predictor based on the expression (or other response variable) and  classify new samples as control or lung cancer. 
 
 * **[More information](Class prediction)**
 
+#### References
 
+
+
+<br>
 ## Differential Expression
 
 When performing an experiment with different conditions, scientists are expecting to determine the changes occurring in the cells at the expression level of genes or transcripts. This is achieved by searching for differentially expressed genetic features, that is, features with levels of expression significantly different.
@@ -32,8 +40,11 @@ When performing an experiment with different conditions, scientists are expectin
 
 * **[More information](Differential Expression for arrays)**
 
+#### References
 
 
+
+<br>
 ###  RNA-Seq
 
 The differential expression tool for RNA-Seq in **Babelomics** allows us to compare the expression of a genetic feature (gene, transcript, etc.) between two different cases. 
@@ -43,13 +54,7 @@ The pipeline uses the `limma` package (*Ritchie et al., 2015*) and includes the 
 
 * **[More information](Differential Expression for RNA-Seq)**
 
-
-
-
-
-## References
-
-
+#### References
 * Law CW, Chen Y, Shi W, Smyth GK. voom: Precision weights unlock linear model
 analysis tools for RNA-seq read counts. Genome Biol. 2014 Feb 3;15(2):R29. 
 
