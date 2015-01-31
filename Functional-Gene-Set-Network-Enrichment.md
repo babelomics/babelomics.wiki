@@ -61,7 +61,7 @@ The results page contains the following sections:
 * **Job information and input parameters** used. A short description of your analysis. 
 [[images/networkminer/output/info.png]]
 
-* **Results:** MCN size tells you the position of the last protein from your ranked list that has been added to the MCN. MCN p-value indicates the probability of finding a MCN with equal or higher interconnectivity (average number of nodes per component) as yours. Figures in the results page shows the parameters used by the tool, average nodes per component and the score, as a function of the number of proteins that are incorporated in the analysis (sublist size). The selected cut-off is represented as a red point.
+* **Results:** _MCN selected size_ tells you the position of the last protein from your ranked list that has been added to the MCN. _MCN selected p-value_ indicates the probability of finding a MCN with equal or higher interconnectivity (average number of nodes per component) as yours. Figures in the results page shows the parameters used by the tool, average nodes per component and the score, as a function of the number of proteins that are incorporated in the analysis (sublist size). The selected cut-off is represented as a red point.
 [[images/networkminer/output/test.png]]
 
 
@@ -72,7 +72,17 @@ By using the network toolbar, you can select nodes or edges and change its visua
 * **Interactors information** Finally you will see a table with information regarding your genes/transcripts/proteins in the MCN. The topological values account for the subnetwork represented in the network viewer (that is, the MCN). In the 'list' column you have the information telling you which protein is from your list or is an external intermediate.
 [[images/snow/output/inter_box.png]]
 
+
 * **Continue processing** 
+
+Once you have identified your MCN within your ranked list, next step is to describe it in terms of function and structure. By sending your MCN to Gene Enrichment Analysis (fatiGO), you can identify the GO terms, KEGG pathways an more other biological functions overrepresented in your MCN. By sending your MCN to Network Enrichment Analysis (SNOW), you can identify patterns in the topology of your MCN that can can give you an idea of the type of module you have identify (protein complex-like or signalling pathway-like).
+
+FatiGO
+
+The FatiGO default analysis tests for over-representation of functional terms in the subnetwork compared against the same interactome selected in Network Miner analysis. The input list to FatiGO tool contains every subnetwork node, excluding isolated interactors (interactors with any connection in the subnetwork). If external nodes have been incorporated, FatiGO input list will include also these external nodes. The available functional terms to search for enrichment are GO, Kegg, Reactome, Biocarta, Interpro, miRNA targets and jaspar TFBS databases. 
+SNOW
+
+The SNOW default analysis tests for over/under-representation of topological parameters in the subnetwork compared against the same interactome, allowing the same number of external nodes selected in Network Miner analysis. The input list to SNOW tool is the sublist selected in Network Miner, including isolates nodes. If external nodes have been incorporated in Network Miner, SNOW input list will not include them in order to preserve the same characteristics than Network Mine analysis.
 [[images/networkminer/output/continue.png]]
 
 ## How to cite
