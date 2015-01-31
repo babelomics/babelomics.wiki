@@ -76,7 +76,7 @@ By using the network toolbar, you can select nodes or edges and change its visua
 
 ## Citing
 
-* Minguez P, Götz S, Montaner D, Al-Shahrour F, Dopazo J. (2009). SNOW, a web-based tool for the statistical analysis of protein-protein interaction networks. Nucleic Acids Res. 37(Web Server issue):W109-14.
+* Minguez P, Götz S, Montaner D, Al-Shahrour F, Dopazo J. (2009). SNOW, a web-based tool for the statistical analysis of protein-protein interaction networks. Nucleic Acids Res. 37(Web Server issue):W109-14. [pdf](http://www.bork.embl.de/~paniagua/papers/snow_paper.pdf) - [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/19454602?dopt=Abstract)
 
 
 ***
