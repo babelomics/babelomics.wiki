@@ -18,7 +18,8 @@
 - [Input parameters](tutorial-oncodrivefm#input-parameters)
 - [Output files](tutorial-oncodrivefm#output-files)
 
-
+<br>
+#### CITE
 
 
 ***
@@ -74,11 +75,15 @@ ENSG00000196476	0.0188340447073	0.0376680894146
 
 <br>
 
+
+### CITE
+
+Gonzalez-Perez A and Lopez-Bigas N. 2012. Functional impact bias reveals cancer drivers. Nucleic Acids Res., 10.1093/nar/gks743 - [Site](http://bg.upf.edu/group/projects/oncodrive-fm.php) - [NAR](http://nar.oxfordjournals.org/content/40/21/e169.long) - [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/22904074)
+
 ***
 |Go back to the [Cancer](cancer) page|
 | -----------:|
 
 |Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
 | -----------:|
-
 
