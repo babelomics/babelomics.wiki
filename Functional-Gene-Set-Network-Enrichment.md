@@ -23,7 +23,8 @@ Optionally, a list of seed molecules may be incorporated. This list of seed gene
 
 If you have a non-ranked list of genes or proteins, because you have already preselected those that are of interest (for example, because they are differentially expressed in case/control studies, mutated in a disease, etc), we recommend you to use [Network Enrichment Analysis](functional#network-enrichment) 
 
-** Key network concepts **
+**Key network concepts**
+
   * Network: collection of protein-protein interactions modelled as an undirected graph where the nodes represent the proteins and the edges the interactions. 
   * Minimal Connected Network (MCN): Given a list of proteins or genes, the MCN represents smallest network that connects the elements in the list. 
   * Component: Group of nodes connected between them but separated from the rest of nodes.
