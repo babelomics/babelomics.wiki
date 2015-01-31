@@ -18,6 +18,9 @@
 - [Input parameters](tutorial-oncodriveclust#input-parameters)
 - [Output files](tutorial-oncodriveclust#output-files)
 
+<br>
+#### CITE 
+
 
 
 
@@ -78,8 +81,14 @@ SIRPB1		399	157	157	7	0.917584836522	4.91219105017	4.50321147603e-07	4.849612358
 DEFB132		96	3	3	1	0.784521187523	3.88862451941	5.04069720141e-05	5.04069720141e-05
 ```
 
-
 <br>
+
+### CITE
+
+Tamborero D, Gonzalez-Perez A, Lopez-Bigas N. OncodriveCLUST: exploiting the positional clustering of somatic mutations to identify cancer genes. Bioinformatics. 2013 Sep 15;29(18):2238-44. - [Bioinformatics](http://bioinformatics.oxfordjournals.org/content/early/2013/07/31/bioinformatics.btt395.full) - [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/23884480) - [Site](http://bg.upf.edu/group/projects/oncodrive-clust.php) 
+
+
+
 
 ***
 |Go back to the [Cancer](cancer) page|
