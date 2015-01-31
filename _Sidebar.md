@@ -2,7 +2,7 @@
 * **[Main working areas](Home#babelomics-structure)**
 * **[[FAQ]]**
 * **[Technical Info](Home#technical-information)**
-
+* **[The Babelomics Team](The-Babelomics-Team)**
 
 **[[Tutorial]]**
 * **[Overview & work pipelines](Tutorial#overview-and-work-pipelines)** 
