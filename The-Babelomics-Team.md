@@ -1,4 +1,4 @@
-Babelomics has been developed under the supervision of Joaquin Dopazo, head of the [Computational Genomics Department](http://bioinfo.cipf.es) at the Centro de Investigacion Principe Felipe ([CIPF](http://www.cipf.es)) in Valencia (Spain). Since February 2015, the University of Cambridge, UK, joined efforts in the development of Babelomics. Babelomics, anyway, can be considered the collective effort of a group of people, the Babelomics team (see below) ad some occasional collaborators.
+**Babelomics** has been developed under the supervision of Joaquin Dopazo, head of the [Computational Genomics Department](http://bioinfo.cipf.es) at the Centro de Investigacion Principe Felipe ([CIPF](http://www.cipf.es)) in Valencia (Spain). Since February 2015, the University of Cambridge, UK, joined efforts in the development of Babelomics. **Babelomics**, anyway, can be considered the collective effort of a group of people, the Babelomics team (see below) ad some occasional collaborators.
 
 **Supervisor (CIPF)**
 
