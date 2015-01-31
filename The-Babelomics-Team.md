@@ -16,9 +16,6 @@ Ignacio Medina
 * Jose Carbonell-Caballero
 * Marta Bleda
 * Luz Garcia-Alonso
-* Alba Sanchis-Juan
-* Daniel Pérez-Gil
-* Pablo Marin-Garcia
 * Rubén Sánchez
 * Cankut Cubuk
 * Marta R. Hidalgo
@@ -27,6 +24,11 @@ Ignacio Medina
 * Alejandro Alemán
 * David Montaner
 * Joaquin Tarraga
+
+* Alba Sanchis-Juan (INCLIVA)
+* Daniel Pérez-Gil (INCLIVA)
+* Pablo Marin-Garcia (INCLIVA)
+
 
 **Former contributors to Babelomics**
 
