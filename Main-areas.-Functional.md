@@ -62,4 +62,4 @@ The program also offers the option of defining seed genes. These seed genes are 
 
 #### References
 
-* García-Alonso L, Alonso R, Vidal E, Amadoz A, de María A, Minguez P, Medina I, Dopazo J. (2012). Discovering the hidden sub-network component in a ranked list of genes or proteins derived from genomic experiments. Nucleic Acids Res. 1;40(20):e158.
+* García-Alonso L, Alonso R, Vidal E, Amadoz A, de María A, Minguez P, Medina I, Dopazo J. (2012). Discovering the hidden sub-network component in a ranked list of genes or proteins derived from genomic experiments. Nucleic Acids Res. 1;40(20):e158. - [Pubmed](http://www.ncbi.nlm.nih.gov/pubmed/22844098)  - [NAR](http://nar.oxfordjournals.org/content/40/20/e158.long) - [Google Scholar](https://scholar.google.es/scholar?hl=en&q=Discovering+the+hidden+sub-network+component+in+a+ranked+list+of+genes+or+proteins+derived+from+genomic+experiments&btnG=&as_sdt=1%2C5&as_sdtp=)
