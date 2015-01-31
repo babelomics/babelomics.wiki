@@ -24,7 +24,6 @@ Ignacio Medina
 * Alejandro Alemán
 * David Montaner
 * Joaquin Tarraga
-
 * Alba Sanchis-Juan (INCLIVA)
 * Daniel Pérez-Gil (INCLIVA)
 * Pablo Marin-Garcia (INCLIVA)
