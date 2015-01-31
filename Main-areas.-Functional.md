@@ -40,7 +40,9 @@ Here a logistic regression method has been implemented, which detects asymmetric
 
 ## Network Enrichment
 
-The Network Enrichment tool introduces protein-protein interaction data into the functional profiling of genomic data. Network Enrichment performs two different and complementary types of analysis to the list of proteins/genes submitted:
+The Network Enrichment tool (also known as SNOW) extracts and evaluates the cooperative behaviour of lists of proteins/genes in terms of protein-protein interactions. Thus, this tool complements other Babelomics tools as FatiGO, introducing a new dimension in the functional profiling of high-throughput experiments results, this is, protein-protein interaction data. 
+
+Network Enrichment performs two different and complementary types of analysis to the list of proteins/genes submitted:
 
 1. Evaluates the role of the list within the interactome. Network Enrichment study of the topological role of your genes within the protein interactome. It evaluates the global degree of connections, centrality and clustering by comparing the distributions of nodes of the list versus the complete distribution of these parameters among the interactome. The topological parameters calculated here account for different biological properties. For example, essential genes tend to code for proteins with high betweenness centrality, connection degree but low clustering coefficient, however, genes coding for protein complexes show high clustering coefficient but lower betweenness centrality. 
 
@@ -53,11 +55,10 @@ The Network Enrichment tool introduces protein-protein interaction data into the
 
 ## Gene Set Network Enrichment
 
-You have obtained a ranked list of proteins or genes ordered from some particular experiment (e.g. they are the result of a differential expression analysis, from a GWAS, etc). From this list of proteins/genes, you want to use protein-protein interaction data to find out their possible role as a protein complex, as a signalling pathway, etc. Gene Set Network Enrichment tool looks for **significant subnetworks of protein-protein interactions within a list of ranked genes/proteins** to find out their possible role as a protein complex, as a signalling pathway, etc.
+You have obtained a ranked list of proteins or genes ordered from some particular experiment (e.g. they are the result of a differential expression analysis, from a GWAS, etc). From this list of proteins/genes, you want to use protein-protein interaction data to find out their possible role as a protein complex, as a signalling pathway, etc. Gene Set Network Enrichment tool (also known as Network Miner) looks for **significant subnetworks of protein-protein interactions within a list of ranked genes/proteins** to find out their possible role as a protein complex, as a signalling pathway, etc.
 
-The program also offers the option of defining seed genes. These seed genes are genes known to be associated with the phenotype of interest and therefore you can be interested on analysing the network relationship between you ranked list and them.
+The program also offers the option of defining seed genes. These seed genes are genes known to be associated with the phenotype of interest and therefore you may be interested in including them in your analysis and see the strength of association of the genes in your ranked list with these seed genes.
 
-The result is presented in a network viewer box. Different layouts are possible that implement different algorithms for distributing the network components in different ways. Furthermore, it includes different backgrounds, like different cell views over which the network can be represented.
 
 #### References
 
