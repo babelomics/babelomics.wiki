@@ -1,5 +1,5 @@
 
-This txt file shows the correspondence gene-function. Separation between values is a tab.\\
+This txt file shows the correspondence gene-function. Separation between values is a tab.
 
 ```
 gen1 	 GO:0000002
@@ -12,8 +12,8 @@ The annotation file could include until three fields about functional informatio
 
 
 ```
-gen1 	 GO:0000002    descriptionGO2   other2    
-gen1 	 GO:0000003    descriptionGO3   other3
-gen2 	 GO:0000002    descriptionGO2   other2
-gen3 	 GO:0000002    descriptionGO2   other2
+gen1 	 GO:0000002    name_GO2   description_GO2    
+gen1 	 GO:0000003    name_GO3   description_GO3
+gen2 	 GO:0000002    name_GO2   description_GO2
+gen3 	 GO:0000002    name_GO2   description_GO2
 ```
