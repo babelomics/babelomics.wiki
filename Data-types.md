@@ -26,7 +26,7 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
      * Functional terms
      * Ranked
    * **Annotation**:
-     * Gene vs anotation
+     * [[Gene vs annotation]]
    * **Other**:
      * Interaction
      * PED_MAPzipped
