@@ -34,7 +34,7 @@ Gene set methods are much more sensitive than single enrichment methods in detec
 Here a logistic regression method has been implemented, which detects asymmetrical distributions of annotations within ranked lists of genes.
 
 #### References
-* Montaner D, Dopazo J (2010). Multidimensional gene set analysis of genomic data. PLoS One. 2010 Apr 27;5(4):e10348. doi: 10.1371/journal.pone.0010348.
+* Montaner D, Dopazo J (2010). Multidimensional gene set analysis of genomic data. [PLoS One. 2010 Apr 27;5(4):e10348. doi: 10.1371/journal.pone.0010348.](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0010348#pone-0010348-g005)
 * Al-Shahrour F, Arbiza L, Dopazo H, Huerta J, Minguez P, Montaner D, & Dopazo J (2007). From genes to functional classes in the study of biological systems. BMC Bioinformatics 8: 114
 * Al-Shahrour, F., Díaz-Uriarte, R. & Dopazo, J. (2005). Discovering molecular functions significantly related to phenotypes by combining gene expression data and biological information. Bioinformatics 21: 2988-2993
 
