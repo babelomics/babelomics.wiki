@@ -109,8 +109,8 @@ The **results** page contains the following sections:
     - **DB**: the name of the database analysed. Only the databases with at least one gene annotated in one of the lists are analysed by Single Enrichment.
     - **Total number of significant terms**: number of significant terms highlighted in red if the test had positive results.
     - **Network viewer**. 
-         **Cell Maps* visualization of the network of significant GO terms.  Colored nodes represent the significant results (read and blue for each list of genes), whereas not colored ones represent nodes connected to them directly. The color intensity is associated with the p-value.
-         *You can choose different options to visualize in the tool bar of the embedded application. For further information about how to use Cell Maps, visit the [Cell Maps User Manual](https://github.com/opencb/cell-maps/wiki/User-Manual).
+        ***Cell Maps*** visualization of the network of significant GO terms.  Colored nodes represent the significant results (read and blue for each list of genes), whereas not colored ones represent nodes connected to them directly. The color intensity is associated with the p-value.
+        *You can choose different options to visualize in the tool bar of the embedded application. For further information about how to use Cell Maps, visit the [Cell Maps User Manual](https://github.com/opencb/cell-maps/wiki/User-Manual).
 
 
   * **Table of significant terms per DB**
