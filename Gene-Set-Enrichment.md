@@ -94,7 +94,7 @@ The **results** page contains the following sections:
     - **lor**
     - **Adjusted p-value** adjusted p-value from the logistic regression.
 
-  * **GO network**. A representation of the Directed Acyclic Graph (DAG) in GO databases. **Cell Maps** visualization of the network of significant GO terms.  Colored nodes represent the significant results (read and blue for each list of genes), whereas not colored ones represent nodes connected to them directly. The color intensity is associated with the p-value. You can choose different options to visualize in the tool bar of the embedded application. For further information about how to use Cell Maps, visit the [Cell Maps User Manual](https://github.com/opencb/cell-maps/wiki/User-Manual).
+  * **GO network**. A representation of the Directed Acyclic Graph (DAG) in GO databases. **Cell Maps** visualization of the network of significant GO terms.  Colored nodes represent the significant results (red or  blue for each one of two groups or experimental conditions), whereas not colored ones represent nodes connected to them directly. The color intensity is associated with the p-value. You can choose different options to visualize in the tool bar of the embedded application. For further information about how to use Cell Maps, visit the [Cell Maps User Manual](https://github.com/opencb/cell-maps/wiki/User-Manual).
 
 5. **All results**. A downloadable individual text file for each database provides results for all terms, the file has the same structure than the significant results one.
 
