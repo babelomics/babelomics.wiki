@@ -124,7 +124,7 @@ The table originally sorted by the adjusted p-value can be sorted up and down by
       - **p-value**: unadjusted p-value from the Fisher's exact test.
       - **Adjusted p-value**: adjusted p-value from the Fisher's exact test, after correcting for multiple testing, using the FDR procedure of Benjamini & Hochberg. Keep in mind to use this p-value instead of the unadjusted one as GO Enrichment is performing a great number of test simultaneously and the error rate must be corrected.
 
-  * **GO network**. A representation of the Directed Acyclic Graph (DAG) in GO databases. **Cell Maps** visualization of the network of significant GO terms.  Colored nodes represent the significant results (red and blue for each list of genes), whereas not colored ones represent nodes connected to them directly. The color intensity is associated with the p-value. You can choose different options to visualize in the tool bar of the embedded application. For further information about how to use Cell Maps, visit the [Cell Maps User Manual](https://github.com/opencb/cell-maps/wiki/User-Manual).
+  * **GO network**. A representation of the Directed Acyclic Graph (DAG) in GO databases. **Cell Maps** visualization of the network of significant GO terms.  Colored nodes represent the significant results (red and blue for each list of genes), whereas not colored ones represent nodes connected to them directly. Intense color represents small adjusted p-value (high statistical significance). You can choose different options to visualize in the tool bar of the embedded application. For further information about how to use Cell Maps, visit the [Cell Maps User Manual](https://github.com/opencb/cell-maps/wiki/User-Manual).
 
 
 
