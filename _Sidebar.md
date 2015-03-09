@@ -7,6 +7,12 @@
 **[[Tutorial]]**
 * **[Overview & work pipelines](Tutorial#overview-and-work-pipelines)** 
 * **[Getting started](Tutorial#getting-started)**
+ * **[[Logging in]]** 
+ * **[[Babelomics web structure]]**
+ * **[[Workflow]]**
+ * **[[Upload your data]]**
+ * **[[Edit your data]]**
+ * **[[Data types]]**
 * **[Web tools](Tutorial#web-tools)**
  * **[[Processing]]**
  * **[[Expression]]**
