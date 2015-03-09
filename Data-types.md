@@ -17,7 +17,7 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
           * Agilent
           * Genepix
    * **Data matrix**:
-     * [Expression](data matrix expression)
+     * [Expression](data-matrix-expression)
    * **ID lists**:
      * Gene
      * Transcript
