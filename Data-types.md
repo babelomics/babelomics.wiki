@@ -31,3 +31,6 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
      * Interaction
      * PED_MAPzipped
      * VCF 4.0 
+
+[[Edit bioformat]]
+
