@@ -24,7 +24,7 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
      * Protein
      * SNP   
      * Functional terms
-     * Ranked
+     * [Ranked]
    * **Annotation**:
      * [[Gene vs annotation]]
    * **Other**:
