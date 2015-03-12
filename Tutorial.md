@@ -45,7 +45,7 @@ These short tutorials will guide you through your firsts steps in Babelomics. Th
 <br>
 
 
-## Web Tools
+## Analysis Tools
 
 The web tools included in **Babelomics** are divided in five main working areas. 
 
