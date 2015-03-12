@@ -40,6 +40,8 @@ These short tutorials will guide you through your firsts steps in Babelomics. Th
 
 * **[[Data types]]**: See all data types that Babelomics deals with; either as input data or as a result output.
 
+* **[[Visualization tools]]**: Visualization can help in the interpretation of your results. Find out what visualization tools are integrated in Babelomics and how they can improve your analysis.
+
 <br>
 
 
