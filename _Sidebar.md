@@ -13,6 +13,7 @@
  * **[[Upload your data]]**
  * **[[Edit your data]]**
  * **[[Data types]]**
+ * **[[Visualization tools]]**
 * **[Web tools](Tutorial#web-tools)**
  * **[[Processing]]**
  * **[[Expression]]**
