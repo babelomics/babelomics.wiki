@@ -14,7 +14,7 @@
  * **[[Edit your data]]**
  * **[[Data types]]**
  * **[[Visualization tools]]**
-* **[Web tools](Tutorial#web-tools)**
+* **[Analysis tools](Tutorial#analysis-tools)**
  * **[[Processing]]**
  * **[[Expression]]**
  * **[[Genomics]]**
