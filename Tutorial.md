@@ -47,7 +47,7 @@ These short tutorials will guide you through your firsts steps in Babelomics. Th
 
 ## Analysis Tools
 
-The web tools included in **Babelomics** are divided in five main working areas. 
+The analysis tools included in **Babelomics** are divided in five main working areas:  
 
 * **[[Processing]]**. Includes the Edit tool, the normalization of expression array and RNA-Seq data and the pre-processing of other kind of biological data.
 
