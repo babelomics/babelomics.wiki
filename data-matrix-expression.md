@@ -26,3 +26,5 @@ gen10	0.71	1.03	-0.25		1.03
 * All the data items must be separated by *tabulators*. 
 * There is no special character for missing values, simply leave these places empty. 
 * All lines beginning with "#" are treated as commentaries. The first one with *#NAMES* is *mandatory*.
+* A period/full stop (never a comma) is used as the decimal point (6.57, not 6,57).
+* Thousands separators should not be separated (8665, neither 8.665 or 8,665)
