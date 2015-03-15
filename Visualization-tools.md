@@ -1,6 +1,6 @@
 Babelomics integrates some useful visualization tools:
-* [GenomeMaps](Visualization-tools#genomemaps):
-* [CellMaps](Visualization-tools#cellmaps):
+* [GenomeMaps](Visualization-tools#genomemaps) for visualizing genomic data
+* [CellMaps](Visualization-tools#cellmaps) for visualizing biological networks
 
 ## GenomeMaps
 Genome Maps ([link to citation](Visualization-tools#citing-genome-maps)) is a fast and user-friendly genome browser that allows real-time navigation along chromosomes and karyotypes of many species, representing different types of data over many types of genomic information. There are numerous pre-configured tracks such as genes, transcripts, SNPs, mutations, miRNA targets, conserved regions or TFBSs.
