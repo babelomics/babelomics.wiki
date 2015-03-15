@@ -58,14 +58,14 @@ The program also offers the option of defining, a part from the ranked list, **s
 
 The results page contains the following sections:
 
-#####Job information and input parameters
+####Job information and input parameters
 
 A short description of your analysis. 
 
 [[images/networkminer/output/info.png]]
 
 
-#####Results
+####Results
 
 _MCN selected size_ tells you the position of the last protein from your ranked list that has been added to the MCN. _MCN selected p-value_ indicates the probability of finding a MCN with equal or higher interconnectivity (average number of nodes per component) as yours. Figures in the results page shows the parameters used by the tool, average nodes per component and the score, as a function of the number of proteins that are incorporated in the analysis (sublist size). The selected cut-off is represented as a red point.
 [[images/networkminer/output/test.png]]
@@ -79,7 +79,7 @@ By using the network toolbar, you can select nodes or edges and change its visua
 [[images/snow/output/inter_box.png]]
 
 
-#####Continue processing
+####Continue processing
 
 Once you have identified your MCN within your ranked list, next step is to describe it in terms of function and structure. By sending your MCN to Gene Enrichment Analysis (fatiGO), you can identify biological functions overrepresented in your MCN. By sending your MCN to Network Enrichment Analysis (SNOW), you can identify patterns in the topology of your MCN that can can give you an idea of the type of module you have identify (protein complex-like or signalling pathway-like).
 
