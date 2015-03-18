@@ -21,7 +21,7 @@ gen10	0.71	1.03	-0.25		1.03
 * All the data items must be separated by *tabulators*. 
 * There is no special character for missing values, simply leave these places empty. 
 * All lines beginning with "#" are treated as commentaries. The first one with *#NAMES* is *mandatory*.
-* Matrix *rows* correspond to genes and matrix *columns* correspond to conditions (arrays).
+* Matrix *rows* correspond to genes and matrix *columns* correspond to conditions (arrays or samples).
 * All the data items must be separated by *tabulators*. 
 * There is no special character for missing values, simply leave these places empty. 
 * All lines beginning with "#" are treated as commentaries. The first one with *#NAMES* is *mandatory*.
