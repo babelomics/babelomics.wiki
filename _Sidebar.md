@@ -3,7 +3,7 @@
 * **[[FAQ]]**
 * **[Technical Info](Home#technical-information)**
 * **[The Babelomics Team](The-Babelomics-Team)**
-* **[Changes in this version](Changes-in-this-version)** 
+
 **[[Tutorial]]**
 * **[Overview & work pipelines](Tutorial#overview-and-work-pipelines)** 
 * **[Getting started](Tutorial#getting-started)**
