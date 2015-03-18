@@ -8,7 +8,7 @@ gen2 	 GO:0000002
 gen3 	 GO:0000002
 ```
 
-The annotation file could include until three fields about functional information, but the algorithm only uses two first columns (gene and function): 
+The annotation file could include more than two fields about functional information, but the algorithm only uses two first columns (gene and function): 
 
 
 ```
