@@ -1,4 +1,4 @@
-  * This txt includes _ids_ for a group of genes, proteins, variants,... Separation between values is a tab.
+  * This txt includes _ids_ for a group of genes, proteins, variants,...  One _id_ per line.
   * See an example of Saccharomyces cerevisiae identifiers list:
 
 ```
@@ -16,4 +16,3 @@ SNO2
 YJR141W
 YOR059C
 ```
-
