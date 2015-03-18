@@ -19,11 +19,7 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
    * **Data matrix**:
      * [Expression](data-matrix-expression)
    * **ID lists**:
-     * Gene
-     * Transcript
-     * Protein
-     * SNP   
-     * Functional terms
+     * Id
      * [[Ranked]]
    * **Annotation**:
      * [[Gene vs annotation]]
