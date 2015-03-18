@@ -6,5 +6,5 @@
   * In an experiment carried out using GenePix technology you will have one GPR file for each of the arrays or slides you hybridized. If you are doing a **one-color** hybridization the GPR file will contain information just for _one channel_ signal. If you are doing a **two-color** hybridization the GPR file will contain information for _two channel_ signals.
   * In Babelomics, GPR files are considered to be the raw data files of the GenePix platform.
   * GPR files are generally **text** format files so you can open them using a text editor or an spreadsheet.
-  * [Here](http://www.moleculardevices.com/pages/software/gn_genepix_file_formats.html#gpr) you can find more information about GenePix GPR file format.
-  * Information about some other GenePix data files can be found [here](http://www.moleculardevices.com/pages/software/gn_genepix_file_formats.html).
+  * [Here](http://mdc.custhelp.com/app/answers/detail/a_id/17120/~/genepix%3A-gpr-file) you can find more information about GenePix GPR file format.
+  * Information about some other GenePix data files can be found [here](http://mdc.custhelp.com/app/answers/detail/a_id/18883/related/1/session/L2F2LzEvdGltZS8xNDI2NzEyMjA3L3NpZC9jdVVBREVobQ%3D%3D).
