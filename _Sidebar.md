@@ -14,6 +14,7 @@
  * **[[Upload your data]]**
  * **[[Edit your data]]**
  * **[[Data types]]**
+ * **[[Worked examples]]**
  * **[[Visualization tools]]**
 * **[Analysis tools](Tutorial#analysis-tools)**
  * **[[Processing]]**
