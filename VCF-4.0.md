@@ -1,6 +1,8 @@
  * VCF (Variant Calling Format)  is a text file format (most likely stored in a compressed manner). It contains meta-information lines, a header line, and then data lines each containing information about a position in the genome.
 
- * This is an example for three samples ([more information](http://www.1000genomes.org/node/101)):
+ *[Here](http://www.1000genomes.org/node/101)) there is detailed information for VCF format.
+
+ * This is an example for three samples: 
 
 ```
 ##fileformat=VCFv4.0
