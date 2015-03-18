@@ -24,7 +24,7 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
    * **Annotation**:
      * [[Gene vs annotation]]
    * **Other**:
-     * Interaction
+     * [[Interaction]]
      * [[PED_MAPzipped]]
      * [[VCF 4.0]] 
 
