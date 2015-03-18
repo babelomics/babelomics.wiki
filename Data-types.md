@@ -10,23 +10,23 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
 
    * **Microarray raw data**:
      * One channel:
-          * Affymetrix
-          * Agilent
-          * Genepix
+          * [[Affymetrix]]
+          * [[Agilent]]
+          * [[Genepix]]
      * Two channels:
-          * Agilent
-          * Genepix
+          * [[Agilent]]
+          * [[Genepix]]
    * **Data matrix**:
      * [Expression](data-matrix-expression)
    * **ID lists**:
-     * Id
+     * [[Id]]
      * [[Ranked]]
    * **Annotation**:
      * [[Gene vs annotation]]
    * **Other**:
      * Interaction
-     * PED_MAPzipped
-     * VCF 4.0 
+     * [[PED_MAPzipped]]
+     * [[VCF 4.0]] 
 
 [[Edit bioformat]]
 
