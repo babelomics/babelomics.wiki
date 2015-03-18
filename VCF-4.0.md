@@ -1,5 +1,6 @@
  * VCF (Variant Calling Format)  is a text file format (most likely stored in a compressed manner). It contains meta-information lines, a header line, and then data lines each containing information about a position in the genome.
- * This example shows in order a good simple SNP, a possible SNP that has been filtered out because its quality is below 10, a site at which two alternate alleles are called, with one of them (T) being ancestral (possibly a reference sequencing error), a site that is called monomorphic reference (i.e. with no alternate alleles), and a microsatellite with two alternative alleles, one a deletion of 3 bases (TCT), and the other an insertion of one base (A). Genotype data are given for three samples, two of which are phased and the third unphased, with per sample genotype quality, depth and haplotype qualities (the latter only for the phased samples) given as well as the genotypes. The microsatellite calls are unphased. [More informaton](http://www.1000genomes.org/node/101).
+
+ * This is an example for three samples ([more informaton](http://www.1000genomes.org/node/101)):
 
 ```
 ##fileformat=VCFv4.0
