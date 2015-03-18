@@ -1,4 +1,4 @@
-# Affymetrix raw data files: CEL files 
+### Affymetrix raw data files: CEL files 
 
 **.[[CEL]]** is the extension used by [[Affymetrix]] to name data files storing probe intensity measurements. Information about the array design characteristics such as location of probes, probe-sets and probe-pairs is stored by Affymetrix in [[CDF]] files.
 
