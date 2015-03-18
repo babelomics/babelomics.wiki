@@ -1,8 +1,6 @@
 * This file is a plain text and tab-separated file as following: 
 
 ```
-# some comments
-# more comments
 #NAMES Cond1 Cond2 Cond3 Cond4 Cond5 Cond6
 gen1	-3.06	-2.25	-1.15	-6.64	0.40	1.08
 gen2	-1.36	-0.67	-0.17	-0.97	-2.32	-5.06
