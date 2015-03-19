@@ -3,6 +3,7 @@
 * [Input form](functional-gene-set-network-enrichment#input-form)
 * [Steps](functional-gene-set-network-enrichment#steps)
 * [Interpreting the output results](functional-gene-set-network-enrichment#interpreting-the-output-results)
+* [Worked examples and exercises](functional-gene-set-network-enrichment#worked-examples-and-exercises)
 * [How to cite](functional-gene-set-network-enrichment#how-to-cite)
 
 
