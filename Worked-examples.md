@@ -2,7 +2,7 @@ This section shows several worked examples and exercises for Babelomics' set of 
 
   * [Clustering] (https://github.com/babelomics/babelomics/wiki/tutorial-clustering)
   * [Differential expression] (https://github.com/babelomics/babelomics/wiki/tutorial-)
-  * [Class prediction] (https://github.com/babelomics/babelomics/wiki/tutorial-class-prediction#worked-example)
+  * [Class prediction] (https://github.com/babelomics/babelomics/wiki/Tutorial-Class-prediction)
 
 
   * [Single Enrichment] (https://github.com/babelomics/babelomics/wiki/tutorial-)
