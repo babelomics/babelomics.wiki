@@ -168,7 +168,7 @@ There are many situations in which the comparison of two lists of genes answers 
 
 
 
-#### A.1. Exploring differences in GO terms with Enrichment Analysis, basics 
+####1. Exploring differences in GO terms with Enrichment Analysis, basics 
 
 The simplest use of the tool is to have a quick look at the functional processes where a set of genes take part of. The list of genes submitted is going to be analysed against the rest of the genome to obtain significance of the GO terms or other sets abundance.
 
@@ -195,7 +195,7 @@ Submit other jobs playing around with other parameters: Gene Ontology database, 
 
 
 <br>
-#### A.2. Exploring differences in other functional information with Enrichment Analysis, basics 
+####2. Exploring differences in other functional information with Enrichment Analysis, basics 
 
 Identically to the previous worked example, Enrichment Analysis can be used to check more functional information as InterPro or Genome-Scale Metabolic Network terms.
 
@@ -218,7 +218,7 @@ You will get a resume table with the number of significant GO terms associated t
 Afterwards, launch more jobs choosing other or more databases at a time and change the options parameters.
 
 <br>
-#### A.3.  Exploring differences in GO terms with Enrichment Analysis 
+####3.  Exploring differences in GO terms with Enrichment Analysis 
 
 Let us exemplify the application of Enrichment Analysis with a classical example. We use the data from Chu et al. (1998), The Transcriptional Program of Sporulation in Budding Yeast, Science, 282, 699-705 and cluster the genes according to their expression patterns. We choose a cluster of co-expressing genes and check the hypothesis of "genes of similar function will tend to co-express".
 
@@ -237,7 +237,7 @@ If we compare it to the rest of genes in the experiment we can see that several 
 
 
 
-#### A.4. Exploring differences in Gene Ontology
+####4. Exploring differences in Gene Ontology
 
  
 
