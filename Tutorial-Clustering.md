@@ -129,7 +129,8 @@ For each type of clustering method used, Babelomics will provide a graphical rep
 * Press _Launch job_, and wait for your job to be finished.
 * When the process finishes, a new blue job is shown at the right side of the web page. Press it to check your results.
 
-**Questions**
+**Questions**.
+
 These are some questions that you should be able to answer about the previous example:
 * Do you think that the clustering was able to differentiate any group of coexpressed genes?
 * How many sample clusters are there? and gene clusters?
@@ -143,13 +144,8 @@ These are some questions that you should be able to answer about the previous ex
 * Do you obtain a result?
 * What can you say about this result?
 
-**Exercise 2. Response of human fibroblasts to serum**
-* Download this dataset and perform a clustering analysis.
-* This dataset was explored in detail in Iyer et al. (1999) study. A functional validation was made on detected clusters. You can perform the same clustering analysis and take a look from the biological interpretation that was made of the different clusters.
-* Select a cluster and click on the highlighted region. Continue your analysis sending it to Fatigo to compare them against the rest of genome.
-* Do you obtain any interesting results? If not, you can try with another cluster of genes.
 
-**Exercise 3. Zebrafish embryogenesis data**
+**Exercise 2. Zebrafish embryogenesis data**
 * Download this file and perform a hierarchical clustering analysis of its genes. This example file contains the first 999 genes of the 3,657 genes that showed significant levels of differential expression in Mathavan et al. study (2005).
 * Do you see any patterns of gene expression between different developmental stages?
 * Are gene clusters of different developmental stages functionally enriched?
