@@ -1,3 +1,5 @@
+***
+
 * [Input data](Single-enrichment#input-data)
 * [Steps](Single-enrichment#steps)
 * [Interpreting the output results](Single-enrichment#interpreting-the-output-results)
