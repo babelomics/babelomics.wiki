@@ -1,5 +1,3 @@
-***
-
 #### INPUT 
 * [Input data](tutorial-clustering#input-data)
 * [Online example](tutorial-clustering#online-example) 
