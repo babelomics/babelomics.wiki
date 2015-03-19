@@ -2,6 +2,7 @@
 * [Input data](Single-enrichment#input-data)
 * [Steps](Single-enrichment#steps)
 * [Interpreting the output results](Single-enrichment#interpreting-the-output-results)
+* [Worked examples and exercises](Single-enrichment#worked-examples-and-exercises)
 * [Citing](Single-enrichment#citing)
 
 ***
@@ -151,6 +152,118 @@ The table originally sorted by the adjusted p-value can be sorted up and down by
 7. **Other actions** 
 
 * **Change p-value**: the p-value used to determine when a functional term is significant or not is highlighted and can be modified to make it more astringent or liberal. The default p-value is 0.05 but the user can change it and Single Enrichment will show the significant results according to the new p-value.
+
+##  Worked examples and exercises
+
+**How the functional profiling should never be done** 
+
+It is not uncommon to find the following assertion in papers and talks: "then we examined our set of genes selected in this way (whatever) and we discover that 65% of them were related to metabolism, so we can conclude that our experiment activates metabolism genes". This could be true or not depending on the relative abundance of this term. If you look to the rest of genes not activated in the experiment and the proportion of them related to metabolism is, let's say 10%, then you are right. Contrarily, if the proportion is, let's say 61%, then the experiment has probably nothing to do with metabolism. The statistical comparison is compulsory to support such assertions.
+
+
+**Comparing two lists of genes** 
+
+There are many situations in which the comparison of two lists of genes answers a relevant biological question. Actually a large number of problems can be addressed in this way. For example, one might be interested in knowing whether a group of genes that co-express are functionally related. Typically this implies the comparison of a set of genes that clustered together (by any clustering method) to the rest of genes. Other commonly addressed question is if genes differentially expressed when comparing two experimental conditions are functionally related. And many other similar questions are commonly asked when analysing microarray data or, in general, genomic data. The program Enrichment Analysis has specifically been designed to answer these kind questions.
+
+<br>
+
+
+
+#### A.1. Exploring differences in GO terms with Enrichment Analysis, basics 
+
+The simplest use of the tool is to have a quick look at the functional processes where a set of genes take part of. The list of genes submitted is going to be analysed against the rest of the genome to obtain significance of the GO terms or other sets abundance.
+
+  - Here you can find the corresponding **[file](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/enrichment_analysis/fatigo_example.1.txt)**, for this worked example, containing a list of genes of Saccharomyces cerevisiae. Save this file to your desktop or local directory and upload it to Babelomics as an idlist type of data.
+  - Create a new project (e.g. workedExample1) and start a new Enrichment Analysis job in the Functional analysis >> Single enrichment analysis section of the tools.
+  - Choose the Id List vs. Rest of genome option.
+  - Choose as List1 the data you already upload.
+  - In the Options section choose Over-represented terms in List1 as we want to compare the functions of our list of genes against de rest of the genome. As we already know our list of genes we are sure that contains no duplicates but is better to make it sure or apply a duplicate management option.
+  - Choose the organism database Saccharomyces cerevisiae 
+  - Database section check the GO - biological process
+  - Give a name to the new job (e.g. example1_Enrichment_Analysis)
+  - Maintain the rest of the parameters as default
+  - Submit the job (press the _launch_ button)  
+
+The number of significant functional terms is resumed in a table. If you take a look to the significant results you can sort them by the adjusted pvalue.
+
+You will get a resume table with the number of significant GO terms associated to the genes and then a table for each database with information about the test in each of the significant functional terms. The table can be sorted by the different percentage between the genes annotated in this GO term in each list or by the p-value or p-value adjusted. 
+
+Submit other jobs playing around with other parameters: Gene Ontology database, other databases, pvalue.
+
+
+
+
+
+
+<br>
+#### A.2. Exploring differences in other functional information with Enrichment Analysis, basics 
+
+Identically to the previous worked example, Enrichment Analysis can be used to check more functional information as InterPro or Genome-Scale Metabolic Network terms.
+
+  - Here you can find the corresponding **[file](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/enrichment_analysis/fatigo_example.2.txt)**, for the second worked example, containing a list of genes of Homo sapiens. Save this file to your desktop or local directory and upload it as an gene - idlist data type.
+  - Create a new project (e.g. workedExample2) and start a new Enrichment Analysis job in the Functional analysis » Single enrichment analysis section of the tools.
+  - Choose the Id List vs. Rest of genome option.
+  - Choose as List1 the data you already upload.
+  - In the Options section choose Over-represented terms in List1 as we want to compare the functions of our list of genes against de rest of the genome. As we already know our list of genes we are sure that contains no duplicates but is better to make it sure or apply a duplicate management option.
+  - Choose the organism database Homo sapiens
+  - Database section check the GO - biological process, InterPro and Genome-Scale Metabolic Network  check box, then click the options link of GO - biological process.
+  - Give a name to the new job (e.g. example2_Enrichment_Analysis)
+  - Maintain the rest of the parameters as default
+  - Submit the job (press the _launch_ button)
+
+
+The number of significant functional terms for each database are resumed in a table. If you take a look to the significant results you can sort them by the adjusted pvalue.
+
+You will get a resume table with the number of significant GO terms associated to the genes and then a table for each database with information about the test in each of the significant functional terms. The table can be sorted by the different percentage between the genes annotated in this GO term in each list or by the p-value or p-value adjusted. 
+
+Afterwards, launch more jobs choosing other or more databases at a time and change the options parameters.
+
+<br>
+#### A.3.  Exploring differences in GO terms with Enrichment Analysis 
+
+Let us exemplify the application of Enrichment Analysis with a classical example. We use the data from Chu et al. (1998), The Transcriptional Program of Sporulation in Budding Yeast, Science, 282, 699-705 and cluster the genes according to their expression patterns. We choose a cluster of co-expressing genes and check the hypothesis of "genes of similar function will tend to co-express".
+
+  - The files for the third worked example correspond to a **[cluster of co-expressing genes](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/enrichment_analysis/sporulation_clu42.txt)** and **[the rest of genes in the experiment](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/enrichment_analysis/sporulation_all_but_clu42.txt)** of Saccharomyces cerevisiae. Save both files to your desktop or local directory and upload it as an gene - idlist data type.
+  - Create a new project (e.g. sporulation) and start a new Enrichment Analysis job in the Functional analysis » Single enrichment analysis section of the tools.
+  - Choose the Id List vs. Id List option.
+  - Choose as List1 the data **sporulation_clus42** and as List2 **sporulation_all_but_clus42** you already upload.
+  - In the Options section choose Over-represented terms in List1 as we want to compare the functions of our cluster of co-expressed genes against de rest of the clusters. As we already know our list of genes we are sure that contains no duplicates but is better to make it sure or apply a duplicate management option.
+  - Choose the organism database Saccharomyces cerevisiae
+  - Database section check the GO - biological process check box, click the options link. Check also the GO - Cellular Component.
+  - Give a name to the new job (e.g. sporulationEnrichment Analysis)
+  - Maintain the rest of the parameters as default
+  - Submit the job (press the _launch_ button)
+
+If we compare it to the rest of genes in the experiment we can see that several terms related with meiosis and chromosome component are significantly overrepresented in the cluster of co-expressing genes. Keep in mind that this test assumes that you do not have any a priori hypothesis on what biological process is operating in this particular cluster of genes.
+
+
+
+#### A.4. Exploring differences in Gene Ontology
+
+ 
+
+
+Similarly you can explore functional differences using other functional relevant terms such as cellular components or molecular functions. We can use Enrichment Analysis for this purpose.
+
+  - The files for the fourth worked example correspond to a **[list of genes related to apoptosis](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/enrichment_analysis/fatigo_apoptosis.txt)** which will be compared to a **[list of genes extracted from chromosome 19](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/enrichment_analysis/fatigo_chr19.txt)** of Homo sapiens. Save both files to your desktop or local directory and upload it as a gene - idlist data type.
+  - Create a new project (e.g. apoptosis) and start a new Enrichment Analysis job in the Functional analysis » Single enrichment analysis section of the tools.
+  - Choose the Id List vs. Id List option.
+  - Choose as List1 the data **fatigo_apoptosis** and as List2 **fatigo_chr19** that you already uploaded.
+  - In the Options section choose Over-represented terms in List1. Choose the option to manage duplicates separately in the two lists.
+  - Choose the organism database Homo sapiens
+  - Database section check the GO - Biological Process, GO - Cellular Component and GO - Molecular Function.
+  - Give a name to the new job (e.g. apoptosis_vs_chr19_Enrichment Analysis)
+  - Maintain the rest of the parameters as default
+  - Submit the job (press the _launch_ button)
+
+
+Observing the significant results are enriched only in the apoptosis related list. The terms are associated to the cell programmed death as can be seen in the GO terms description.
+
+
+
+<br>
+
+
+
 
 ## Citing
 
