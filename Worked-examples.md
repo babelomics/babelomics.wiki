@@ -1,5 +1,5 @@
 This section shows several worked examples and exercises for Babelomics' set of analysis tools:
-
+<br>
 
   * [Clustering] (https://github.com/babelomics/babelomics/wiki/tutorial-clustering)
 
