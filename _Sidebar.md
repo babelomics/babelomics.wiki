@@ -12,7 +12,7 @@
 
 - [Overview & work pipelines](Tutorial#overview-and-work-pipelines) 
 - [Getting started](Tutorial#getting-started)
-    - [[Logging in]] 
+    - [Logging in]
     - [[Babelomics web structure]]
     - [[Workflow]]
     - [[Upload your data]]
@@ -23,7 +23,7 @@
 [Analysis tools](Tutorial#analysis-tools)
 =========================================
 
-- [[Processing]]
+- [Processing]
 - [[Expression]]
     - [Clustering](Tutorial-Clustering)
 - [[Genomics]]
