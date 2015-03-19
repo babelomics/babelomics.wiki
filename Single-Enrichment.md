@@ -1,4 +1,3 @@
-***
 
 * [Input data](Single-enrichment#input-data)
 * [Steps](Single-enrichment#steps)
