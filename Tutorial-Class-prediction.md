@@ -198,11 +198,11 @@ You can find the dataset for this exercise in the following files:
 
 #### Some training exercises 
 
-- Train with knn: Upload the datafile and select the variable TUMOR. In order to get the exercises fast select **5 repeats of 5-fold cross validation**. In this exercise do not select any *feature selection* method.
+- Train with _KNN algorithm_.  Upload the datafile and select the variable TUMOR. In order to get the exercises fast select **5 repeats of 5-fold cross validation**. In this exercise do not select any *feature selection* method.
 - Repeat the exercise but select CFS *feature selection* method, which one works better?  why? how many genes were selected
-- Now  try with svm with no *feature selection* method, which one performs better? SVM or KNN
+- Now  try with _SVM algorithm_ with no *feature selection* method, which one performs better? SVM or KNN
 - To finish you can try SVM with CFS *feature selection* method, how many features were selected? why it matches KNN with CFS?
-- Finally, which is the bes combination? why is SVM doing better alon than with CFS? 
+- Finally, which is the best combination? why is SVM doing better along than with CFS? 
 
 
 
@@ -230,7 +230,6 @@ Are the predictions right? Do you get the same results with SVM?
 
 |Go back to the [Worked examples for all tools](https://github.com/babelomics/babelomics/wiki/Worked-examples) page|
 | -----------:|
-
 
 
 
