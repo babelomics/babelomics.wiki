@@ -23,7 +23,7 @@
 - [Test](tutorial-class-prediction#test)
 
 <br>
-**[Worked examples and exercises](tutorial-class-prediction#worked-example)**
+**[WORKED EXAMPLES AND EXERCISES](tutorial-class-prediction#worked-example)**
 
 
 
