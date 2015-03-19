@@ -20,6 +20,8 @@
 - [Input parameters](tutorial-clustering#input-parameters)
 - [Output files](tutorial-clustering#output-files)
 
+<br>
+**[Worked examples and exercises](tutorial-class-clustering#worked-example)**
 
 
 
@@ -116,11 +118,21 @@ For each type of clustering method used, Babelomics will provide a graphical rep
 
 
 
-<br>
 
+
+<br>
+### Worked example  
+
+
+
+
+<br>
 ***
 |Go back to the [Expression](expression) page|
 | -----------:|
 
 |Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
+| -----------:|
+
+|Go back to the [Worked examples for all tools](https://github.com/babelomics/babelomics/wiki/Worked-examples) page|
 | -----------:|
