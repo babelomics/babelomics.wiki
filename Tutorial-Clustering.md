@@ -158,7 +158,7 @@ These are some questions that you should be able to answer about the previous ex
 
 <br>
 ***
-|Go back to the [Expression](expression) page|
+|Go back to the [Clustering](https://github.com/babelomics/babelomics/wiki/Clustering) page|
 | -----------:|
 
 |Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
