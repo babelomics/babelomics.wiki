@@ -86,3 +86,6 @@ By using the network toolbar, you can select nodes or edges and change its visua
 
 |Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
 | -----------:|
+
+|Go back to the [Worked examples for all tools](https://github.com/babelomics/babelomics/wiki/Worked-examples) page|
+| -----------:|
