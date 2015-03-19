@@ -196,7 +196,7 @@ You can find the dataset for this exercise in the following files:
   * The second one will be used to predict the classes (test dataset): [[datatestgolub.txt]]
 
 
-#### Some training exercises 
+#### Training exercises 
 
 - Train with _KNN algorithm_.  Upload the datafile and select the variable TUMOR. In order to get the exercises fast select **5 repeats of 5-fold cross validation**. In this exercise do not select any *feature selection* method.
 - Repeat the exercise but select CFS *feature selection* method, which one works better?  why? how many genes were selected
@@ -206,7 +206,7 @@ You can find the dataset for this exercise in the following files:
 
 
 
-#### Some test exercises 
+#### Test exercises 
 
 * Now we select the option **Train and test** and select _datatraingolub_ and _datatestgolub_.
 * We can select KNN without *feaure method* to speed up the exercise.
