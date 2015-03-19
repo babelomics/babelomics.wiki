@@ -1,30 +1,30 @@
 [General](Home)
 =================
  
-* [Main working areas](Home#babelomics-structure)
-* [[FAQ]]
-* **[Technical Info](Home#technical-information)**
-* **[The Babelomics Team](The-Babelomics-Team)**
-* **[Changes in this version](Changes-in-this-version)** 
+- [Main working areas](Home#babelomics-structure)
+- [[FAQ]]
+- [Technical Info](Home#technical-information)
+- [The Babelomics Team](The-Babelomics-Team)
+- [Changes in this version](Changes-in-this-version) 
 
 [[Tutorial]]
 ============
 
-* **[Overview & work pipelines](Tutorial#overview-and-work-pipelines)** 
-* **[Getting started](Tutorial#getting-started)**
- * **[[Logging in]]** 
- * **[[Babelomics web structure]]**
- * **[[Workflow]]**
- * **[[Upload your data]]**
- * **[[Edit your data]]**
- * **[[Data types]]**
- * **[[Visualization tools]]**
-* **[Analysis tools](Tutorial#analysis-tools)**
- * **[[Processing]]**
- * **[[Expression]]**
- * **[[Genomics]]**
- * **[[Cancer]]**
- * **[[Functional]]**
+- [Overview & work pipelines](Tutorial#overview-and-work-pipelines) 
+- [Getting started](Tutorial#getting-started)
+    - [[Logging in]] 
+    - [[Babelomics web structure]]
+    - [[Workflow]]
+    - [[Upload your data]]
+    - [[Edit your data]]
+    - [[Data types]]
+    - [[Visualization tools]]
+- [Analysis tools](Tutorial#analysis-tools)
+    - [[Processing]]
+    - [[Expression]]
+    - [[Genomics]]
+    - [[Cancer]]
+    - [[Functional]]
 
 [[Worked examples]]
 ====================
