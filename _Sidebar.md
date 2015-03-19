@@ -7,7 +7,9 @@
 * **[The Babelomics Team](The-Babelomics-Team)**
 * **[Changes in this version](Changes-in-this-version)** 
 
-**[[Tutorial]]**
+[[Tutorial]]
+============
+
 * **[Overview & work pipelines](Tutorial#overview-and-work-pipelines)** 
 * **[Getting started](Tutorial#getting-started)**
  * **[[Logging in]]** 
@@ -23,5 +25,8 @@
  * **[[Genomics]]**
  * **[[Cancer]]**
  * **[[Functional]]**
- * **[[Worked examples]]**
+
+ [[Worked examples]]
+====================
+
 
