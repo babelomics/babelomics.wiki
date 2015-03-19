@@ -26,7 +26,7 @@
 - [Continue processing](tutorial-expression.-class-comparison#continue-processing)
 
 <br>
-**[Worked examples and exercises](tutorial-expression#worked-examples-and-exercises)**
+**[Worked examples and exercises](tutorial-expression.-class-comparison#worked-examples-and-exercises)**
 
 ***
 
@@ -233,6 +233,5 @@ This is dataset that we used in the worked example 2.
 
 |Go back to the [Worked examples for all tools](https://github.com/babelomics/babelomics/wiki/Worked-examples) page|
 | -----------:|
-
 
 
