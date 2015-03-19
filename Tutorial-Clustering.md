@@ -4,7 +4,7 @@
 * [Input data](tutorial-clustering#input-data)
 * [Online example](tutorial-clustering#online-example) 
 
-<br>
+
 #### STEPS
 [1. Select your data](tutorial-clustering#select-your-data)<br>
 [2. Select type of clustering](tutorial-clustering#select-type-of-clustering)<br>
@@ -13,12 +13,12 @@
 [5. Fill information job](tutorial-clustering#fill-information-job)<br>
 [6. Press *Launch job* button](tutorial-clustering#press-launch-job-button)<br>
 
-<br>
+
 #### OUTPUT 
 - [Input parameters](tutorial-clustering#input-parameters)
 - [Output files](tutorial-clustering#output-files)
 
-<br>
+
 **[WORKED EXAMPLES AND EXERCISES](tutorial-clustering#worked-examples-and-exercises)**
 
 
