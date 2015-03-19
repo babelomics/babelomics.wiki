@@ -21,7 +21,7 @@
 - [Output files](tutorial-clustering#output-files)
 
 <br>
-**[Worked examples and exercises](tutorial-clustering#worked-examples-and-exercises)**
+**[WORKED EXAMPLES AND EXERCISES](tutorial-clustering#worked-examples-and-exercises)**
 
 
 
