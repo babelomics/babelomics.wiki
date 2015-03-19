@@ -35,3 +35,5 @@
 
 [[Worked examples]]
 ====================
+
+- [[example-data]]
