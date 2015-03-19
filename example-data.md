@@ -64,13 +64,3 @@ Available Data for Examples
 - [sample_data/trained_sedentary/trained_sedentary.zip](sample_data/trained_sedentary/trained_sedentary.zip)
 
 
-  - Here you can find the corresponding **[file](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/enrichment_analysis/fatigo_example.1.txt)**, for this worked example, containing a list of genes of Saccharomyces cerevisiae. Save this file to your desktop or local directory and upload it to Babelomics as an idlist type of data.
-  - Create a new project (e.g. workedExample1) and start a new Enrichment Analysis job in the Functional analysis >> Single enrichment analysis section of the tools.
-  - Choose the Id List vs. Rest of genome option.
-  - Choose as List1 the data you already upload.
-  - In the Options section choose Over-represented terms in List1 as we want to compare the functions of our list of genes against de rest of the genome. As we already know our list of genes we are sure that contains no duplicates but is better to make it sure or apply a duplicate management option.
-  - Choose the organism database Saccharomyces cerevisiae 
-  - Database section check the GO - biological process
-  - Give a name to the new job (e.g. example1_Enrichment_Analysis)
-  - Maintain the rest of the parameters as default
-  - Submit the job (press the _launch_ button)  
