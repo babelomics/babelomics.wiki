@@ -102,3 +102,6 @@ Once you have identified your MCN within your ranked list, next step is to descr
 
 |Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
 | -----------:|
+
+|Go back to the [Worked examples for all tools](https://github.com/babelomics/babelomics/wiki/Worked-examples) page|
+| -----------:|
