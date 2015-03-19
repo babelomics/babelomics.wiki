@@ -109,17 +109,29 @@ The **results** page contains the following sections:
 
 ##  Worked examples and exercises
 
-This is a simple example on how MarmiteScan could be applied to the functional annotation of experiments.
 
-We downloaded a microarray experiment from GEO: [GDS715](http://www.ncbi.nlm.nih.gov/projects/geo/gds/gds_browse.cgi?gds=715). It describes a set of Acute Myeloid Leukemia (AML) samples treated with a panel of compounds inducing, with different success, their differentiation to mature cells. The gene expression data of each AML sample treated with a compound was compared to the expression data of the negative controls, AML cells and AML cells treated with compounds that do not alter gene expression. For the comparison between both conditions, we applied a Student t-test to every pair of classes: AML+compound and control.
+We downloaded a microarray experiment from [GEO GDS715](http://www.ncbi.nlm.nih.gov/projects/geo/gds/gds_browse.cgi?gds=715). It describes a set of Acute Myeloid Leukemia (AML) samples treated with a panel of compounds inducing, with different success, their differentiation to mature cells. The gene expression data of each AML sample treated with a compound was compared to the expression data of the negative controls, AML cells and AML cells treated with compounds that do not alter gene expression. For the comparison between both conditions, we applied a Student t-test to every pair of classes: AML+compound and control.
 
 The output of Expression Differencial Analysis is a set of lists of genes, sorted by the t statistic or, in other words, by their importance in the difference between the compound action versus AML status. Then we wanted to give different functional annotation to these lists using Gene Set Enrichment.
 
 Examples of Gene Set Enrichment input list files and output results:
 
-1 **[AML + sulmazole](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/sulmazole/input_file.txt)**
-1 **[AML + fluorouridine](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/fluorouridine/input_file.txt)**
-1 **[AML + phenanthroline](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/phenanthroline/input_file.txt)**
+1. **[AML + sulmazole](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/sulmazole/input_file.txt)**
+1. **[AML + fluorouridine](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/fluorouridine/input_file.txt)**
+1. **[AML + phenanthroline](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/phenanthroline/input_file.txt)**
+
+For each input list file:
+  - Create a new project (e.g. AML_sulmazole) and start a new Gene Set Enrichment Analysis job in the Functional analysis >> Gene Set Enrichment  section of the tools.
+  - Upload input file
+  - Choose the organism 
+  - Database section check the GO - biological process
+  - Give a name to the new job (e.g. example1_GSE_analysis)
+  - Maintain the rest of the parameters as default
+  - Submit the job (press the _launch_ button)  
+
+Compare results for all three jobs.
+
+
 
 <br>
 ## Citing
