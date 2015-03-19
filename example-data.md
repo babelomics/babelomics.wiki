@@ -1,5 +1,7 @@
 Data for examples
 
+[ej](sample_data/enrichment_analysis/diauxic.txt)
+
 - <sample_data/enrichment_analysis/diauxic.txt>
 - <sample_data/enrichment_analysis/fatigo_apoptosis.txt>
 - <sample_data/enrichment_analysis/fatigo_chr19.txt>
