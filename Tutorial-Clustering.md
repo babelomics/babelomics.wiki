@@ -21,7 +21,7 @@
 - [Output files](tutorial-clustering#output-files)
 
 <br>
-**[Worked examples and exercises](tutorial-clustering#worked-example-and-exercises)**
+**[Worked examples and exercises](tutorial-clustering#worked-examples-and-exercises)**
 
 
 
@@ -121,7 +121,7 @@ For each type of clustering method used, Babelomics will provide a graphical rep
 
 
 <br>
-### Worked example and exercises
+### Worked examples and exercises
 
 #### A. Online example
 * Go to the Babelomics page and select the Clustering option from the Expression menu.
