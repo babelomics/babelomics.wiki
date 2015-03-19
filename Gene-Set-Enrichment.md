@@ -117,3 +117,6 @@ The **results** page contains the following sections:
 
 |Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
 | -----------:|
+
+|Go back to the [Worked examples for all tools](https://github.com/babelomics/babelomics/wiki/Worked-examples) page|
+| -----------:|
