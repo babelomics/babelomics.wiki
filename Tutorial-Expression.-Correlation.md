@@ -17,8 +17,8 @@
 - [Significant results](tutorial-expression.-correlation#significant-results)
 - [Continue processing](tutorial-expression.-correlation#continue-processing)
 
-**[WORKED EXAMPLES AND EXERCISES]
-***
+**[WORKED EXAMPLES AND EXERCISES]**
+
 
 <br><br><br>
 ### INPUT 
