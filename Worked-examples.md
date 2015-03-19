@@ -6,6 +6,7 @@ This section shows several worked examples and exercises for Babelomics' set of 
 
   * [Class prediction] (https://github.com/babelomics/babelomics/wiki/Tutorial-Class-prediction)
 
+<br>
   * [Single Enrichment] (https://github.com/babelomics/babelomics/wiki/tutorial-)
 
   * [Gene Set Enrichment] (https://github.com/babelomics/babelomics/wiki/tutorial-)
