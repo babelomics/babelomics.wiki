@@ -1,12 +1,7 @@
-***
-
 #### INPUT 
 * [Input data](tutorial-expression.-correlation#input-data)
 * [Online example](tutorial-expression.-correlation#online-example) 
 
-
-
-<br>
 #### STEPS
 [1. Select your data](tutorial-expression.-correlation#select-your-data)<br>
 [2. Select the class to analyse](tutorial-expression.-correlation#select-the-class-to-analyse)<br>
@@ -16,13 +11,13 @@
 [6. Fill information job](tutorial-expression.-correlation#fill-information-job)<br>
 [7. Press *Launch job* button](tutorial-expression.-correlation#press-launch-job-button)<br>
 
-<br>
 #### OUTPUT 
 - [Input parameters](tutorial-expression.-correlation#input-parameters)
 - [Output files](tutorial-expression.-correlation#output-files)
 - [Significant results](tutorial-expression.-correlation#significant-results)
 - [Continue processing](tutorial-expression.-correlation#continue-processing)
 
+**[WORKED EXAMPLES AND EXERCISES]
 ***
 
 <br><br><br>
@@ -100,7 +95,6 @@ In this section you will find a reminder of the parameters or settings you have 
 
 |Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
 | -----------:|
-
 
 
 
