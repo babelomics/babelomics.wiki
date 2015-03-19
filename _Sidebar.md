@@ -12,7 +12,7 @@
 
 - [Overview & work pipelines](Tutorial#overview-and-work-pipelines) 
 - [Getting started](Tutorial#getting-started)
-    - [Logging in]
+    - [[Logging in]] 
     - [[Babelomics web structure]]
     - [[Workflow]]
     - [[Upload your data]]
@@ -23,15 +23,15 @@
 [Analysis tools](Tutorial#analysis-tools)
 =========================================
 
-- [Processing]
+- [[Processing]]
 - [[Expression]]
     - [Clustering](Tutorial-Clustering)
+	- [Class Prediction](Tutorial-Class-prediction)
+	- [Diferential expression for arrays](Tutorial-Differential-Expression-for-arrays)
+	- [Diferential expression for RNA-Seq](Tutorial-Differential-Expression-for-RNA-Seq)
 - [[Genomics]]
 - [[Cancer]]
 - [[Functional]]
 
 [[Worked examples]]
 ====================
-
-
-
