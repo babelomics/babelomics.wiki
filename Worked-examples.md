@@ -7,12 +7,12 @@ This section shows several worked examples and exercises for Babelomics' set of 
   * [Class prediction] (https://github.com/babelomics/babelomics/wiki/Tutorial-Class-prediction)
 
 <br>
-  * [Single Enrichment] (https://github.com/babelomics/babelomics/wiki/tutorial-)
+  * [Single Enrichment] (https://github.com/babelomics/babelomics/wiki/Single%20Enrichment)
 
-  * [Gene Set Enrichment] (https://github.com/babelomics/babelomics/wiki/tutorial-)
+  * [Gene Set Enrichment] (https://github.com/babelomics/babelomics/wiki/Gene%20Set%20Enrichment)
 
-  * [Network Enrichment] (https://github.com/babelomics/babelomics/wiki/tutorial-)
+  * [Network Enrichment] (https://github.com/babelomics/babelomics/wiki/network-enrichment-(snow))
 
-  * [Gene Set Network Enrichment] (https://github.com/babelomics/babelomics/wiki/tutorial-)
+  * [Gene Set Network Enrichment] (https://github.com/babelomics/babelomics/wiki/Functional%20Gene%20Set%20Network%20Enrichment)
 
 
