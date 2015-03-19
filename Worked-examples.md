@@ -1,13 +1,12 @@
 This section shows several worked examples and exercises for Babelomics' set of analysis tools:
 
-  * [Clustering] ()
-  * [Differential expression] ()
+  * [Clustering] (https://github.com/babelomics/babelomics/wiki/tutorial-)
+  * [Differential expression] (https://github.com/babelomics/babelomics/wiki/tutorial-)
   * [Class prediction] (https://github.com/babelomics/babelomics/wiki/tutorial-class-prediction#worked-example)
 
-
-  * [Single Enrichment] ()
-  * [Gene Set Enrichment] ()
-  * [Network Enrichment] ()
-  * [Gene Set Network Enrichment] ()
+  * [Single Enrichment] (https://github.com/babelomics/babelomics/wiki/tutorial-)
+  * [Gene Set Enrichment] (https://github.com/babelomics/babelomics/wiki/tutorial-)
+  * [Network Enrichment] (https://github.com/babelomics/babelomics/wiki/tutorial-)
+  * [Gene Set Network Enrichment] (https://github.com/babelomics/babelomics/wiki/tutorial-)
 
 
