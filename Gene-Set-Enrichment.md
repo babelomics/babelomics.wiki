@@ -110,7 +110,7 @@ The **results** page contains the following sections:
 ##  Worked examples and exercises
 
 
-We downloaded a microarray experiment from [GEO GDS715](http://www.ncbi.nlm.nih.gov/projects/geo/gds/gds_browse.cgi?gds=715). It describes a set of Acute Myeloid Leukemia (AML) samples treated with a panel of compounds inducing, with different success, their differentiation to mature cells. The gene expression data of each AML sample treated with a compound was compared to the expression data of the negative controls, AML cells and AML cells treated with compounds that do not alter gene expression. For the comparison between both conditions, we applied a Student t-test to every pair of classes: AML+compound and control.
+WWe downloaded a microarray experiment from [GEO GDS715](http://www.ncbi.nlm.nih.gov/geo/). It describes a set of Acute Myeloid Leukemia (AML) samples treated with a panel of compounds inducing, with different success, their differentiation to mature cells. The gene expression data of each AML sample treated with a compound was compared to the expression data of the negative controls, AML cells and AML cells treated with compounds that do not alter gene expression. For the comparison between both conditions, we applied a Student t-test to every pair of classes: AML+compound and control.
 
 The output of Expression Differencial Analysis is a set of lists of genes, sorted by the t statistic or, in other words, by their importance in the difference between the compound action versus AML status. Then we wanted to give different functional annotation to these lists using Gene Set Enrichment.
 
@@ -129,8 +129,7 @@ For each input list file:
   - Maintain the rest of the parameters as default
   - Submit the job (press the _launch_ button)  
 
-Compare results for all three jobs.
-
+Repeat this analysis for each input file selecting different biological databases.
 
 
 <br>
