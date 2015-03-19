@@ -114,7 +114,7 @@ WWe downloaded a microarray experiment from [GEO GDS715](http://www.ncbi.nlm.nih
 
 The output of Expression Differencial Analysis is a set of lists of genes, sorted by the t statistic or, in other words, by their importance in the difference between the compound action versus AML status. Then we wanted to give different functional annotation to these lists using Gene Set Enrichment.
 
-Examples of Gene Set Enrichment input list files and output results:
+Examples of Gene Set Enrichment input list files:
 
 1. **[AML + sulmazole](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/sulmazole/input_file.txt)**
 1. **[AML + fluorouridine](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/fluorouridine/input_file.txt)**
