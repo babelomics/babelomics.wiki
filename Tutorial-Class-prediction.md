@@ -208,15 +208,13 @@ You can find the dataset for this exercise in the following files:
 
 #### Some test exercises 
 
-Now we select the option **Train and test** and select datatraingolub and datatestgolub:
-
-We can select KNN without *feaure method* to speed up the exercise.
-
-In order to check the accuracy of prediction you can see the correct labels for the test file:
-
+* Now we select the option **Train and test** and select _datatraingolub_ and _datatestgolub_.
+* We can select KNN without *feaure method* to speed up the exercise.
+* In order to check the accuracy of prediction you can see the correct labels for the test file:
+```
  ALL	ALL	ALL	ALL	ALL	ALL	AML	AML
-
-Are the predictions right? Do you get the same results with SVM?
+```
+* Are the predictions right? Do you get the same results with SVM?
 
 
 <br>
@@ -230,7 +228,6 @@ Are the predictions right? Do you get the same results with SVM?
 
 |Go back to the [Worked examples for all tools](https://github.com/babelomics/babelomics/wiki/Worked-examples) page|
 | -----------:|
-
 
 
 
