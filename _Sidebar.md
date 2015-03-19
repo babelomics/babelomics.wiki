@@ -1,8 +1,8 @@
 [General](Home)
 =================
  
-* **[Main working areas](Home#babelomics-structure)**
-* **[[FAQ]]**
+* [Main working areas](Home#babelomics-structure)
+* [[FAQ]]
 * **[Technical Info](Home#technical-information)**
 * **[The Babelomics Team](The-Babelomics-Team)**
 * **[Changes in this version](Changes-in-this-version)** 
@@ -26,7 +26,7 @@
  * **[[Cancer]]**
  * **[[Functional]]**
 
- [[Worked examples]]
+[[Worked examples]]
 ====================
 
 
