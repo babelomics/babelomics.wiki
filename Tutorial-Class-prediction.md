@@ -15,7 +15,6 @@
 - [Train](tutorial-class-prediction#train)
 - [Test](tutorial-class-prediction#test)
 
-<br>
 **[WORKED EXAMPLES AND EXERCISES](tutorial-class-prediction#worked-example)**
 
 ***
