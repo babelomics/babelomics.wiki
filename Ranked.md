@@ -1,4 +1,4 @@
-  * This txt file has two columns: the first one are gene identifiers followed by a second column of values (separated by tab) and a new line at the end of each gene/value pair. This second column represents a ranking of biological /clinical interest for the researcher (for example, level of differential expression, a clinical parameter, number of candidate variants for each gene.....)
+  * **This txt file has two columns**: the first one are gene **identifiers** followed by a second column of values (separated by tab) and a new line at the end of each gene/value pair. This second column represents **a ranking** of biological /clinical interest for the researcher (for example, level of differential expression, a clinical parameter, number of candidate variants for each gene.....)
 
   * An example:
 
