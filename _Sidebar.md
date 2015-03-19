@@ -25,7 +25,7 @@
 
 - [[Processing]]
 - [[Expression]]
-    - [Clustering](Tutorial-Clustering.md)
+    - [Clustering](Tutorial-Clustering)
 - [[Genomics]]
 - [[Cancer]]
 - [[Functional]]
