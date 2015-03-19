@@ -2,7 +2,7 @@ This section shows several worked examples and exercises for Babelomics' set of 
 
   * [Clustering] (https://github.com/babelomics/babelomics/wiki/tutorial-clustering)
 
-  * [Differential expression for arrays. Class comparison] (https://github.com/babelomics/babelomics/wiki/tutorial-)
+  * [Differential expression for arrays. Class comparison] (https://github.com/babelomics/babelomics/wiki/Tutorial%20Expression.%20Class%20comparison)
 
   * [Class prediction] (https://github.com/babelomics/babelomics/wiki/Tutorial-Class-prediction)
 
