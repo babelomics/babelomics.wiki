@@ -1,14 +1,8 @@
 
-
-***
-
 #### INPUT 
 * [Input data](tutorial-expression.-class-comparison#input-data)
 * [Online example](tutorial-expression.-class-comparison#online-example) 
 
-
-
-<br>
 #### STEPS
 [1. Select your data](tutorial-expression.-class-comparison#select-your-data)<br>
 [2. Select the class to analyse](tutorial-expression.-class-comparison#select-the-class-to-analyse)<br>
@@ -18,15 +12,15 @@
 [6. Fill information job](tutorial-expression.-class-comparison#fill-information-job)<br>
 [7. Press *Launch job* button](tutorial-expression.-class-comparison#press-launch-job-button)<br>
 
-<br>
+
 #### OUTPUT 
 - [Input parameters](tutorial-expression.-class-comparison#input-parameters)
 - [Output files](tutorial-expression.-class-comparison#output-files)
 - [Significant results](tutorial-expression.-class-comparison#significant-results)
 - [Continue processing](tutorial-expression.-class-comparison#continue-processing)
 
-<br>
-**[Worked examples and exercises](tutorial-expression.-class-comparison#worked-examples-and-exercises)**
+
+**[WORKED EXAMPLES AND EXERCISES](tutorial-expression.-class-comparison#worked-examples-and-exercises)**
 
 ***
 
