@@ -1,8 +1,8 @@
 * [Input data](Gene-Set-GO-Enrichment#input-data)
 * [Steps](Gene-Set-GO-Enrichment#steps)
 * [Interpreting the output results](Gene-Set-GO-Enrichment#interpreting-the-output-results)
+* [Worked examples and exercises](Gene-Set-GO-Enrichment#worked-examples-and-exercises)
 * [Citing](Gene-Set-GO-Enrichment#citing)
-
 ***
 
 ## Input data
