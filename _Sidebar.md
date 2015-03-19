@@ -1,4 +1,4 @@
-[General](Home)
+# [General](Home)
  
 * **[Main working areas](Home#babelomics-structure)**
 * **[[FAQ]]**
