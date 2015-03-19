@@ -19,12 +19,16 @@
     - [[Edit your data]]
     - [[Data types]]
     - [[Visualization tools]]
-- [Analysis tools](Tutorial#analysis-tools)
-    - [[Processing]]
-    - [[Expression]]
-    - [[Genomics]]
-    - [[Cancer]]
-    - [[Functional]]
+
+[Analysis tools](Tutorial#analysis-tools)
+=========================================
+
+- [[Processing]]
+- [[Expression]]
+    - [Clustering](Tutorial-Clustering.md)
+- [[Genomics]]
+- [[Cancer]]
+- [[Functional]]
 
 [[Worked examples]]
 ====================
