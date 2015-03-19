@@ -1,14 +1,7 @@
-
-
-***
-
 #### INPUT 
 * [Input data](tutorial-class-prediction#input-data)
 * [Online example](tutorial-class-prediction#online-example) 
 
-
-
-<br>
 #### STEPS
 [1. Select train data](tutorial-class-prediction#select-train-data)<br>
 [2. Select test data](tutorial-class-prediction#select-test-data)<br>
@@ -17,16 +10,13 @@
 [5. Define method for gene subset selection](tutorial-class-prediction#define-method-for-gene-subset-selection)<br>
 [6. Press *Launch job* button](tutorial-class-prediction#press-launch-job-button)<br>
 
-<br>
+
 #### OUTPUT 
 - [Train](tutorial-class-prediction#train)
 - [Test](tutorial-class-prediction#test)
 
 <br>
 **[WORKED EXAMPLES AND EXERCISES](tutorial-class-prediction#worked-example)**
-
-
-
 
 ***
 
