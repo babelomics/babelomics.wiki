@@ -1,0 +1,17 @@
+STRING	STRING	STRING	CATEGORICAL	CATEGORICAL	CATEGORICAL	CATEGORICAL
+filename	samplename	id	CLASS	disease	arthritis	rheumatoid
+GSM34379.CEL	GSM34379	ND_1	ND	normal_donor	0	0
+GSM34383.CEL	GSM34383	ND_2	ND	normal_donor	0	0
+GSM34385.CEL	GSM34385	ND_3	ND	normal_donor	0	0
+GSM34388.CEL	GSM34388	ND_4	ND	normal_donor	0	0
+GSM34391.CEL	GSM34391	ND_5	ND	normal_donor	0	0
+GSM34393.CEL	GSM34393	OA_A	OA	osteoarthritis	1	0
+GSM34394.CEL	GSM34394	OA_B	OA	osteoarthritis	1	0
+GSM34395.CEL	GSM34395	OA_x	OA	osteoarthritis	1	0
+GSM34396.CEL	GSM34396	OA_y	OA	osteoarthritis	1	0
+GSM34397.CEL	GSM34397	OA_z	OA	osteoarthritis	1	0
+GSM34398.CEL	GSM34398	RA_A	RA	rheumatoid_arthritis	1	1
+GSM34399.CEL	GSM34399	RA_B	RA	rheumatoid_arthritis	1	1
+GSM34400.CEL	GSM34400	RA_x	RA	rheumatoid_arthritis	1	1
+GSM34401.CEL	GSM34401	RA_y	RA	rheumatoid_arthritis	1	1
+GSM34402.CEL	GSM34402	RA_z	RA	rheumatoid_arthritis	1	1
