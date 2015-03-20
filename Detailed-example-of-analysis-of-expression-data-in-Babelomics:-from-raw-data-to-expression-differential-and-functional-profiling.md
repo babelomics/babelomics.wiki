@@ -1,3 +1,4 @@
+<br>
 ### Introduction
 
 We read an article about rheumatoid **arthritis** which states that the etiology of this inflammatory disease is unknown and it would be interesting to characterize at the molecular level to find some key mechanisms to improve their prevention and treatment.
@@ -43,8 +44,9 @@ GSM34402.CEL GSM34402 RA_z RA rheumatoid_arthritis
 ```
 
 ### What is the work plan in Babelomics?
-  * We create an **user** in Babelomics.
-  * Three steps with different processes for each one:
+* We create an **user** in Babelomics.
+* Three steps with different processes for each one:
+
 
 ##### 1. Processing
 
@@ -52,7 +54,7 @@ GSM34402.CEL GSM34402 RA_z RA rheumatoid_arthritis
   - To remove systematic variations arising from the measurement process and to obtain a common measure for all chips, will make the **normalization   data** from Processing / Normalization / Microarray One Channel / Affymetrix **. We choose default parameters. ** Would it make sense to normalize data in our experiment into several groups or better all at once in a single process standardization? **
   - So far the tool does not know which group each array. I would have to say it from ** Processing / Edit **. Here, select the data that we have normalized and generate a new variable called ** class ** (for example) and will include three categories: osteo, reu and normal. [More information  to edit variables](https://github.com/babelomics/babelomics/wiki/Edit).
   - Before beginning the analysis of differential expression, we would like to explore the data again now that are already normalized. At the begining, we think  patients belonging to each of the three groups listed, showing a regular expression pattern for each group. To verify this, we will make a clustering analysis: 
-     *  ** Clustering. From Expression / Clustering**. We select our normalized data. We use default parameters in clustering and select **SOTA** method. Have more detailed information clustering methods in this [link] (https://github.com/babelomics/babelomics/wiki/Tutorial%20Clustering). ** Samples are grouped as we thought before clustering?**  Interpret these results.
+     *** Clustering. From Expression / Clustering**. We select our normalized data. We use default parameters in clustering and select **SOTA** method. Have more detailed information clustering methods in this [link] (https://github.com/babelomics/babelomics/wiki/Tutorial%20Clustering). ** Samples are grouped as we thought before clustering?**  Interpret these results.
 
 
 Some more questions:
@@ -65,9 +67,9 @@ Some more questions:
 ##### 2. Differential expression analysis
 
 Data are already normalized and ready for differential expression analysis. We would like to find genes differentially expressed in the following comparisons:
-     * Osteoarthritis vs. Normal
-     * Rheumatoid arthritis vs. Normal
-     * Osteoarthritis vs. Rheumatoid arthritis
+* Osteoarthritis vs. Normal
+* Rheumatoid arthritis vs. Normal
+* Osteoarthritis vs. Rheumatoid arthritis
     
 Depending on the experimental design will use one method or another in Babelomics. For this example, we make a comparison of groups and will choose the ** Expression / Differential Expression / Microarray /  Class comparison option**. It is important to indicate which is the variable that sets  groups (** Select the class to analyse**). Babelomics automatically detects the number of categories that we have and  will offer analysis method for this variable. For example, with two categories will have several options: t-test, limma or fold-change. With three categories: anova or limma.
 
@@ -78,7 +80,7 @@ As we work with pairwise comparisons, Babelomics display the 3 categories (norma
 For each of these three comparisons launch a job to show us the corresponding results of differential expression. The values ​​of the parameters will leave them with what appears by default.
 
 ##### Questions ===
- ** A. In comparison vs. Osteoarthritis Normal using the limma test: **
+** A. In comparison vs. Osteoarthritis Normal using the limma test: **
   - How many differentially expressed genes detected?
   - How are sorted the genes in the heatmap?
   - What is the relationship between statistic **p-value and adj.p-value **?
@@ -90,8 +92,8 @@ For each of these three comparisons launch a job to show us the corresponding re
       * Another option to intersect two sets of identifiers (genes, miRNAs ....) is [Venny](http://bioinfogp.cnb.csic.es/tools/venny/): a tool very useful and easy to use to assess intersections. To do this open each of the two preceding text file with a spreadsheet and select ids genes and paste it into Venny, same for the second file and determines the number of genes that are differentially expressed in both scenarios.
   - Why both methods give different results?
 
- ** B. Can you reproduce the above process for all other comparisons? **
- ** C. Using the method limma what genes are differentially expressed in the two comparisons: Osteoarthritis vs. Normal and Rheumatoid arthritis vs. Normal? **
+** B. Can you reproduce the above process for all other comparisons? **
+** C. Using the method limma what genes are differentially expressed in the two comparisons: Osteoarthritis vs. Normal and Rheumatoid arthritis vs. Normal? **
 
 
 
