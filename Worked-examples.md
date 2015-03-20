@@ -2,7 +2,9 @@ This section shows several worked examples and exercises for Babelomics' set of 
 
 <br>
 
-  *[[Detailed example of analysis of expression data in Babelomics: from raw data to expression differential and functional profiling]]
+  * [[Detailed example of analysis of expression data in Babelomics: from raw data to expression differential and functional profiling]]
+
+<br>
 
   * [Clustering] (https://github.com/babelomics/babelomics/wiki/tutorial-clustering)
 
