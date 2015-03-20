@@ -4,9 +4,9 @@
 We read an article about rheumatoid **arthritis** which states that the etiology of this inflammatory disease is unknown and it would be interesting to characterize at the molecular level to find some key mechanisms to improve their prevention and treatment.
 
 To do this, authors designed an experiment using  **expression arrays**, distinguishing three groups:
-  - Patients with rheumatoid arthritis.
-  - Patients with osteoarthritis.
-  - Healthy people.
+- Patients with rheumatoid arthritis.
+- Patients with osteoarthritis.
+- Healthy people.
  
 We would use the same data expression arrays used by the authors and play the analysis of microarray data.
 
