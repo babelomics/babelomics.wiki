@@ -64,7 +64,7 @@ The input for the **Single Enrichment Analysis** is a list of genes, transcripts
 
     * **Interpro** motifs. You can define a filter with the same parameters as described above in _GOSlim GOA_ section.
 
-    * **Recon**: you can define a filter with the same parameters as described above in _GOSlim GOA_ section.
+    * **Genome-Scale Metabolic Network (Recon)**: you can define a filter with the same parameters as described above in _GOSlim GOA_ section.
 
   * **Your annotations**. This is an useful option for users working on species that our database does not support or that want to use their own annotation.
 
