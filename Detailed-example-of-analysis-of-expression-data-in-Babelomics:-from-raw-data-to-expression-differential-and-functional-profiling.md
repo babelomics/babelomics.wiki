@@ -50,10 +50,10 @@ GSM34402.CEL GSM34402 RA_z RA rheumatoid_arthritis
 
 ##### 1. Processing
 
-  - We upload **data ** in Babelomics. So we got a compressed folder containing all samples. As we download raw data from the GEO repository, we could load it in Babelomics on the "Upload data". Note that the data is from Affymetrix. In the tutorial there are some [clues](https: //github.com/babelomics/babelomics/wiki) to upload data.
-  - To remove systematic variations arising from the measurement process and to obtain a common measure for all chips, will make the **normalization   data** from Processing / Normalization / Microarray One Channel / Affymetrix **. We choose default parameters. ** Would it make sense to normalize data in our experiment into several groups or better all at once in a single process standardization? **
-  - So far the tool does not know which group each array. I would have to say it from ** Processing / Edit **. Here, select the data that we have normalized and generate a new variable called ** class ** (for example) and will include three categories: osteo, reu and normal. [More information  to edit variables](https://github.com/babelomics/babelomics/wiki/Edit).
-  - Before beginning the analysis of differential expression, we would like to explore the data again now that are already normalized. At the begining, we think  patients belonging to each of the three groups listed, showing a regular expression pattern for each group. To verify this, we will make a clustering analysis: 
+- We upload **data ** in Babelomics. So we got a compressed folder containing all samples. As we download raw data from the GEO repository, we could load it in Babelomics on the "Upload data". Note that the data is from Affymetrix. In the tutorial there are some [clues](https: //github.com/babelomics/babelomics/wiki) to upload data.
+- To remove systematic variations arising from the measurement process and to obtain a common measure for all chips, will make the **normalization   data** from Processing / Normalization / Microarray One Channel / Affymetrix **. We choose default parameters. ** Would it make sense to normalize data in our experiment into several groups or better all at once in a single process standardization? **
+- So far the tool does not know which group each array. I would have to say it from ** Processing / Edit **. Here, select the data that we have normalized and generate a new variable called ** class ** (for example) and will include three categories: osteo, reu and normal. [More information  to edit variables](https://github.com/babelomics/babelomics/wiki/Edit).
+- Before beginning the analysis of differential expression, we would like to explore the data again now that are already normalized. At the begining, we think  patients belonging to each of the three groups listed, showing a regular expression pattern for each group. To verify this, we will make a clustering analysis: 
      *** Clustering. From Expression / Clustering**. We select our normalized data. We use default parameters in clustering and select **SOTA** method. Have more detailed information clustering methods in this [link] (https://github.com/babelomics/babelomics/wiki/Tutorial%20Clustering). ** Samples are grouped as we thought before clustering?**  Interpret these results.
 
 
@@ -81,16 +81,16 @@ For each of these three comparisons launch a job to show us the corresponding re
 
 ##### Questions ===
 ** A. In comparison vs. Osteoarthritis Normal using the limma test: **
-  - How many differentially expressed genes detected?
-  - How are sorted the genes in the heatmap?
-  - What is the relationship between statistic **p-value and adj.p-value **?
-  - Change the p-value adjusted and now work with adj.p-value <0.1. How many differentially expressed genes detected?
-  - Again analyzes the difference in expression between the two groups but using **t-test  ** method. How many genes detected as differentially expressed now?
-  - Open the text file with significant results. Do you know each statistical indicators appear? (** Significative results /  Statistic table values**).
-  - Genes differentially expressed, are the same in both methods?. To quantify this intersection there are several ways, both need to use the txt files with significant genes in both jobs (they are in the section **significative results**):
+- How many differentially expressed genes detected?
+- How are sorted the genes in the heatmap?
+- What is the relationship between statistic **p-value and adj.p-value **?
+- Change the p-value adjusted and now work with adj.p-value <0.1. How many differentially expressed genes detected?
+- Again analyzes the difference in expression between the two groups but using **t-test  ** method. How many genes detected as differentially expressed now?
+- Open the text file with significant results. Do you know each statistical indicators appear? (** Significative results /  Statistic table values**).
+- Genes differentially expressed, are the same in both methods?. To quantify this intersection there are several ways, both need to use the txt files with significant genes in both jobs (they are in the section **significative results**):
       * Unload both text files and read from R. The function **intersect ** gets  the common genes.
       * Another option to intersect two sets of identifiers (genes, miRNAs ....) is [Venny](http://bioinfogp.cnb.csic.es/tools/venny/): a tool very useful and easy to use to assess intersections. To do this open each of the two preceding text file with a spreadsheet and select ids genes and paste it into Venny, same for the second file and determines the number of genes that are differentially expressed in both scenarios.
-  - Why both methods give different results?
+- Why both methods give different results?
 
 ** B. Can you reproduce the above process for all other comparisons? **
 ** C. Using the method limma what genes are differentially expressed in the two comparisons: Osteoarthritis vs. Normal and Rheumatoid arthritis vs. Normal? **
@@ -102,13 +102,13 @@ For each of these three comparisons launch a job to show us the corresponding re
 Differential Expression Analysis gives us significant genes for each comparison of interest described above. This information is very useful, but also we would like to know which biological functions are _behind_ these genes and even know if there are groups of genes with a common expression pattern that shares these features.
 
 From the results of differential expression analysis in comparison ** Osteoarthritis  vs. Normal **:
-  - Performs **Single Enrichment Analysis ** in genes that are  UP expressed in **osteoarthritis  **, using biological databases: GO biological process, molecular function GO and GO cellular component. ** Note **: from the results of the analysis of differential expression, you can forward this output directly as input enrichment analysis (** significative results vs. genome top list Send to Single Enrichment tool **). Already in Single Enrichment form, you will have to complete the fields: **organism **  and ** databases** of interest for you. Finally assign a name to the job and launch the job!
+- Perform **Single Enrichment Analysis ** in genes that are  UP expressed in **osteoarthritis  **, using biological databases: GO biological process, molecular function GO and GO cellular component. ** Note **: from the results of the analysis of differential expression, you can forward this output directly as input enrichment analysis (** significative results vs. genome top list Send to Single Enrichment tool **). Already in Single Enrichment form, you will have to complete the fields: **organism **  and ** databases** of interest for you. Finally assign a name to the job and launch the job!
       * Are there functions that are overrepresented in this group of genes UP expressed in osteoarthritis?
       * Repeat enrichment analysis by changing the p-value adjusted to 0.1. Are there significant variations in results?
       *** Interpret graphical representation of the GO biological process **
-   - Perform other enrichment analysis  but this time on the genes that are DOWN expressed in comparison **Osteoarthritis vs. Normal ** using the same databases that were selected in the previous job.
-   - Now prepare another **enrichment analysis **  with a different strategy: we want to know what functions are over-represented when we compare list UP and DOWN genes expressed in ** Osteoarthritis vs.  Normal**. Each of these jobs, assign them a name that is informative because at the end we will have many jobs and provide a clear name we easily find what we are doing.
-   - Finally we do a  **Gene Set Enrichment ** from the results of differential expression  **Osteoarthritis vs.  Normal**. Interpret the results.
-   - Repeat the above analysis for the other two comparisons of interest:
+- Perform other enrichment analysis  but this time on the genes that are DOWN expressed in comparison **Osteoarthritis vs. Normal ** using the same databases that were selected in the previous job.
+- Now prepare another **enrichment analysis **  with a different strategy: we want to know what functions are over-represented when we compare list UP and DOWN genes expressed in ** Osteoarthritis vs.  Normal**. Each of these jobs, assign them a name that is informative because at the end we will have many jobs and provide a clear name we easily find what we are doing.
+- Finally we do a  **Gene Set Enrichment ** from the results of differential expression  **Osteoarthritis vs.  Normal**. Interpret the results.
+- Repeat the above analysis for the other two comparisons of interest:
       * Rheumatoid arthritis vs. Normal
       * Osteoarthritis vs. Rheumatoid arthritis
