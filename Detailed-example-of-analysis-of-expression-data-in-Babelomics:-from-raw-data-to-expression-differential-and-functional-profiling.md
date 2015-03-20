@@ -11,7 +11,7 @@ We would use the same data expression arrays used by the authors and play the an
 
 This is the article (no need to download): [Molecular signatures and new candidates to target the pathogenesis of rheumatoid arthritis] (http://physiolgenomics.physiology.org/content/42A/4/267.long). Physiol Genomics2010 November 29, 42A (4): 267-82.
 
-**Original data ** for the study are in the repository Gene Expression Omnibus, specifically in this [link] (http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE1919 ). You have to download a compressed folder called GSE1919_RAW.tar (takes a while, because it weighs 45.9 Mb). Also you can download in the https://github.com/babelomics/babelomics/wiki/sample_data/rheumatoid_arthritis/rheumatoid_arthritis.zip
+**Raw data** for the study are in the repository Gene Expression Omnibus, specifically in this [link] (http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE1919 ). You have to download a compressed folder called GSE1919_RAW.tar (takes a while, because it weighs 45.9 Mb). Also you can download [here](https://github.com/babelomics/babelomics/wiki/sample_data/rheumatoid_arthritis/rheumatoid_arthritis.zip)
 
 
 ### Objective 
@@ -43,9 +43,8 @@ GSM34402.CEL GSM34402 RA_z RA rheumatoid_arthritis
 ```
 
 ### What is the work plan in Babelomics?
-  * We create an ** user ** in Babelomics.
+  * We create an **user** in Babelomics.
   * Three steps with different processes for each one:
-
 
 ##### 1. Processing
 
