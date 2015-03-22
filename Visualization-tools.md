@@ -6,7 +6,7 @@ Babelomics implements two new advanced options for visualization of omics data. 
 
 ***
 
-# Network Viewer
+## Network Viewer
 
 Network viewer tool takes advantage of [[CellMaps | http://cellmaps.babelomics.org/ ]] and provides a fast and easy to use environment to visualize and edit networks. It comprises 3 components (from the top to the bottom):
 
@@ -68,7 +68,7 @@ The Network Viewer panel displays all the nodes and edges of the network and it 
 
 ***
 
-# Genome browser
+## Genome browser
 
 The genome browser is a module of [[GenomeMaps | http://bioinfo.cipf.es/apps-beta/genome-maps/beta/ ]], a web platform for the visualization of genomic data in chromosomal coordinates implemented by the Babelomics team. Is a fast and user-friendly genome browser that allows real-time navigation along chromosomes and karyotypes of many species, representing different types of data over many types of genomic information. There are numerous pre-configured tracks such as genes, transcripts, SNPs, mutations, miRNA targets, conserved regions or TFBSs.
 
