@@ -1,6 +1,6 @@
 Babelomics integrates some useful visualization tools:
-* [Genome viewer Genome Maps](Visualization-tools#genome-maps):
-* [Network viewer](Visualization-tools#network-viewer):
+* [Genome viewer Genome Maps](Visualization-tools#genome-maps)
+* [Network viewer](Visualization-tools#network-viewer)
 
 ## Genome Viewer
 
@@ -32,7 +32,7 @@ The menu bar has three elements, which takes the three general function menus.
 
 The File menu contains the basic functionality for file management like opening and saving CellMaps **sessions** as .json files and downloading a snapshot of the current network viewer window as an **image**.
 
-![file menu bar]([[images/networkviewer/file.png]])
+![file menu bar](../wiki/images/networkviewer/file.png)
 
 ### Network
 
