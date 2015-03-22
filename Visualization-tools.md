@@ -2,7 +2,9 @@ Babelomics integrates some useful visualization tools:
 * [Genome viewer](Visualization-tools#genome-viewer) to visualize genomic data in chromosomal coordinates.
 * [Network viewer](Visualization-tools#network-viewer) to visualize networks.
 
-## Genome Viewer
+***
+
+# Genome Viewer
 
 GenomeMaps ([link to citation](Visualization-tools#citing-genome-maps)) is a fast and user-friendly genome browser that allows real-time navigation along chromosomes and karyotypes of many species, representing different types of data over many types of genomic information. There are numerous pre-configured tracks such as genes, transcripts, SNPs, mutations, miRNA targets, conserved regions or TFBSs.
 
@@ -10,7 +12,9 @@ GenomeMaps ([link to citation](Visualization-tools#citing-genome-maps)) is a fas
 Medina I., Salavert F., Sanchez R., de Maria A., Alonso R., Escobar P., Bleda M., Dopazo J. **Genome Maps, a new generation genome browser.** _Nucleic Acids Res. 2013 Jul;41(Web Server issue):W41-6. doi: 10.1093/nar/gkt530_ - [NAR](http://nar.oxfordjournals.org/content/41/W1/W41.long) - [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/23748955) - [Google Scholar](https://scholar.google.co.uk/scholar?q=Genome+Maps%2C+a+new+generation+genome+browser&btnG=&hl=en&as_sdt=0%2C5&as_vis=1)
 
 
-## Network Viewer
+***
+
+# Network Viewer
 
 Network viewer tool takes advantage of CellMaps and provides a fast and easy to use environment to visualize and edit networks. It comprises 3 components (from the top to the bottom):
 
