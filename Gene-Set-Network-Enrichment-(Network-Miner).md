@@ -1,10 +1,10 @@
 
 
 * [Input form](gene-set-network-enrichment-(network-miner)#input-form)
-* [Steps](gene-set-network-enrichment#steps)
-* [Interpreting the output results](gene-set-network-enrichment#interpreting-the-output-results)
-* [Worked examples and exercises](gene-set-network-enrichment#worked-examples-and-exercises)
-* [How to cite](gene-set-network-enrichment#how-to-cite)
+* [Steps](gene-set-network-enrichment-(network-miner)#steps)
+* [Interpreting the output results](gene-set-network-enrichment-(network-miner)#interpreting-the-output-results)
+* [Worked examples and exercises](gene-set-network-enrichment-(network-miner)#worked-examples-and-exercises)
+* [How to cite](gene-set-network-enrichment-(network-miner)#how-to-cite)
 
 
 ***
