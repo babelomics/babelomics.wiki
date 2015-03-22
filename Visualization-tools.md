@@ -16,7 +16,7 @@ Medina I., Salavert F., Sanchez R., de Maria A., Alonso R., Escobar P., Bleda M.
 
 # Network Viewer
 
-Network viewer tool takes advantage of CellMaps and provides a fast and easy to use environment to visualize and edit networks. It comprises 3 components (from the top to the bottom):
+Network viewer tool takes advantage of [[CellMaps | http://cellmaps.babelomics.org/ ]] and provides a fast and easy to use environment to visualize and edit networks. It comprises 3 components (from the top to the bottom):
 
 1. **Menu bar**, which has the menus for the three main CellMaps functions.
 2. **Tool bar**, which includes the options for commonly used functions like editing and configuring the network layouts and its elements.
