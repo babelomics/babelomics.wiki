@@ -1,8 +1,8 @@
 Welcome to the **Babelomics** wiki!
 
-**Babelomics** is an integrative platform for the analysis of Transcriptomics, Proteomics and Genomics data with advanced functional profiling. This new version of Babelomics integrates primary (normalization, calls, etc.) and secondary (signatures, predictors, associations, TDTs, clustering, etc.) analysis tools within an environment that allows relating genomic data and/or interpreting them by means of different functional enrichment or gene set methods. Such interpretation is made  using functional definitions, protein-protein interactions...
+Babelomics is an integrative platform for the analysis of Transcriptomics, Proteomics and Genomics data with advanced functional profiling. This new version of Babelomics integrates primary (normalization, calls, etc.) and secondary (signatures, predictors, associations, TDTs, clustering, etc.) analysis tools within an environment that allows relating genomic data and/or interpreting them by means of different functional enrichment or gene set methods. Such interpretation is made  using functional definitions, protein-protein interactions...
 
-**Babelomics** has been extensively re-engineered and now it includes the use of web services and HMTL5 technology features, a new user interface with persistent sessions and a new extended database of gene identifiers. Babelomics is available at http://www.babelomics.org 
+Babelomics has been extensively re-engineered and now it includes the use of web services and HMTL5 technology features, a new user interface with persistent sessions and a new extended database of gene identifiers. Babelomics is available at http://www.babelomics.org 
 
 
 ###**Some rationale about the name...**
@@ -38,7 +38,7 @@ The general pipeline of the **Babelomics** main working areas can be easily visu
 <br>
 
 ## Tutorial
-In the **[tutorial](wiki/Tutorial)** you will learn how to use Babelomics. Tutorial covers main functionalities such as:
+In the [tutorial](wiki/Tutorial) you will learn how to use Babelomics. Tutorial covers main functionalities such as:
 * User interface functionality.
 * Creating an account.
 * WEB forms:  inputs, steps and outputs.
@@ -49,7 +49,7 @@ In the **[tutorial](wiki/Tutorial)** you will learn how to use Babelomics. Tutor
 
 ## Frequently asked questions
 
-You can browse the most typical questions **[FAQ](wiki/FAQ)**. 
+You can browse the most typical questions [FAQ](wiki/FAQ). 
 
 
 
