@@ -1,6 +1,6 @@
 Babelomics integrates some useful visualization tools:
-* [Genome Maps](Visualization-tools#genome-maps):
-* [CellMaps](Visualization-tools#cellmaps):
+* [Genome viewer Genome Maps](Visualization-tools#genome-maps):
+* [Network viewer](Visualization-tools#network-viewer):
 
 ## Genome Viewer
 
