@@ -2,7 +2,7 @@
 Babelomics implements two new advanced options for visualization of omics data. These include:
 
 - [Network viewer](Visualization-tools#network-viewer), for the representation of the results of network analysis, which allows users to customize the results and to produce high quality figures for papers
-- [Genome browser](Visualization-tools#genome-browser), [Genome Maps](http://www.genomemaps.org), to represent SNPs or variants in their genomic context. 
+- [Genome browser](Visualization-tools#genome-browser), to represent SNPs or variants in their genomic context. 
 
 ***
 
@@ -70,7 +70,7 @@ The Network Viewer panel displays all the nodes and edges of the network and it 
 
 # Genome browser
 
-The genome browser is a module of [[GenomeMaps | http://bioinfo.cipf.es/apps-beta/genome-maps/beta/ ]] for the visualization of genomic data in chromosomal coordinates. Is a fast and user-friendly genome browser that allows real-time navigation along chromosomes and karyotypes of many species, representing different types of data over many types of genomic information. There are numerous pre-configured tracks such as genes, transcripts, SNPs, mutations, miRNA targets, conserved regions or TFBSs.
+The genome browser is a module of [[GenomeMaps | http://bioinfo.cipf.es/apps-beta/genome-maps/beta/ ]], a web platform for the visualization of genomic data in chromosomal coordinates implemented by the Babelomics team. Is a fast and user-friendly genome browser that allows real-time navigation along chromosomes and karyotypes of many species, representing different types of data over many types of genomic information. There are numerous pre-configured tracks such as genes, transcripts, SNPs, mutations, miRNA targets, conserved regions or TFBSs.
 
 #### Citing Genome Maps
 Medina I., Salavert F., Sanchez R., de Maria A., Alonso R., Escobar P., Bleda M., Dopazo J. **Genome Maps, a new generation genome browser.** _Nucleic Acids Res. 2013 Jul;41(Web Server issue):W41-6. doi: 10.1093/nar/gkt530_ - [NAR](http://nar.oxfordjournals.org/content/41/W1/W41.long) - [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/23748955) - [Google Scholar](https://scholar.google.co.uk/scholar?q=Genome+Maps%2C+a+new+generation+genome+browser&btnG=&hl=en&as_sdt=0%2C5&as_vis=1)
