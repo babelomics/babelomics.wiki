@@ -6,7 +6,6 @@
 * [Worked examples and exercises](Single-enrichment#worked-examples-and-exercises)
 * [Citing](Single-enrichment#citing)
 
-***
 
 ## Input data
 
