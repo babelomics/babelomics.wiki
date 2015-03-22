@@ -74,7 +74,8 @@ Data are already normalized and ready for differential expression analysis. We w
 * Osteoarthritis vs. Normal
 * Rheumatoid arthritis vs. Normal
 * Osteoarthritis vs. Rheumatoid arthritis
-<br>    
+<br>   
+ 
 Depending on the experimental design will use one method or another in Babelomics. For this example, we make a comparison of groups and will choose the _Expression / Differential Expression / Microarray /  Class comparison option_. It is important to indicate which is the variable that sets  groups (_Select the class to analyse_). Babelomics automatically detects the number of categories that we have and  will offer analysis method for this variable. For example, with two categories will have several options: t-test, limma or fold-change. With three categories: anova or limma.
 
 As we work with pairwise comparisons, Babelomics display the 3 categories (normal, osteo and reu) but we have to  **change to _none_, by clicking the dropdown for one of them**.
@@ -92,8 +93,8 @@ For each of these three comparisons launch a job to show us the corresponding re
 - Again analyzes the difference in expression between the two groups but using **t-test** method. How many genes detected as differentially expressed now?
 - Open the text file with significant results. Do you know each statistical indicators appear? (**Significant results /  Statistic table values**).
 - Genes differentially expressed, are the same in both methods?. To quantify this intersection there are several ways, both need to use the txt files with significant genes in both jobs (they are in the section **significative results**):
-      * Unload both text files and read from R. The function **intersect** gets  the common genes.
-      * Another option to intersect two sets of identifiers (genes, miRNAs ....) is [Venny](http://bioinfogp.cnb.csic.es/tools/venny/): a tool very useful and easy to use to assess intersections. To do this open each of the two preceding text file with a spreadsheet and select ids genes and paste it into Venny, same for the second file and determines the number of genes that are differentially expressed in both scenarios.
+ * Unload both text files and read from R. The function **intersect** gets  the common genes.
+ * Another option to intersect two sets of identifiers (genes, miRNAs ....) is [Venny](http://bioinfogp.cnb.csic.es/tools/venny/): a tool very useful and easy to use to assess intersections. To do this open each of the two preceding text file with a spreadsheet and select ids genes and paste it into Venny, same for the second file and determines the number of genes that are differentially expressed in both scenarios.
 - Why both methods give different results?
 
 **B. Can you reproduce the above process for all other comparisons?**
@@ -108,13 +109,12 @@ Differential Expression Analysis gives us significant genes for each comparison 
 
 From the results of differential expression analysis in comparison **Osteoarthritis  vs. Normal**:
 - Perform **Single Enrichment Analysis** in genes that are  **UP expressed in osteoarthritis**, using biological databases: GO biological process, molecular function GO and GO cellular component. **Note**: from the results of the analysis of differential expression, you can forward this output directly as input enrichment analysis (**significative results vs. genome top list Send to Single Enrichment tool**). Already in Single Enrichment form, you will have to complete the fields: **organism**  and **databases** of interest for you. Finally assign a name to the job and launch the job!
- 
-    * Are there functions that are overrepresented in this group of genes UP expressed in osteoarthritis?
-    * Repeat enrichment analysis by changing the p-value adjusted to 0.1. Are there significant variations in results?
+ * Are there functions that are overrepresented in this group of genes UP expressed in osteoarthritis?
+ * Repeat enrichment analysis by changing the p-value adjusted to 0.1. Are there significant variations in results?
     ***Interpret graphical representation of the GO biological process**
 - Perform other enrichment analysis  but this time on the genes that are DOWN expressed in comparison **Osteoarthritis vs. Normal** using the same databases that were selected in the previous job.
 - Now prepare another **enrichment analysis**  with a different strategy: we want to know what functions are over-represented when we compare list UP and DOWN genes expressed in **Osteoarthritis vs.  Normal**. Each of these jobs, assign them a name that is informative because at the end we will have many jobs and provide a clear name we easily find what we are doing.
 - Finally we do a  **Gene Set Enrichment** from the results of differential expression  **Osteoarthritis vs.  Normal**. Interpret the results.
 - Repeat the above analysis for the other two comparisons of interest:
-   * Rheumatoid arthritis vs. Normal
-   * Osteoarthritis vs. Rheumatoid arthritis
+ * Rheumatoid arthritis vs. Normal
+ * Osteoarthritis vs. Rheumatoid arthritis
