@@ -1,6 +1,6 @@
 Babelomics integrates some useful visualization tools:
-* [Genome viewer](Visualization-tools#genome-viewer)
-* [Network viewer](Visualization-tools#network-viewer)
+* [Genome viewer](Visualization-tools#genome-viewer) to visualize genomic data in chromosomal coordinates.
+* [Network viewer](Visualization-tools#network-viewer) to visualize networks.
 
 ## Genome Viewer
 
