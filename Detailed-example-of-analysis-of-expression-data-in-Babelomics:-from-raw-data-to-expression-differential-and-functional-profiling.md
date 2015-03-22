@@ -110,10 +110,9 @@ Differential Expression Analysis gives us significant genes for each comparison 
 From the results of differential expression analysis in comparison **Osteoarthritis  vs. Normal**:
 - Perform **Single Enrichment Analysis** in genes that are  **UP expressed in osteoarthritis**, using biological databases: GO biological process, molecular function GO and GO cellular component. **Note**: from the results of the analysis of differential expression, you can forward this output directly as input enrichment analysis (**significative results vs. genome top list Send to Single Enrichment tool**). Already in Single Enrichment form, you will have to complete the fields: **organism**  and **databases** of interest for you. Finally assign a name to the job and launch the job!
  * Are there functions that are overrepresented in this group of genes UP expressed in osteoarthritis?
-
  * Repeat enrichment analysis by changing the p-value adjusted to 0.1. Are there significant variations in results?
-
  * **Interpret graphical representation of the GO biological process**
+
 - Perform other enrichment analysis  but this time on the genes that are DOWN expressed in comparison **Osteoarthritis vs. Normal** using the same databases that were selected in the previous job.
 - Now prepare another **enrichment analysis**  with a different strategy: we want to know what functions are over-represented when we compare list UP and DOWN genes expressed in **Osteoarthritis vs.  Normal**. Each of these jobs, assign them a name that is informative because at the end we will have many jobs and provide a clear name we easily find what we are doing.
 - Finally we do a  **Gene Set Enrichment** from the results of differential expression  **Osteoarthritis vs.  Normal**. Interpret the results.
