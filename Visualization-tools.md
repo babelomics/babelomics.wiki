@@ -39,26 +39,26 @@ The toolbar includes the commonly used functions for editing and configuring the
 
 Icon | Name | Description
 :----: | :--: | :--:
-![select mode](../wiki/images/selectmode.png) | Nodes/edges mode  | Select nodes and edges
-![network mode](../wiki/images/networkmode.png) | Network mode  | Move the whole network along the canvas
-![background mode](../wiki/images/backgroundmode.png) | Background mode  | Select and move the background images
-![add](../wiki/images/add.png) | Add mode | Add nodes
-![Join](../wiki/images/join.png) | Join mode | Join nodes by an edge
-![delete](../wiki/images/deletenode.png) | Delete mode  | Delete the selected node / edges
-![Layout](../wiki/images/layout.png) | Layout  | Render the whole graph using different algorithms. Default: force directed
-![select](../wiki/images/select.png) | Select | Select nodes, vertices or both
-![background](../wiki/images/backgroundbar.png) | Background | Change the color of the background, select a predefined image or upload your own image
-![Zoom](../wiki/images/zoombar.png) | Zoom | Increase or decrease the network view
-![node name](../wiki/images/nodename.png) | Node Name | Show and edit the name of the selected node
-![edge name](../wiki/images/edgename.png) | Edge Name | Show and edit the name of the selected edge
-![node shape](../wiki/images/nodeshape.png) | Node Shape | Change the shape of the selected node(s)
-![edge shape](../wiki/images/edgeshape.png) | Edge Shape | Change the shape of the selected edge(s)
-![size](../wiki/images/size.png) | Node fill color & size | Change the color and size of the selected node(s)
-![Stroke size](../wiki/images/strokecolor.png) | Node stroke color & size | Change the border color and size of the selected node(s)
-![Edge size](../wiki/images/linewitdh.png) | Edge fill color & size | Change the color and size of the selected edge(s)
-![Opacity](../wiki/images/opacity.png) | Opacity  | Changes the transparency of the selected node/edge(s)
-![label size](../wiki/images/labelsize.png) | Label size  | Change the font size of the node/edge(s) labels
-![search](../wiki/images/search.png) | Search | Search nodes or edges according the node id or an attribute (ex. node name). Also you can choose the color used to highlight your search (orange by default)
+![select mode](../wiki/images/networkviewer/toolbar/selectmode.png) | Nodes/edges mode  | Select nodes and edges
+![network mode](../wiki/images/networkviewer/toolbar/networkmode.png) | Network mode  | Move the whole network along the canvas
+![background mode](../wiki/images/networkviewer/toolbar/backgroundmode.png) | Background mode  | Select and move the background images
+![add](../wiki/images/networkviewer/toolbar/add.png) | Add mode | Add nodes
+![Join](../wiki/images/networkviewer/toolbar/join.png) | Join mode | Join nodes by an edge
+![delete](../wiki/images/networkviewer/toolbar/deletenode.png) | Delete mode  | Delete the selected node / edges
+![Layout](../wiki/images/networkviewer/toolbar/layout.png) | Layout  | Render the whole graph using different algorithms. Default: force directed
+![select](../wiki/images/networkviewer/toolbar/select.png) | Select | Select nodes, vertices or both
+![background](../wiki/images/networkviewer/toolbar/backgroundbar.png) | Background | Change the color of the background, select a predefined image or upload your own image
+![Zoom](../wiki/images/networkviewer/toolbar/zoombar.png) | Zoom | Increase or decrease the network view
+![node name](../wiki/images/networkviewer/toolbar/nodename.png) | Node Name | Show and edit the name of the selected node
+![edge name](../wiki/images/networkviewer/toolbar/edgename.png) | Edge Name | Show and edit the name of the selected edge
+![node shape](../wiki/images/networkviewer/toolbar/nodeshape.png) | Node Shape | Change the shape of the selected node(s)
+![edge shape](../wiki/images/networkviewer/toolbar/edgeshape.png) | Edge Shape | Change the shape of the selected edge(s)
+![size](../wiki/images/networkviewer/toolbar/size.png) | Node fill color & size | Change the color and size of the selected node(s)
+![Stroke size](../wiki/images/networkviewer/toolbar/strokecolor.png) | Node stroke color & size | Change the border color and size of the selected node(s)
+![Edge size](../wiki/images/networkviewer/toolbar/linewitdh.png) | Edge fill color & size | Change the color and size of the selected edge(s)
+![Opacity](../wiki/images/networkviewer/toolbar/opacity.png) | Opacity  | Changes the transparency of the selected node/edge(s)
+![label size](../wiki/images/networkviewer/toolbar/labelsize.png) | Label size  | Change the font size of the node/edge(s) labels
+![search](../wiki/images/networkviewer/toolbar/search.png) | Search | Search nodes or edges according the node id or an attribute (ex. node name). Also you can choose the color used to highlight your search (orange by default)
 
 ***
 
@@ -71,6 +71,5 @@ The Network Viewer panel displays all the nodes and edges of the network and it 
 ***
 
 For a detailed tutorial of CellMaps functionalities, see  [[CellMaps wiki | https://github.com/opencb/cell-maps/wiki/Documentation]]. Note that Network Viewer integrated in Babelomics only takes the minimum set of functionalities provided by CellMaps to allow a basic visualization and edition of the network. For an advanced use of the networks provided by Babelomics, you can download the network and attributes from the result form in Babelomics and go to http://cellmaps.babelomics.org/
-
 
 
