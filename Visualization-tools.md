@@ -27,7 +27,7 @@ Network viewer tool takes advantage of [[CellMaps | http://cellmaps.babelomics.o
 
 The menu bar has three elements, which takes the three general function menus:
 
-  * File: The File menu contains the basic functionality for file exporting data like downloading a snapshot of the current network viewer window as an **image**. 
+  * File: The File menu contains the basic functionality for file exporting data like downloading networks and snapshots of the current network viewer as an image. 
 ![file menu bar](../wiki/images/networkviewer/file.png)
   * Network: The Network menu allows you to edit your network, to select network elements or change the network layout. 
 ![file menu bar](../wiki/images/networkviewer/network.png)
