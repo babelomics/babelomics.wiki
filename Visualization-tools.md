@@ -26,9 +26,9 @@ The menu bar has three elements, which takes the three general function menus:
   * File: The File menu contains the basic functionality for file exporting data like downloading a snapshot of the current network viewer window as an **image**. 
 ![file menu bar](../wiki/images/networkviewer/file.png)
   * Network: The Network menu allows you to edit your network, to select network elements or change the network layout. 
-![file menu bar](../wiki/images/network.png)
+![file menu bar](../wiki/images/networkviewer/network.png)
   * Attributes: The Attributes menu allows the users to add and edit additional information of the network and its elements. These attributes can be created through the edition box. The attributes assigned to the network elements can used to custom the network visual parameters in the visualization settings box.  
-![attributes menu bar](../wiki/images/attributes.png)
+![attributes menu bar](../wiki/images/networkviewer/attributes.png)
 
 
 ***
