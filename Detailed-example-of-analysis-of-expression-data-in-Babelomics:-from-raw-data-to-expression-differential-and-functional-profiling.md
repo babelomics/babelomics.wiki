@@ -46,9 +46,9 @@ GSM34402.CEL GSM34402 RA_z RA rheumatoid_arthritis
 ### What's the work plan in Babelomics?
 * We create an **user** in Babelomics.
 * Three steps with different processes for each one:
-   *1. Processing
-   *2. Differential Expression Analysis
-   *3. Functional Interpretation
+   * 1. Processing
+   * 2. Differential Expression Analysis
+   * 3. Functional Interpretation
 
 <br>
 ##### 1. Processing
