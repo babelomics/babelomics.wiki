@@ -26,12 +26,16 @@
 - [[Processing]]
 - [[Expression]]
     - [Clustering](Tutorial-Clustering)
-	- [Class Prediction](Tutorial-Class-prediction)
-	- [Diferential expression for arrays](Tutorial-Differential-Expression-for-arrays)
-	- [Diferential expression for RNA-Seq](Tutorial-Differential-Expression-for-RNA-Seq)
+    - [Class Prediction](Tutorial-Class-prediction)
+    - [Diferential expression for arrays](Tutorial-Differential-Expression-for-arrays)
+    - [Diferential expression for RNA-Seq](Tutorial-Differential-Expression-for-RNA-Seq)
 - [[Genomics]]
 - [[Cancer]]
 - [[Functional]]
+    - [FatiGO: Single Enrichment](Single Enrichment)
+    - [LogisticModel: Gene Set Enrichment](Gene Set Enrichment)
+    - [SNOW: Network Enrichment](https://github.com/babelomics/babelomics/wiki/network-enrichment-(snow))
+    - [NetworkMiner: Gene Set Network Enrichment](Functional Gene Set Network Enrichment)
 
 [[Worked examples]]
 ====================
