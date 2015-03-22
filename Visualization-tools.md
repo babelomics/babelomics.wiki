@@ -12,7 +12,7 @@ Network viewer tool takes advantage of [[CellMaps | http://cellmaps.babelomics.o
 
 1. **Menu bar**, which has the menus for the three main CellMaps functions.
 2. **Tool bar**, which includes the options for commonly used functions like editing and configuring the network layouts and its elements.
-3. **Network viewer**, the visualization window that displays the network.
+3. **Viewer panel**, the visualization window that displays the network.
 
 ![NV tool](../wiki/images/networkviewer/tool.png)
 
