@@ -89,7 +89,7 @@ In this section you will find a reminder of the parameters or settings you have 
 
 * When studying **differential expression** under two or more conditions arrays are sorted by class. The first class on the left will be the one that appears first in the specified value of class variable. The second class on the left will be the second one to appear in the selected values of class variable.
 
-* **Network viewer**. *Cell Maps* visualization of the protein network of significant results. You can choose the number of significant UP- or DOWN-regulated genes to show in the *Select number of nodes in the top (resp. bottom) list of the differential expression result* box. Colored nodes represent the significant results, whereas not colored ones represent nodes connected to them directly. You can choose different options to visualize in the tool bar of the embedded application. For further information about how to use Cell Maps, visit the [Cell Maps User Manual](https://github.com/opencb/cell-maps/wiki/User-Manual).
+* **Network viewer**. *Cell Maps* visualization of the protein network of significant results. You can choose the number of significant UP- or DOWN-regulated genes to show in the *Select number of nodes in the top (resp. bottom) list of the differential expression result* box. Colored nodes represent the significant results, whereas not colored ones represent nodes connected to them directly. You can choose different options to visualize in the tool bar of the embedded application. For further information about how to use Cell Maps, visit the [Cell Maps User Manual](https://github.com/babelomics/babelomics/wiki/Visualization-tools#network-viewer).
 
 #### Continue processing
 You can redirect the output data to other Babelomics tools to continue with your specific analysis pipeline. Concretely, you can:
@@ -227,5 +227,4 @@ This is dataset that we used in the worked example 2.
 
 |Go back to the [Worked examples for all tools](https://github.com/babelomics/babelomics/wiki/Worked-examples) page|
 | -----------:|
-
 
