@@ -38,9 +38,6 @@ The menu bar has three elements, which takes the three general function menus:
   * The **Attributes** menu allows the users to add and edit additional information of the network and its elements. These attributes can be created through the edit attributes box. The attributes assigned to the network elements can be used to custom the visual parameters through the visualization settings box.  
 ![attributes menu bar](../wiki/images/networkviewer/attributes.png)
 
-
-***
-
 #### Tool bar
 
 The toolbar includes the commonly used functions for editing and configuring the network, nodes and edges. To see the description of each button, put the mouse pointer over and wait momentarily for a tooltip. The following table describes each of the toolbar buttons.
@@ -67,8 +64,6 @@ Icon | Name | Description
 ![Opacity](../wiki/images/networkviewer/toolbar/opacity.png) | Opacity  | Changes the transparency of the selected node/edge(s)
 ![label size](../wiki/images/networkviewer/toolbar/labelsize.png) | Label size  | Change the font size of the node/edge(s) labels
 ![search](../wiki/images/networkviewer/toolbar/search.png) | Search | Search nodes or edges according the node id or an attribute (ex. node name). Also you can choose the color used to highlight your search (orange by default)
-
-***
 
 #### Viewer panel
 
