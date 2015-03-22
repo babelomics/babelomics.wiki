@@ -29,7 +29,7 @@ The menu bar has three elements, which takes the three general function menus:
 
 #### Tool bar
 
-The toolbar includes the commonly used functions for editing and configuring the network, nodes and edges. To see the description of each button, put the mouse pointer over and wait momentarily for a tooltip. The following table describes each of the toolbar buttons.
+The toolbar includes the commonly used functions for editing and configuring the network, nodes and edges. To see the description of each button, put the mouse pointer over the corner of the button and wait momentarily for a tooltip. The following table describes each of the toolbar buttons.
 
 Icon | Name | Description
 :----: | :--: | :--:
