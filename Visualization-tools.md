@@ -66,7 +66,7 @@ Icon | Name | Description
 
 The Network Viewer panel displays all the nodes and edges of the network and it is used to arrange and navigate around the elements of the network. 
 
-![networkviewer](../wiki/images/networkviewer.png)
+![networkviewer](../wiki/images/networkviewer/networkviewer.png)
 
 ***
 
