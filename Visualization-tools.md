@@ -24,47 +24,21 @@ Network viewer tool takes advantage of CellMaps and provides a fast and easy to 
 
 ### Menu bar
 
-The menu bar has three elements, which takes the three general function menus. 
+The menu bar has three elements, which takes the three general function menus:
 
-![menubar image](https://github.com/opencb/cell-maps/wiki/images/menubar.png)
-
-### File
-
-The File menu contains the basic functionality for file management like opening and saving CellMaps **sessions** as .json files and downloading a snapshot of the current network viewer window as an **image**.
-
+  * File: The File menu contains the basic functionality for file exporting data like downloading a snapshot of the current network viewer window as an **image**. 
 ![file menu bar](../wiki/images/networkviewer/file.png)
-
-### Network
-
-The Network menu allows you to import networks from external databases such as REACTOME, KEGG and IntAct as well as the functionalities to select network elements or change the network layout. 
-
+  * Network: The Network menu allows you to edit your network, to select network elements or change the network layout. 
 ![file menu bar](../wiki/images/network.png)
-
-### Attributes
-
-The Attributes menu allows the users to add and edit additional information of the network and its elements.  These attributes can be imported from an user file, an external database or can be created through 
-the edition box (more information in the [[Loading and editing attributes]] section). The attributes assigned to the network elements can used to custom the network visual parameters. 
-
+  * Attributes: The Attributes menu allows the users to add and edit additional information of the network and its elements. These attributes can be created through the edition box. The attributes assigned to the network elements can used to custom the network visual parameters in the visualization settings box.  
 ![attributes menu bar](../wiki/images/attributes.png)
-
-
-### Analysis
-The Analysis menu allows users to apply extra functionalities to CellMaps, like performing analysis on the network and its attributes (more information in the [[Analysis]] section).
-
-![plugins](../wiki/images/analysis.png)
 
 
 ***
 
+### Tool bar
 
-# Tool bar
-
-The toolbar includes the commonly used functions for editing and configuring the network, nodes and edges. To see the description of each button, put the mouse pointer over and wait momentarily for a tooltip.
-
-![toolbar] (../wiki/images/toolbar.png)
-
-
-The following table describes each of the toolbar buttons.
+The toolbar includes the commonly used functions for editing and configuring the network, nodes and edges. To see the description of each button, put the mouse pointer over and wait momentarily for a tooltip. The following table describes each of the toolbar buttons.
 
 Icon | Name | Description
 :----: | :--: | :--:
@@ -89,22 +63,11 @@ Icon | Name | Description
 ![label size](../wiki/images/labelsize.png) | Label size  | Change the font size of the node/edge(s) labels
 ![search](../wiki/images/search.png) | Search | Search nodes or edges according the node id or an attribute (ex. node name). Also you can choose the color used to highlight your search (orange by default)
 
-
 ***
 
-#Visualization settings box
+### Network Viewer
 
-CellMaps allows the user to configure the visual properties of the network elements (either nodes and edges) by assigning a direct parameter value (default) or creating a visual style dependent on the attributes associated to the network elements (attribute dependent). You will find a full description of these functionalities in the [[Network and attributes visualization]] section.
-
-![Visualization settings](../wiki/images/visualizationsettings2.png)
-
-
-***
-
-
-# Network Viewer
-
-The Network Viewer Pane displays all the nodes and edges of the network and it is used to arrange and navigate around the elements of the network. The bottom right rectangle indicates the section of the network  displayed in the network viewer window.
+The Network Viewer panel displays all the nodes and edges of the network and it is used to arrange and navigate around the elements of the network. 
 
 ![networkviewer](../wiki/images/networkviewer.png)
 
