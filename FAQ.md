@@ -1,7 +1,7 @@
 
 ##### Can I work with Babelomics if I am an anonymous user?
-Yes, you can. Babelomics engine allows to run and keep jobs from non-logged users. However, all anonymous jobs are deleted every day.
- 
+Yes, you can. Babelomics engine allows to run and keep jobs from non-logged users. 
+
 <br><br>
 
 #####  Can I view and recover my jobs if I am an anonymous user?
