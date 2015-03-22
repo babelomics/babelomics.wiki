@@ -1,6 +1,7 @@
 
 ##### Can I work with Babelomics if I am an anonymous user?
-Yes, you can. Babelomics engine allow to receive jobs from non-logged users.
+Yes, you can. Babelomics engine allows to run and keep jobs from non-logged users. However, all anonymous jobs are deleted every day.
+ 
 <br><br>
 
 #####  Can I view and recover my jobs if I am an anonymous user?
@@ -17,5 +18,5 @@ Verify that you have configured your browser to allow pop up windows. You don't 
 <br><br>
 
 #####Can I save my results in a zip/tar.gz file?
-Not really, but you can save table information in txt format, and download some kind of files. Babelomics offers a visualization scheme which is oriented to a pagination/navigation of the results that extremely reduces the used memory of your internet browser and the amount of retrieved data from the server-side. This framework matches with a typical client-server architecture that difficult offering an static client-alone version of the results in a html format. This feature will be addressed in future versions of Babelomics.
+Not really, but you can save table information in txt format. Babelomics offers a visualization scheme which is oriented to a pagination/navigation of the results that extremely reduces the used memory of your internet browser and the amount of retrieved data from the server-side. This framework matches with a typical client-server architecture that do not allows an static client-alone version of the results in a html format. This feature will be addressed in future versions of Babelomics.
 <br><br>
