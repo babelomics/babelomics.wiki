@@ -66,11 +66,11 @@ Icon | Name | Description
 
 The Network Viewer panel displays all the nodes and edges of the network and it is used to arrange and navigate around the elements of the network. 
 
-![networkviewer](../wiki/images/networkviewer.png)
+![networkviewer](../wiki/images/networkviewer/networkviewer.png)
 
 ***
 
-For a detailed tutorial of CellMaps functionalities, see go to CellMaps wiki [[https://github.com/opencb/cell-maps/wiki/Documentation]]. Note that Network Viewer integrated in Babelomics only takes the minimum set of functionalities provided by CellMaps to allow a basic visualization and edition of the network. For an advanced use of the networks provided by Babelomics, you can download the network and attributes from the result form in Babelomics and go to http://cellmaps.babelomics.org/
+For a detailed tutorial of CellMaps functionalities, see  [[CellMaps wiki | https://github.com/opencb/cell-maps/wiki/Documentation]]. Note that Network Viewer integrated in Babelomics only takes the minimum set of functionalities provided by CellMaps to allow a basic visualization and edition of the network. For an advanced use of the networks provided by Babelomics, you can download the network and attributes from the result form in Babelomics and go to http://cellmaps.babelomics.org/
 
 
 
