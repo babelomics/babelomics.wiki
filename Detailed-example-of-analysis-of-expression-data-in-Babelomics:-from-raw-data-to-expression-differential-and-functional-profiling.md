@@ -44,7 +44,7 @@ GSM34402.CEL GSM34402 RA_z RA rheumatoid_arthritis
 ```
 
 ### What's the work plan in Babelomics?
-* We create an **user** in Babelomics.
+* We create an **user** in Babelomics (to save all jobs).
 * Three steps with different processes for each one:
    * 1. Processing
    * 2. Differential Expression Analysis
@@ -111,10 +111,10 @@ From the results of differential expression analysis in comparison **Osteoarthri
 - Perform **Single Enrichment Analysis** in genes that are  **UP expressed in osteoarthritis**, using biological databases: GO biological process, molecular function GO and GO cellular component. **Note**: from the results of the analysis of differential expression, you can forward this output directly as input enrichment analysis (**significative results vs. genome top list Send to Single Enrichment tool**). Already in Single Enrichment form, you will have to complete the fields: **organism**  and **databases** of interest for you. Finally assign a name to the job and launch the job!
  * Are there functions that are overrepresented in this group of genes UP expressed in osteoarthritis?
  * Repeat enrichment analysis by changing the p-value adjusted to 0.1. Are there significant variations in results?
-    ***Interpret graphical representation of the GO biological process**
+ * **Interpret graphical representation of the GO biological process**
 - Perform other enrichment analysis  but this time on the genes that are DOWN expressed in comparison **Osteoarthritis vs. Normal** using the same databases that were selected in the previous job.
 - Now prepare another **enrichment analysis**  with a different strategy: we want to know what functions are over-represented when we compare list UP and DOWN genes expressed in **Osteoarthritis vs.  Normal**. Each of these jobs, assign them a name that is informative because at the end we will have many jobs and provide a clear name we easily find what we are doing.
 - Finally we do a  **Gene Set Enrichment** from the results of differential expression  **Osteoarthritis vs.  Normal**. Interpret the results.
 - Repeat the above analysis for the other two comparisons of interest:
- * Rheumatoid arthritis vs. Normal
- * Osteoarthritis vs. Rheumatoid arthritis
+ * Rheumatoid arthritis vs. Normal.
+ * Osteoarthritis vs. Rheumatoid arthritis.
