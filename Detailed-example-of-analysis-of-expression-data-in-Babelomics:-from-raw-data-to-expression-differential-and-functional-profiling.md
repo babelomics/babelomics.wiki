@@ -1,7 +1,7 @@
 <br>
 ### Introduction
 
-We read an article about rheumatoid **arthritis** which states that the etiology of this inflammatory disease is unknown and it would be interesting to characterize at the molecular level to find some key mechanisms to improve their prevention and treatment.
+We have read an article about **rheumatoid arthritis** which indicates that the etiology of this inflammatory disease is unknown and it would be interesting to characterize at the molecular level to find some key mechanisms to improve their prevention and treatment.
 
 To do this, authors designed an experiment using  **expression arrays**, distinguishing three groups:
 - Patients with rheumatoid arthritis.
@@ -12,17 +12,17 @@ We would use the same data expression arrays used by the authors and play the an
 
 This is the article (no need to download): [Molecular signatures and new candidates to target the pathogenesis of rheumatoid arthritis] (http://physiolgenomics.physiology.org/content/42A/4/267.long). Physiol Genomics2010 November 29, 42A (4): 267-82.
 
-**Raw data** for the study are in the repository Gene Expression Omnibus, specifically in this [link] (http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE1919 ). You have to download a compressed folder called GSE1919_RAW.tar (takes a while, because it weighs 45.9 Mb). Also you can download [here](https://github.com/babelomics/babelomics/wiki/sample_data/rheumatoid_arthritis/rheumatoid_arthritis.zip)
+**Raw data** for the study are in the repository Gene Expression Omnibus, specifically in this [link] (http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE1919 ). You have to download a compressed folder called GSE1919_RAW.tar (takes a while, because it weighs 45.9 Mb). Also you can download [here](https://github.com/babelomics/babelomics/wiki/sample_data/rheumatoid_arthritis/rheumatoid_arthritis.zip).
 
 
 ### Objective 
 
-Performing a bioinformatic analysis of expression data [Babelomics] (http://bioinfo.cipf.es/apps-beta/babelomics/5.0.0/) designed to show that genes are differentially expressed between groups of subjects listed above . We are also interested in the functional interpretation of the results.
+Performing a bioinformatic analysis of expression data [Babelomics] (http://bioinfo.cipf.es/apps-beta/babelomics/5.0.0/) designed to show that genes are differentially expressed between groups of subjects listed above. We are also interested in the functional interpretation of the results.
 
 
 ### Data
 
-We have data for 15 subjects. 5 for each of the defined groups: normal, osteoarthritis and rheumatoid arthritis. The following table shows the group for each sample (microarray). The platform array is **Affymetrix**:
+We have data for 15 subjects. 5 for each of the defined groups: normal, osteoarthritis and rheumatoid arthritis. The following table shows the group for each sample (microarray). The platform array was **Affymetrix**:
 
 ```
 id samplename filename CLASS disease
@@ -43,11 +43,14 @@ GSM34401.CEL GSM34401 RA_y RA rheumatoid_arthritis
 GSM34402.CEL GSM34402 RA_z RA rheumatoid_arthritis
 ```
 
-### What is the work plan in Babelomics?
+### What's the work plan in Babelomics?
 * We create an **user** in Babelomics.
 * Three steps with different processes for each one:
+   *1. Processing
+   *2. Differential Expression Analysis
+   *3. Functional Interpretation
 
-
+<br>
 ##### 1. Processing
 
 - We upload **data ** in Babelomics. So we got a compressed folder containing all samples. As we download raw data from the GEO repository, we could load it in Babelomics on the "Upload data". Note that the data is from Affymetrix. In the tutorial there are some [clues](https: //github.com/babelomics/babelomics/wiki) to upload data.
@@ -63,7 +66,7 @@ Some more questions:
 
 
 
- 
+<br>
 ##### 2. Differential expression analysis
 
 Data are already normalized and ready for differential expression analysis. We would like to find genes differentially expressed in the following comparisons:
@@ -97,7 +100,7 @@ For each of these three comparisons launch a job to show us the corresponding re
 
 
 
-
+<br>
 ##### 3. Functional Interpretation of results
 Differential Expression Analysis gives us significant genes for each comparison of interest described above. This information is very useful, but also we would like to know which biological functions are _behind_ these genes and even know if there are groups of genes with a common expression pattern that shares these features.
 
