@@ -1,9 +1,4 @@
 
-
-<p align="center">
-  <img /> [[images/logo.png|width=90px]]
-</p>
-
 Welcome to the **Babelomics** wiki!
 
 Babelomics is an integrative platform for the analysis of Transcriptomics, Proteomics and Genomics data with advanced functional profiling. This new version of Babelomics integrates primary (normalization, calls, etc.) and secondary (signatures, predictors, associations, TDTs, clustering, etc.) analysis tools within an environment that allows relating genomic data and/or interpreting them by means of different functional enrichment or gene set methods. Such interpretation is made  using functional definitions, protein-protein interactions...
@@ -19,6 +14,10 @@ _"The universe (which others call the Library) is composed of an indefinite and 
 
 Such infinite library would contain any possible book, but also infinite non-sense combinations of letters. Finding the real books among the pile of meaningless texts is an excellent metaphor of the challenge that constitutes the extraction information out of the flood of data in the post-genomic era. Babelomics offers different procedures to manage, analyze and interpret genomic data within the proper statistical frame.
 
+
+<p align="center">
+  <img /> [[images/logo.png|width=90px]]
+</p>
 <br>
 
 ## Babelomics structure
