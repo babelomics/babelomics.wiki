@@ -72,9 +72,12 @@ _MCN selected size_ tells you the position of the last protein from your ranked 
 [[images/networkminer/output/test.png]]
 
 
-* **Network viewer:** The selected MCN is presented in a network viewer box. Note that the nodes from your list are rounded and coloured in grey, whereas the external nodes added as intermediate are squares with white color.
+* **Network viewer:** The selected MCN is presented in the a Network Viewer box. Go [[here | Visualization-tools#network-viewer]] for a detailed documentation of this visualization tool. Briefly, by using the network toolbar, you can select nodes or edges and change its visual properties such as the color, size, shape, etc. For a detailed information on how to use the network viewer, you can have a look at the [network viewer documentation](Visualization-tools#network-viewer). 
+__Note that the nodes from your list are rounded and coloured in grey, whereas the external nodes added as intermediate are squares with white color__.
 [[images/networkminer/output/viewer.png]]
-By using the network toolbar, you can select nodes or edges and change its visual properties such as the color, size, shape, etc. For a detailed information on how to use the network viewer, you can have a look at the [network viewer toolbar](https://github.com/opencb/cell-maps/wiki/User-Manual#tool-bar) documentation. The network viewer is a module of [CellMaps](http://cellmaps.babelomics.org/), a web platform for visualising biological networks developed in our lab. Then, if you aim to integrate the subnetwork obtained in this analysis with additional data from a more sophisticated and complex study, you can download the subnetwork (result_mcn.sif file), the protein attributes (result_mcn_interactors.txt) and move to [CellMaps](http://cellmaps.babelomics.org/) to continue your analysis. 
+
+
+The network viewer is a module of [CellMaps](http://cellmaps.babelomics.org/), a web platform for visualising biological networks developed in our lab. Then, if you aim to integrate the subnetwork obtained in this analysis with additional data from a more sophisticated and complex study, you can download the subnetwork (result_mcn.sif file), the protein attributes (result_mcn_interactors.txt) and move to [CellMaps](http://cellmaps.babelomics.org/) to continue your analysis. 
 
 * **Interactors information** Finally you will see a table with information regarding your genes/transcripts/proteins in the MCN. The topological values account for the subnetwork represented in the network viewer (that is, the MCN). In the 'list' column you have the information telling you which protein is from your list or is an external intermediate.
 [[images/snow/output/inter_box.png]]
