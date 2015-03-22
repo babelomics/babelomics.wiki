@@ -117,4 +117,5 @@ From the results of differential expression analysis in comparison **Osteoarthri
 - Finally we do a  **Gene Set Enrichment** from the results of differential expression  **Osteoarthritis vs.  Normal**. Interpret the results.
 - Repeat the above analysis for the other two comparisons of interest:
  * Rheumatoid arthritis vs. Normal.
- * Osteoarthritis vs. Rheumatoid arthritis.
+
+ * Osteoarthritis vs. Rheumatoid arthritis.
