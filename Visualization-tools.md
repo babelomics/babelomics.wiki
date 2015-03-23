@@ -76,6 +76,12 @@ When analysing genomic data with Babelomics, results will generally show a table
 
 ![results](../wiki/images/genomebrowser/results_view.png)
 
+The **table view** will show a list of the significant variants obtained in your analysis and some other relevant information such as position, statistic, p-value and odds ratio.
+
+The **genome browser** will show you these variants in the genomic context.
+
+Both panels are connected and synchronized so that clicking in a variant listed in the table view will locate the genome browser in this exact position.
+
 
 
 #### Citing Genome Maps
