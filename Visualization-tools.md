@@ -98,7 +98,7 @@ The Tool bar contains the necessary functions to tune the visualization. The ava
 | ![karyotype](../wiki/images/genomebrowser/ocb-icon-karyotype.png) | Karyotype | Activate or inactivate Karyotype view |
 | ![chromosome](../wiki/images/genomebrowser/ocb-icon-chromosome.png) | Chromosome | Activate or inactivate Chromosome view |
 | ![region](../wiki/images/genomebrowser/ocb-icon-region.png) | Region overview | Activate or inactivate Region overview |
-| ![zoom](../wiki/images/genomebrowser/ocb-icon-zoom.png) | Region overview | Activate or inactivate Region overview |
+| ![zoom](../wiki/images/genomebrowser/ocb-icon-zoom.png) | Zoom | Zoom in or out. Click on the middle bar to set zoom at the desired level. Click "+" or "-" to slowly increase or decrease the level of zoom. Select "100" to set the zoom at the maximum level (sequence view) or "0" to set the zoom a the farthest view |
 | ![region](../wiki/images/genomebrowser/ocb-icon-region.png) | Region overview | Activate or inactivate Region overview |
 | ![region](../wiki/images/genomebrowser/ocb-icon-region.png) | Region overview | Activate or inactivate Region overview |
 
