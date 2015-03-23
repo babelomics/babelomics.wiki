@@ -105,6 +105,9 @@ The Tool bar contains the necessary functions to tune the visualization. The ava
 | ![collapse](../wiki/images/genomebrowser/ocb-icon-collapse.png) | Collapse/Expand | Collapse or expand tracks to fit contents |
 
 #### Region overview
+In this track users can see a distant representation of the region they are exploring. Only genes are shown in this panel. The name of every gene is specified together with the corresponding strand, indicated with the sign **<** for reverse or **>** for forward, and its biotype between brackets. Genes are coloured by biotype.
+
+Dragging and dropping in the _Region overview_ will update the _Region in detail_ panel.
 
 ![region overview](../wiki/images/genomebrowser/region_overview.png)
 
