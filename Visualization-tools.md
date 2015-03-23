@@ -98,9 +98,11 @@ The Tool bar contains the necessary functions to tune the visualization. The ava
 | ![karyotype](../wiki/images/genomebrowser/ocb-icon-karyotype.png) | Karyotype | Activate or inactivate Karyotype view |
 | ![chromosome](../wiki/images/genomebrowser/ocb-icon-chromosome.png) | Chromosome | Activate or inactivate Chromosome view |
 | ![region](../wiki/images/genomebrowser/ocb-icon-region.png) | Region overview | Activate or inactivate Region overview |
-| ![zoom](../wiki/images/genomebrowser/ocb-icon-zoom.png) | Zoom | Zoom in or out. Click on the middle bar to set zoom at the desired level. Click "+" or "-" to slowly increase or decrease the level of zoom. Select "100" to set the zoom at the maximum level (sequence view) or "0" to set the zoom a the farthest view |
+| ![zoom](../wiki/images/genomebrowser/ocb-icon-zoom.png) | Zoom | Zoom in or out. Click on the middle bar to set zoom at the desired level. Click **+** or **-** to slowly increase or decrease the level of zoom. Select **100** to set the zoom at the maximum level (sequence view) or **0** to set the zoom a the farthest view |
 | ![window size](../wiki/images/genomebrowser/ocb-icon-ws.png) | Window size | Specify how big must be the detailed region window in bp |
 | ![position](../wiki/images/genomebrowser/ocb-icon-region-text.png) | Region box | Specify the region or position to examine. Format: `Chr:Start-End` for regions or `Chr:Position` for positions |
+| ![move](../wiki/images/genomebrowser/ocb-icon-move.png) | Move | Move across the region. Use **<** or **>** to move slowly upstream or downstream respectively. Use **<<** or **>>** to move faster. Alternatively, users can use the mouse to move the region by clicking and draging |
+| ![collapse](../wiki/images/genomebrowser/ocb-icon-collapse.png) | Collapse/Expand | Collapse or expand tracks to fit contents |
 
 #### Citing Genome Maps
 Medina I., Salavert F., Sanchez R., de Maria A., Alonso R., Escobar P., Bleda M., Dopazo J. **Genome Maps, a new generation genome browser.** _Nucleic Acids Res. 2013 Jul;41(Web Server issue):W41-6. doi: 10.1093/nar/gkt530_ - [NAR](http://nar.oxfordjournals.org/content/41/W1/W41.long) - [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/23748955) - [Google Scholar](https://scholar.google.co.uk/scholar?q=Genome+Maps%2C+a+new+generation+genome+browser&btnG=&hl=en&as_sdt=0%2C5&as_vis=1)
