@@ -1,4 +1,4 @@
-
+**SNOW**. The tool is like the conventional enrichment test where a group of genes or proteins (such as a group of gene that are differentially expressed when compared in a case/control study), is analysed to see if they represent any biological process. Network Enrichment tool (also known as SNOW) extracts and evaluates the cooperative behavior of a list of selected proteins/genes using the interactome as scaffold. The difference is that here we introduce the protein-protein interaction data into the functional profiling of genomic data. For more information see Network Enrichment.
 
 * [Input form](network-enrichment-(snow)#input-data)
 * [Steps](network-enrichment-(snow)#steps)
