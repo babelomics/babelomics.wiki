@@ -93,8 +93,8 @@ The **genome browser** can be divided in different sections:
 
 The Tool bar contains the necessary functions to tune the visualization. The available functions are described in the following table:
 
-Icon          | Name           | Description  
-:-----------: |----------------| -------------
+Icon          | Name   | Description  
+:-----------: |:------:| :----------:
 ![karyotype](../wiki/images/genomebrowser/ocb-icon-karyotype.png) | Karyotype | Activate or inactivate Karyotype view 
 ![chromosome](../wiki/images/genomebrowser/ocb-icon-chromosome.png) | Chromosome | Activate or inactivate Chromosome view 
 ![region](../wiki/images/genomebrowser/ocb-icon-region.png) | Region overview | Activate or inactivate Region overview 
