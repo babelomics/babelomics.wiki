@@ -91,12 +91,16 @@ The **genome browser** can be divided in different sections:
 
 ### Tool bar
 
+The Tool bar contains the necessary functions to tune the visualization. The available functions are described in the following table:
+
 | Icon          | Name           | Description  |
 | :-----------: |----------------| --------------|
 | ![karyotype](../wiki/images/genomebrowser/ocb-icon-karyotype.png) | Karyotype | Activate or inactivate Karyotype view |
 | ![chromosome](../wiki/images/genomebrowser/ocb-icon-chromosome.png) | Chromosome | Activate or inactivate Chromosome view |
 | ![region](../wiki/images/genomebrowser/ocb-icon-region.png) | Region overview | Activate or inactivate Region overview |
-
+| ![zoom](../wiki/images/genomebrowser/ocb-icon-zoom.png) | Region overview | Activate or inactivate Region overview |
+| ![region](../wiki/images/genomebrowser/ocb-icon-region.png) | Region overview | Activate or inactivate Region overview |
+| ![region](../wiki/images/genomebrowser/ocb-icon-region.png) | Region overview | Activate or inactivate Region overview |
 
 #### Citing Genome Maps
 Medina I., Salavert F., Sanchez R., de Maria A., Alonso R., Escobar P., Bleda M., Dopazo J. **Genome Maps, a new generation genome browser.** _Nucleic Acids Res. 2013 Jul;41(Web Server issue):W41-6. doi: 10.1093/nar/gkt530_ - [NAR](http://nar.oxfordjournals.org/content/41/W1/W41.long) - [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/23748955) - [Google Scholar](https://scholar.google.co.uk/scholar?q=Genome+Maps%2C+a+new+generation+genome+browser&btnG=&hl=en&as_sdt=0%2C5&as_vis=1)
