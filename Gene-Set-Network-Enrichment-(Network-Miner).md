@@ -1,4 +1,4 @@
-**NetworkMiner**. As the previous tool, this one introduces protein-protein interaction data in the functional profiling of high-throughput experiments results. The method detects gene sets (forming a protein-protein interaction subnetwork) that are consistently associated to high or low values in a ranked list of genes. For more information see Gene Set Network Enrichment .
+**NetworkMiner**. As SNOW, this one introduces protein-protein interaction data in the functional profiling of high-throughput experiments results. The method detects gene sets (forming a protein-protein interaction subnetwork) that are consistently associated to high or low values in a ranked list of genes. For more information see Gene Set Network Enrichment .
 
 * [Input form](gene-set-network-enrichment-(network-miner)#input-form)
 * [Steps](gene-set-network-enrichment-(network-miner)#steps)
