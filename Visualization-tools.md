@@ -105,13 +105,20 @@ The Tool bar contains the necessary functions to tune the visualization. The ava
 | ![collapse](../wiki/images/genomebrowser/ocb-icon-collapse.png) | Collapse/Expand | Collapse or expand tracks to fit contents |
 
 #### Region overview
+
 In this track users can see a distant representation of the region they are exploring. Only genes are shown in this panel. The name of every gene is specified together with the corresponding strand, indicated with the sign **<** for reverse or **>** for forward, and its biotype between brackets. Genes are coloured by biotype.
 
 Dragging and dropping in the _Region overview_ will update the _Region in detail_ panel.
 
 ![region overview](../wiki/images/genomebrowser/region_overview.png)
 
-#### Region on detail
+#### Region in detail
+
+This panel contains detailed genetic information for the explored region. An orange vertical stripe indicates the centre of the region. When a variant is clicked in the [Table view](Visualization-tools#genome-browser#table-view) the vertical stripe indicates the exact position for this variant. This panel is divided into three different sections or tracks:
+
+1. **Sequence track**,
+2. **Gene track**
+3. **SNP track**
 
 ![region in detail](../wiki/images/genomebrowser/region_detail.png)
 
