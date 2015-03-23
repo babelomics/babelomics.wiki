@@ -100,7 +100,7 @@ The Tool bar contains the necessary functions to tune the visualization. The ava
 | ![region](../wiki/images/genomebrowser/ocb-icon-region.png) | Region overview | Activate or inactivate Region overview |
 | ![zoom](../wiki/images/genomebrowser/ocb-icon-zoom.png) | Zoom | Zoom in or out. Click on the middle bar to set zoom at the desired level. Click "+" or "-" to slowly increase or decrease the level of zoom. Select "100" to set the zoom at the maximum level (sequence view) or "0" to set the zoom a the farthest view |
 | ![window size](../wiki/images/genomebrowser/ocb-icon-ws.png) | Window size | Specify how big must be the detailed region window in bp |
-| ![position](../wiki/images/genomebrowser/ocb-icon-position-text.png) | Region box | Specify the region or position to examine. Format: `Chr:Start-End` for regions or `Chr:Position` for positions |
+| ![position](../wiki/images/genomebrowser/ocb-icon-region-text.png) | Region box | Specify the region or position to examine. Format: `Chr:Start-End` for regions or `Chr:Position` for positions |
 
 #### Citing Genome Maps
 Medina I., Salavert F., Sanchez R., de Maria A., Alonso R., Escobar P., Bleda M., Dopazo J. **Genome Maps, a new generation genome browser.** _Nucleic Acids Res. 2013 Jul;41(Web Server issue):W41-6. doi: 10.1093/nar/gkt530_ - [NAR](http://nar.oxfordjournals.org/content/41/W1/W41.long) - [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/23748955) - [Google Scholar](https://scholar.google.co.uk/scholar?q=Genome+Maps%2C+a+new+generation+genome+browser&btnG=&hl=en&as_sdt=0%2C5&as_vis=1)
