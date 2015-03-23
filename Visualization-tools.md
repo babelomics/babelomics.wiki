@@ -106,9 +106,11 @@ The Tool bar contains the necessary functions to tune the visualization. The ava
 
 #### Region overview
 
+![region overview](../wiki/images/genomebrowser/region_overview.png)
 
 #### Region on detail
 
+![region in detail](../wiki/images/genomebrowser/region_detail.png)
 
 
 #### Citing Genome Maps
