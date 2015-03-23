@@ -1,3 +1,6 @@
+**FatiScan** or **LogisticModel**. Gene set methods are much more sensitive than single enrichment methods in detecting gene sets (defined as sets of genes with a common annotation) with a collective behavior in a genomic experiment. This method very efficiently detects gene sets (functional annotations) that are consistently associated to high or low values in a ranked list of genes. For further information about these topics see Gene Set Enrichment.
+
+
 * [Input data](Gene-Set-Enrichment#input-data)
 * [Steps](Gene-Set-Enrichment#steps)
 * [Interpreting the output results](Gene-Set-Enrichment#interpreting-the-output-results)
