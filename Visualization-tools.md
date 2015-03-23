@@ -114,10 +114,10 @@ Dragging and dropping in the _Region overview_ will update the _Region in detail
 
 #### Region in detail
 
-This panel contains detailed genetic information for the explored region. An orange vertical stripe indicates the centre of the region. When a variant is clicked in the [Table view](Visualization-tools#genome-browser#table-view) the vertical stripe indicates the exact position for this variant. This panel is divided into three different sections or tracks:
+This panel contains detailed genetic information for the explored region. An orange vertical stripe indicates the centre of the region. When a variant is clicked in the [Table view](Visualization-tools#genome-browser) the vertical stripe indicates the exact position for this variant. This panel is divided into three different sections or tracks:
 
-1. **Sequence track**,
-2. **Gene track**
+1. **Sequence track**, when using high levels of zoom, it shows the genomic sequence where every base is coloured differently, otherwise, it will only show the bp corresponding to the first and the last position showed in the region and the one in the middle. 
+2. **Gene track**, 
 3. **SNP track**
 
 ![region in detail](../wiki/images/genomebrowser/region_detail.png)
