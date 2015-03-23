@@ -76,6 +76,18 @@ When analysing genomic data with Babelomics, results will generally show a table
 
 ![results](../wiki/images/genomebrowser/results_view.png)
 
+* The **table view** will show a list of the significant variants obtained in your analysis and some other relevant information such as position, statistic, p-value and odds ratio.
+* The **genome browser** will show you these variants in the genomic context.
+
+Both panels are connected and synchronized so that clicking in a variant listed in the table view will locate the genome browser in this exact position.
+
+The **genome browser** can be divided in different sections:
+
+1. **Tool bar**, containing functions to configure the visialization, navigate through the genome, zoom and activate and inactivate panels.
+2. **Region overview**, a distant representation of the region of interest.
+3. **Region in detail**, a close visualization of the region of interest and other relevant information.
+
+![results](../wiki/images/genomebrowser/genome_browser.png)
 
 
 #### Citing Genome Maps
