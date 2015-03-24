@@ -117,8 +117,8 @@ Dragging and dropping in the _Region overview_ will update the _Region in detail
 This panel contains detailed genetic information for the explored region. An orange vertical stripe indicates the centre of the region. When a variant is clicked in the [Table view](Visualization-tools#genome-browser) the vertical stripe indicates the exact position for this variant. This panel is divided into three different sections or tracks:
 
 1. **Sequence track**, when using high levels of zoom, it shows the genomic sequence where every base is coloured differently, otherwise, it will only show the bp corresponding to the first and the last position showed in the region and the one in the middle. 
-2. **Gene track**, 
-3. **SNP track**
+2. **Gene track**, shows genes and transcripts in detail. Solid rectangles represent genes which are coloured by biotype. transcripts are drawn below the gene as small rectangles (exons) and lines (introns). Coloured exons represent coding regions.
+3. **SNP track**, when using high levels of zoom, it indicates the location of known single nucleotide variants (SNPs), otherwise, it shows a histogram summarising the amount of SNPs in this region.
 
 ![region in detail](../wiki/images/genomebrowser/region_detail.png)
 
