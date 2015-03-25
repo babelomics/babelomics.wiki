@@ -172,8 +172,8 @@ There are many situations in which the comparison of two lists of genes answers 
 
 The simplest use of the tool is to have a quick look at the functional processes where a set of genes take part of. The list of genes submitted is going to be analysed against the rest of the genome to obtain significance of the GO terms or other sets abundance.
 
-  - Here you can find the corresponding **[file](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/enrichment_analysis/fatigo_example.1.txt)**, for this worked example, containing a list of genes of Saccharomyces cerevisiae. Save this file to your desktop or local directory and upload it to Babelomics as an idlist type of data.
-  - Create a new project (e.g. workedExample1) and start a new Enrichment Analysis job in the Functional analysis >> Single enrichment analysis section of the tools.
+  - Here you can find the corresponding **[file](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/enrichment_analysis/fatigo_example.1.txt)**, for this worked example, containing a list of genes of Saccharomyces Cerevisiae. Save this file to your desktop or local directory and upload it to Babelomics as an idlist type of data.
+  - Create a new project (e.g. worked_example1) and start a new Enrichment Analysis job in the Functional analysis >> Single enrichment analysis section of the tools.
   - Choose the Id List vs. Rest of genome option.
   - Choose as List1 the data you already upload.
   - In the Options section choose Over-represented terms in List1 as we want to compare the functions of our list of genes against de rest of the genome. As we already know our list of genes we are sure that contains no duplicates but is better to make it sure or apply a duplicate management option.
@@ -200,7 +200,7 @@ Submit other jobs playing around with other parameters: Gene Ontology database, 
 Identically to the previous worked example, Enrichment Analysis can be used to check more functional information as InterPro or Genome-Scale Metabolic Network terms.
 
   - Here you can find the corresponding **[file](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/enrichment_analysis/fatigo_example.2.txt)**, for the second worked example, containing a list of genes of Homo sapiens. Save this file to your desktop or local directory and upload it as an gene - idlist data type.
-  - Create a new project (e.g. workedExample2) and start a new Enrichment Analysis job in the Functional analysis » Single enrichment analysis section of the tools.
+  - Create a new project (e.g. worked_Example2) and start a new Enrichment Analysis job in the Functional analysis » Single enrichment analysis section of the tools.
   - Choose the Id List vs. Rest of genome option.
   - Choose as List1 the data you already upload.
   - In the Options section choose Over-represented terms in List1 as we want to compare the functions of our list of genes against de rest of the genome. As we already know our list of genes we are sure that contains no duplicates but is better to make it sure or apply a duplicate management option.
@@ -222,7 +222,7 @@ Afterwards, launch more jobs choosing other or more databases at a time and chan
 
 Let us exemplify the application of Enrichment Analysis with a classical example. We use the data from Chu et al. (1998), The Transcriptional Program of Sporulation in Budding Yeast, Science, 282, 699-705 and cluster the genes according to their expression patterns. We choose a cluster of co-expressing genes and check the hypothesis of "genes of similar function will tend to co-express".
 
-  - The files for the third worked example correspond to a **[cluster of co-expressing genes](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/enrichment_analysis/sporulation_clu42.txt)** and **[the rest of genes in the experiment](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/enrichment_analysis/sporulation_all_but_clu42.txt)** of Saccharomyces cerevisiae. Save both files to your desktop or local directory and upload it as an gene - idlist data type.
+  - The files for the third worked example correspond to a **[cluster of co-expressing genes](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/enrichment_analysis/sporulation_clu42.txt)** and **[the rest of genes in the experiment](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/enrichment_analysis/sporulation_all_but_clu42.txt)** of Saccharomyces Cerevisiae. Save both files to your desktop or local directory and upload it as an gene - idlist data type.
   - Create a new project (e.g. sporulation) and start a new Enrichment Analysis job in the Functional analysis » Single enrichment analysis section of the tools.
   - Choose the Id List vs. Id List option.
   - Choose as List1 the data **sporulation_clus42** and as List2 **sporulation_all_but_clus42** you already upload.
