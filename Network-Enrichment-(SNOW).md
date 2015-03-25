@@ -79,17 +79,34 @@ The network viewer is a module of [CellMaps](http://cellmaps.babelomics.org/), a
 
 ## Worked examples and exercises
 
-Here are several examples of lists of genes selected to differentiate two samples in different experiments. The description of the experiment is given.
+Here are several examples of lists of genes selected to differentiate two samples in different experiments. The description of the experiment is given:
+
+|Example number|Dataset|Description|
+|--------------|:------|:---------:|
+|1|{{:images:snow:brca1_overexp_up.txt|brca1_overexp_up}} |Upregulated by induction of exogenous BRCA1 in EcR-293 cells|
+|2|{{:images:snow:brca1_overexp_dn.txt|brca1_overexp_dn}} |Downregulated by induction of exogenous BRCA1 in EcR-293 cells|
+|3|{{:images:snow:serum_fibroblast_cellcycle.txt|serum_fibroblast_cellcycle}} |Cell-cycle dependent genes regulated following exposure to serum in a variety of human fibroblast cell lines|
+|4|{{:images:snow:ageing_brain_dn.txt|ageing_brain_dn}} |Age-downregulated in the human frontal cortex|
+|5|{{:images:snow:brca1_sw480_up.txt|brca1_sw480_up}} |Up-regulated by infection of human colon adenocarcinoma cells (SW480) with Ad-BRCA1, versus Ad-LacZ control|
+|6|{{:images:snow:et743_resist_dn.txt|et743_resist_dn}} |Down-regulated in two Et-743-resistant cell lines (chondrosarcoma and ovarian carcinoma) compared to sensitive parental lines|
+|7|{{:images:snow:hematop_stem_all_up.txt|hematop_stem_all_up}} |Up-regulated in populations of human hematopoietic stem cells (CD34+/CD38-/Lin-) from bone marrow, umbilical cord blood, and peripheral blood stem-progenitor cells, compared to the stem cell-depleted population (CD34+/[CD38/Lin++])|
+|8|{{:images:snow:oldage_dn.txt|oldage_dn}} |Downregulated in fibroblasts from old individuals, compared to young|
+|9|{{:images:snow:brca2_brca1_up.txt|brca2_brca1_up}} |Genes up-regulated in BRCA2-linked breast tumors, relative to BRCA1-linked tumors |
+|10|{{:images:snow:hdaci_colon_cur2hrs_up.txt|hdaci_colon_cur2hrs_up}} |Upregulated by curcumin at 2 hrs in SW260 colon carcinoma cells|
+|11|{{:images:snow:p21_p53_any_dn.txt|p21_p53_any_dn}} |Down-regulated at any timepoint (4-24 hrs) following ectopic expression of p21 (CDKN1A) in OvCa cells, p53-dependent|
+
+
 
 The SNOW parameters used to perform the analyses were:
 
 * Define your input data: _One list_
+* Species: _Homo sapiens_
 * Interactome confidence: _Curated_
 * Allow one external intermediate in the subnetwork: _Yes_
 * Nature of the lists: _Genes_ 
 
 
-Donwload the lists and perform your own _Network Enrichment analyses_ choosing same or different parameters.
+Download the lists and perform your own _Network Enrichment analyses_ choosing same or different parameters.
 
 
 
