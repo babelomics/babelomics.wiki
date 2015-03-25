@@ -53,7 +53,7 @@ If you have a non-ranked list of genes or proteins, because you have already pre
 
 ## Interpreting the output results
 
-Gene Set Network Analysis looks for significant subnetworks of protein-protein interactions within a **list of ranked genes/proteins** to find out their possible role as a protein complex, as a signalling pathway, etc. Specifically, the tool subdivides the ranked list into a sequence of additives partitions. For any partition Network Miner maps the proteins onto the interactome scaffold and finds the Minimum Connected Network (MCN). The partition of interest is the sublist that provides a new protein capable to improve the connectivity of the subnetwork formed by the precedent proteins. This can be identified through the relative maxima for a parameter that account for the connectivity of proteins in the MCN (average nodes per component). These relative maxima are used to select the MCNs of interest and, for each of them, a score is calculated (a balance between the connectivity of the network and the position in the ranked). This score account how well you subnetwork represents a top ranked proteins in your ranked list as well as how interconnected are them. Based on the score, we select the MCN of interest and obtain a p-value that accounts how likely is to expect such MCN by chance. MCN p-value is obtained by comparing the MCNs selected versus 1000 random MCNs with the same number of proteins/genes (which corrects the effect of size). 
+Gene Set Network Analysis looks for significant subnetworks of protein-protein interactions within a **list of ranked genes/proteins** to find out their possible role as a protein complex, as a signalling pathway, etc. Specifically, the tool subdivides the ranked list into a sequence of additives partitions. For any partition Network Miner maps the proteins onto the interactome scaffold and finds the Minimum Connected Network (MCN). The partition of interest is the sublist that provides a new protein capable to improve the connectivity of the subnetwork formed by the precedent proteins. This can be identified through the relative maxima for a parameter that account for the connectivity ofWorked examples and exercises proteins in the MCN (average nodes per component). These relative maxima are used to select the MCNs of interest and, for each of them, a score is calculated (a balance between the connectivity of the network and the position in the ranked). This score account how well you subnetwork represents a top ranked proteins in your ranked list as well as how interconnected are them. Based on the score, we select the MCN of interest and obtain a p-value that accounts how likely is to expect such MCN by chance. MCN p-value is obtained by comparing the MCNs selected versus 1000 random MCNs with the same number of proteins/genes (which corrects the effect of size). 
 
 The program also offers the option of defining, a part from the ranked list, **seed genes** (optional). These seed genes are genes known to be associated with the phenotype of interest and the tool analyses the network relationship between you ranked list and them. In this second type of analysis, the selection procedure is the same than describe above, but keeping always the seed molecules within the list i.e. the ranked list of n molecules is subdivided into a sequence of additives partitions that always contains the seed list.
 
@@ -94,6 +94,8 @@ Once you have identified your MCN within your ranked list, next step is to descr
 
 
 ##Worked examples and exercises
+
+asdfs
 
 
 ## How to cite
