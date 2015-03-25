@@ -108,9 +108,9 @@ You can redirect the output data to other Babelomics tools to continue with your
 
 
 ### Worked examples and exercises
-### Worked Examples 
+#### A.  Worked Examples 
 
-#### Example 1.   Rheumatoid Arthritis and Osteoarthritis Study 
+##### Example 1.   Rheumatoid Arthritis and Osteoarthritis Study 
 
 * Download the data from the {{:example_data:rheumatoid_arthritis:arthritis_rma.txt|Rheumatoid Arthritis dataset}}. Open the file with a text editor and see how it looks like. This data correspond to  15 samples from two conditions: disease and control.
 
@@ -140,7 +140,7 @@ In the **output file** as well as in the **image**, genes are ranked according t
 
 
 
-#### Example 2. Molecular Apocrine Breast Tumor  
+##### Example 2. Molecular Apocrine Breast Tumor  
 
 Download the data from the {{:example_data:apocrine_rma.txt|Molecular Apocrine Breast Tumor dataset}}. Open the file with a text editor and see how it looks like.
 This data correspond to **49 tumors** of breast cancer patients. The tumors are classified into 3 **classes**: apocrine, basal and luminal.
@@ -161,9 +161,9 @@ Genes are ranked according to the significance of the differential expression am
 
 
 
-### Exercises 
+#### B. Exercises 
 
-#### Exercise 1.  Aged Muscle Dataset 
+##### Exercise 1.  Aged Muscle Dataset 
 
   *Download the data from [here](). Open the file with a text editor and see how it looks like. 
 
@@ -196,7 +196,7 @@ v Redirect some of the results to FatiGO or FatiScan (the only parameters you ne
 
 
 
-#### Exercise 2. Molecular Apocrine Breast Tumor Dataset 
+##### Exercise 2. Molecular Apocrine Breast Tumor Dataset 
 
 This is dataset that we used in the worked example 2. 
 
