@@ -95,7 +95,30 @@ Once you have identified your MCN within your ranked list, next step is to descr
 
 ## Worked examples and exercises
 
-asdfs
+We downloaded a microarray experiment from [GEO GDS715](http://www.ncbi.nlm.nih.gov/geo/). It describes a set of Acute Myeloid Leukemia (AML) samples treated with a panel of compounds inducing, with different success, their differentiation to mature cells. The gene expression data of each AML sample treated with a compound was compared to the expression data of the negative controls, AML cells and AML cells treated with compounds that do not alter gene expression. For the comparison between both conditions, we applied a Student t-test to every pair of classes: AML+compound and control.
+
+The output of Expression Differencial Analysis is a set of lists of genes, sorted by the t statistic or, in other words, by their importance in the difference between the compound action versus AML status. Then we wanted to give different functional annotation to these lists using Gene Set Network Enrichment.
+
+Examples of Gene Set Network Enrichment input list files:
+
+1. **[AML + sulmazole](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/sulmazole/input_file.txt)**
+1. **[AML + fluorouridine](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/fluorouridine/input_file.txt)**
+1. **[AML + phenanthroline](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/phenanthroline/input_file.txt)**
+
+For each input list file, create a new project (e.g. AML_sulmazole) and start a new Gene Set Network Enrichment Analysis job in the Functional analysis >> Gene Set Network Enrichment  section of the tools.
+
+* Define your input file
+* Nature of the lists: _Genes_ 
+* Choose the organism: _Homo sapiens_ 
+* Interactome confidence: _Curated_
+* Sort ranked list:  _Descending_  (checking the order of your rank)
+* Allow one external intermediate in the subnetwork: _Yes_
+* Submit the job: press the _launch_ button  
+
+
+
+
+<br>
 
 
 ## How to cite
