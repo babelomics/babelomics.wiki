@@ -77,9 +77,30 @@ The network viewer is a module of [CellMaps](http://cellmaps.babelomics.org/), a
 * **Interactors information** Finally you will see a table with information regarding your genes/transcripts/proteins in the MCN (test 2). The topological values account for the subnetwork represented in the network viewer (that is, the MCN). In the 'list' column you have the information telling you which protein is from your list or is an external intermediate.
 [[images/snow/output/inter_box.png]]
 
+## Worked examples and exercises
+
+Here are several examples of lists of genes selected to differentiate two samples in different experiments. The description of the experiment is given.
+
+The SNOW parameters used to perform the analyses were:
+
+    * Define your input data: _One list_
+    * Interactome confidence: _Curated_
+    * Allow one external intermediate in the subnetwork: _Yes_
+    * Nature of the lists: _Genes_ 
+
+
+Donwload the lists and perform your own _Network Enrichment analyses_ choosing same or different parameters.
+
+
+
+
+
+
+
 ## Citing
 
 * Minguez P, Götz S, Montaner D, Al-Shahrour F, Dopazo J. (2009). SNOW, a web-based tool for the statistical analysis of protein-protein interaction networks. Nucleic Acids Res. 37(Web Server issue):W109-14. [pdf](http://www.bork.embl.de/~paniagua/papers/snow_paper.pdf) - [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/19454602?dopt=Abstract)
+
 
 
 ***
