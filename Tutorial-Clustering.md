@@ -120,8 +120,8 @@ For each type of clustering method used, Babelomics will provide a graphical rep
 ### Worked examples and exercises
 
 #### A. Online example
-* Go to the Babelomics page and select the Clustering option from the Expression menu.
-* Press the online example and you will see how the parameters and form fields are now filled. As you can notice, this example is prepared to perform a clustering analysis on genes(rows) and conditions(columns) using the K-means algorithm with 5 sample-clusters and 15 gene-clusters. Here, the selected distance is Euclidean (square).
+* Go to the Babelomics page and select the _Clustering option_ from the _Expression menu_.
+* Press the online example and you will see how the parameters and form fields are now filled. As you can notice, this example is prepared to perform a clustering analysis on genes (rows) and conditions (columns) using the K-means algorithm with 5 sample-clusters and 15 gene-clusters. Here, the selected distance is Euclidean (square).
 * Press _Launch job_, and wait for your job to be finished.
 * When the process finishes, a new blue job is shown at the right side of the web page. Press it to check your results.
 
