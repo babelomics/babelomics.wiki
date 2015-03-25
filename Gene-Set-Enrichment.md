@@ -4,7 +4,7 @@ Gene set methods are much more sensitive than single enrichment methods in detec
 * [Input data](Gene-Set-Enrichment#input-data)
 * [Steps](Gene-Set-Enrichment#steps)
 * [Interpreting the output results](Gene-Set-Enrichment#interpreting-the-output-results)
-* [Worked examples and exercises](Gene-Set-Enrichment#worked-examples-and-exercises)
+* **[Worked examples and exercises](Gene-Set-Enrichment#worked-examples-and-exercises)**
 * [Citing](Gene-Set-Enrichment#citing)
 
 ***
