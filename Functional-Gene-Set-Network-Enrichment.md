@@ -93,6 +93,9 @@ Once you have identified your MCN within your ranked list, next step is to descr
    * **Network Enrichment Analysis (SNOW)** The SNOW default analysis tests for over/under-representation of topological parameters in the subnetwork compared against the same interactome, allowing the same number of external nodes selected in Network Miner analysis. The input list to SNOW tool is the sublist selected in Network Miner, including isolates nodes. If external nodes have been incorporated in Network Miner, SNOW input list will not include them in order to preserve the same characteristics than Network Mine analysis.
 
 
+## Worked examples and exercises
+
+
 ## How to cite
 
 * Discovering the hidden sub-network component in a ranked list of genes or proteins derived from genomic experiments. García-Alonso L, Alonso R, Vidal E, Amadoz A, de María A, Minguez P, Medina I, Dopazo J. Nucleic Acids Res. 2012 Nov 1;40(20):e158 - [Pubmed](http://www.ncbi.nlm.nih.gov/pubmed/22844098)  - [NAR](http://nar.oxfordjournals.org/content/40/20/e158.long) - [Google Scholar](https://scholar.google.es/scholar?hl=en&q=Discovering+the+hidden+sub-network+component+in+a+ranked+list+of+genes+or+proteins+derived+from+genomic+experiments&btnG=&as_sdt=1%2C5&as_sdtp=)
