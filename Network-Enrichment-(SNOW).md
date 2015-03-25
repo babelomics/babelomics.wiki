@@ -3,7 +3,7 @@
 * [Input form](network-enrichment-(snow)#input-data)
 * [Steps](network-enrichment-(snow)#steps)
 * [Interpreting the output results](network-enrichment-(snow)#interpreting-the-output-results)
-* [Worked examples and exercises](network-enrichment-(snow)#worked-examples-and-exercises)
+* **[Worked examples and exercises](network-enrichment-(snow)#worked-examples-and-exercises)**
 * [Citing](network-enrichment-(snow)#citing)
 
 
