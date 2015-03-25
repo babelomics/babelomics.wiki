@@ -1,9 +1,9 @@
-
+**NetworkMiner**. As SNOW, this one introduces protein-protein interaction data in the functional profiling of high-throughput experiments results. The method detects gene sets (forming a protein-protein interaction subnetwork) that are consistently associated to high or low values in a ranked list of genes. For more information see Gene Set Network Enrichment.
 
 * [Input form](functional-gene-set-network-enrichment#input-form)
 * [Steps](functional-gene-set-network-enrichment#steps)
 * [Interpreting the output results](functional-gene-set-network-enrichment#interpreting-the-output-results)
-* [Worked examples and exercises](functional-gene-set-network-enrichment#worked-examples-and-exercises)
+* **[Worked examples and exercises](functional-gene-set-network-enrichment#worked-examples-and-exercises)**
 * [How to cite](functional-gene-set-network-enrichment#how-to-cite)
 
 
