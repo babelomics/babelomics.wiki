@@ -106,6 +106,8 @@ Examples of Gene Set Network Enrichment input list files:
 1. **[AML + phenanthroline](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/phenanthroline/input_file.txt)**
 
 For each input list file, create a new project (e.g. AML_sulmazole) and start a new Gene Set Network Enrichment Analysis job in the Functional analysis >> Gene Set Network Enrichment  section of the tools.
+Theses are the steps:
+
 
 * Define your input file
 * Nature of the lists: _Genes_ 
