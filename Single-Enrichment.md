@@ -3,7 +3,7 @@
 * [Input data](Single-enrichment#input-data)
 * [Steps](Single-enrichment#steps)
 * [Interpreting the output results](Single-enrichment#interpreting-the-output-results)
-* [Worked examples and exercises](Single-enrichment#worked-examples-and-exercises)
+* **[Worked examples and exercises](Single-enrichment#worked-examples-and-exercises)**
 * [Citing](Single-enrichment#citing)
 
 
