@@ -83,10 +83,10 @@ Here are several examples of lists of genes selected to differentiate two sample
 
 The SNOW parameters used to perform the analyses were:
 
-    * Define your input data: _One list_
-    * Interactome confidence: _Curated_
-    * Allow one external intermediate in the subnetwork: _Yes_
-    * Nature of the lists: _Genes_ 
+* Define your input data: _One list_
+* Interactome confidence: _Curated_
+* Allow one external intermediate in the subnetwork: _Yes_
+* Nature of the lists: _Genes_ 
 
 
 Donwload the lists and perform your own _Network Enrichment analyses_ choosing same or different parameters.
