@@ -62,9 +62,9 @@ Here you can download some example datasets to work with different analysis modu
 
 <br>
 
-**2. Human Embryonic Stem Cells Under Hypoxia Conditions**
-
+#####2. Human Embryonic Stem Cells Under Hypoxia Conditions
 A time course study. 16 Agilent one-color arrays.
+
 
 - [sample_data/hypoxia/development_agilent_quantiles.txt](sample_data/hypoxia/development_agilent_quantiles.txt)
 - [sample_data/hypoxia/development_design.xls](sample_data/hypoxia/development_design.xls)
