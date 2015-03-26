@@ -27,7 +27,17 @@ Available Data for Examples
 ------------------------------
 
 **Network enrichment**:
-- [sample_data/ranked/fluorouridine.txt](sample_data/ranked/fluorouridine.txt)
+- [sample_data/snow/ageing_brain_dn.txt](sample_data/snow/ageing_brain_dn.txt)
+- [sample_data/snow/brca1_overexp_dn.txt](sample_data/snow/brca1_overexp_dn.txt)
+- [sample_data/snow/brca1_overexp_up.txt](sample_data/snow/brca1_overexp_up.txt)
+- [sample_data/snow/brca1_sw480_up.txt](sample_data/snow/brca1_sw480_up.txt)
+- [sample_data/snow/brca2_brca1_up.txt](sample_data/snow/brca2_brca1_up.txt)
+- [sample_data/snow/et743_resist_dn.txt](sample_data/snow/et743_resist_dn.txt)
+- [sample_data/snow/hdaci_colon_cur2hrs_up.txt](sample_data/snow/hdaci_colon_cur2hrs_up.txt)
+- [sample_data/snow/hematop_stem_all_up.txt](sample_data/snow/hematop_stem_all_up.txt)
+- [sample_data/snow/oldage_dn.txt](sample_data/snow/oldage_dn.txt)
+- [sample_data/snow/p21_p53_any_dn.txt](sample_data/snow/p21_p53_any_dn.txt)
+- [sample_data/snow/serum_fibroblast_cellcycle.txt](sample_data/snow/serum_fibroblast_cellcycle.txt)
 
 
 ------------------------------
