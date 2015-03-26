@@ -2,13 +2,13 @@ Available Data for Examples
 
 
 ------------------------------
-Clustering:
+**Clustering**:
 - [sample_data/clustering/fibro.txt](sample_data/clustering/fibro.txt)
 - [sample_data/clustering/random_array.txt](sample_data/clustering/random_array.txt)
 - [sample_data/clustering/zebrafish_embryo.txt](sample_data/clustering/zebrafish_embryo.txt)
 
 ------------------------------
-Single Enrichment:
+**Single enrichment**:
 - [sample_data/enrichment_analysis/diauxic.txt](sample_data/enrichment_analysis/diauxic.txt)
 - [sample_data/enrichment_analysis/fatigo_apoptosis.txt](sample_data/enrichment_analysis/fatigo_apoptosis.txt)
 - [sample_data/enrichment_analysis/fatigo_chr19.txt](sample_data/enrichment_analysis/fatigo_chr19.txt)
@@ -18,6 +18,9 @@ Single Enrichment:
 - [sample_data/enrichment_analysis/init_genes_cluster2.txt](sample_data/enrichment_analysis/init_genes_cluster2.txt)
 - [sample_data/enrichment_analysis/sporulation_all_but_clu42.txt](sample_data/enrichment_analysis/sporulation_all_but_clu42.txt)
 - [sample_data/enrichment_analysis/sporulation_clu42.txt](sample_data/enrichment_analysis/sporulation_clu42.txt)
+
+------------------------------
+**Gene set enrichment and & Gene set network enrichment**:
 
 ------------------------------
 
