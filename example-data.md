@@ -21,8 +21,9 @@ Available Data for Examples
 
 ------------------------------
 **Network enrichment**:
-- [sample_data/clustering/fibro.txt](sample_data/clustering/fibro.txt)
-
+- [sample_data/ranked/fluorouridine.txt](sample_data/ranked/fluorouridine.txt)
+- [sample_data/ranked/phenanthroline.txt](sample_data/ranked/phenanthroline.txt)
+- [sample_data/ranked/sulmazole.txt](sample_data/ranked/sulmazole.txt)
 ------------------------------
 
 **Gene set enrichment and & Gene set network enrichment**:
