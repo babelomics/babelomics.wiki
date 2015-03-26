@@ -65,12 +65,10 @@ Here you can download some example datasets to work with different analysis modu
 #####2. Human Embryonic Stem Cells Under Hypoxia Conditions
 A time course study. 16 Agilent one-color arrays.
 
-- [norm](sample_data/hypoxia/development_agilent_quantiles.txt):
-
-- [sample_data/hypoxia/development_agilent_quantiles.txt](sample_data/hypoxia/development_agilent_quantiles.txt): using **agilent** background correction and **quantiles** between array normalization.  **Tab** delimited **text** file. (8.000 genes)
-- [sample_data/hypoxia/development_design.xls](sample_data/hypoxia/development_design.xls)
-- [sample_data/hypoxia/hypoxia_sampleinfo.txt](sample_data/hypoxia/hypoxia_sampleinfo.txt): Classification information of each sample (array). In a **tab** delimited **text** file.
-- [sample_data/hypoxia/hypoxia.zip](sample_data/hypoxia/hypoxia.zip):  **16** [[Agilent]] arrays. [[raw data|Raw data]] files + **sample information** are provided in a **zip** file. (143 MB).
+- [Raw data](sample_data/hypoxia/hypoxia.zip):  **16** [[Agilent]] arrays. [[raw data|Raw data]] files + **sample information** are provided in a **zip** file. (143 MB).
+- [Design of experiment](sample_data/hypoxia/development_design.xls)
+- [Sample information](sample_data/hypoxia/hypoxia_sampleinfo.txt): classification information of each sample (array). In a **tab** delimited **text** file.
+- [Normalized data](sample_data/hypoxia/development_agilent_quantiles.txt): using **agilent** background correction and **quantiles** between array normalization.  **Tab** delimited **text** file. (8.000 genes)
 
 <br>
 
