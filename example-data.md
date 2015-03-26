@@ -67,12 +67,22 @@ A time course study. 16 Agilent one-color arrays.
 <br>
 
 
-#####2.     
+#####2.  Peripheral Blood Mononuclear Cells After Maternal Separation
+Two class comparison using two color microarray with a common reference design. 10 GenePix GPR two color expression arrays from van [Heerden et al.](http://bioinfo.cipf.es/node/730)
 
-- [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_rma.txt](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_rma.txt)
-- [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_sampleinfo.txt](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_sampleinfo.txt)
-- [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer.zip](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer.zip)
+- [Raw data](sample_data/mononuclear_cells/mononuclear_cells.zip)
+- [Sample information](sample_data/mononuclear_cells/mononuc_cells_sampleinfo.txt)
+- [Design of experiment]
+- [Normalized data]
 
+
+- [Sample information](sample_data/mononuclear_cells/mononuc_cells_sampleinfo.txt)
+- [Raw data](sample_data/mononuclear_cells/mononuc_cells.zip)
+- [Normalized data](sample_data/mononuclear_cells/mononuclear_cells_normexp_printtiploess_quantiles.txt)
+- [Sample information](sample_data/mononuclear_cells/mononuclear_cells_sampleinfo.txt)
+- [Sample information](sample_data/mononuclear_cells/mononuclearcells_sampleinfo.txt)
+
+   
 <br>
 
 
@@ -80,30 +90,30 @@ A time course study. 16 Agilent one-color arrays.
 
 _Three class comparison_. 15 Affymetrix expression arrays from two disease conditions and a control. Data taken from [GEO GSE1786](http:_www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE1786).
 
-**Rheumatoid Arthritis and Osteoarthritis Study
 - [Raw data](sample_data/rheumatoid_arthritis/rheumatoid_arthritis.zip): 15 Affymetrix U133A raw data files (CEL files) + sample information are provided in a zip file. (46 MB).
-
-
-- [Sample information](sample_data/rheumatoid_arthritis/rheumatoid_arthritis_sampleinfo.txt): Array classification in a tab delimited text file.
+- [Sample information](sample_data/rheumatoid_arthritis/rheumatoid_arthritis_sampleinfo.txt): array classification in a tab delimited text file.
 - [Design of experiment](sample_data/rheumatoid_arthritis/arthritis_design.xls)
-- [Sample information](sample_data/rheumatoid_arthritis/arthritis_rma.txt):Array classification in a tab delimited text file.
 - [Normalized data](sample_data/rheumatoid_arthritis/rheumatoid_arthritis_rma.txt): using rma method. Tab delimited text file.
-
-
-
-
-
-- [sample_data/mononuclear_cells/mononuc_cells_sampleinfo.txt](sample_data/mononuclear_cells/mononuc_cells_sampleinfo.txt)
-- [sample_data/mononuclear_cells/mononuc_cells.zip](sample_data/mononuclear_cells/mononuc_cells.zip)
-- [sample_data/mononuclear_cells/mononuclear_cells_normexp_printtiploess_quantiles.txt](sample_data/mononuclear_cells/mononuclear_cells_normexp_printtiploess_quantiles.txt)
-- [sample_data/mononuclear_cells/mononuclear_cells_sampleinfo.txt](sample_data/mononuclear_cells/mononuclear_cells_sampleinfo.txt)
-- [sample_data/mononuclear_cells/mononuclearcells_sampleinfo.txt](sample_data/mononuclear_cells/mononuclearcells_sampleinfo.txt)
-- [sample_data/mononuclear_cells/mononuclear_cells.zip](sample_data/mononuclear_cells/mononuclear_cells.zip)
 
 <br>
 
+#####4. Gene Expression in Healthy Trained and Sedentary Males
 
+- [sample_data/trained_sedentary/trained_sedentary_rma.txt](sample_data/trained_sedentary/trained_sedentary_rma.txt)
+- [sample_data/trained_sedentary/trained_sedentary_sampleinfo.txt](sample_data/trained_sedentary/trained_sedentary_sampleinfo.txt)
+- [sample_data/trained_sedentary/trained_sedentary.zip](sample_data/trained_sedentary/trained_sedentary.zip)
 
+<br>
+
+#####5. Apocrine Breast Cancer Tumours
+
+- [sample_data/apocrine_tumours/apocrine_tumours_rma.txt](sample_data/apocrine_tumours/apocrine_tumours_rma.txt)
+- [sample_data/apocrine_tumours/apocrine_tumours_sampleinfo.txt](sample_data/apocrine_tumours/apocrine_tumours_sampleinfo.txt)
+- [sample_data/apocrine_tumours/apocrine_tumours.zip](sample_data/apocrine_tumours/apocrine_tumours.zip)
+
+<br>
+
+#####6. Pulmonary Sarcoidosis
 
 - [sample_data/pulmonary_sarcoidosis/rma_sarcoidosis.txt](sample_data/pulmonary_sarcoidosis/rma_sarcoidosis.txt)
 - [sample_data/pulmonary_sarcoidosis/sarcoidosis_gse16538_sampleinfo.txt](sample_data/pulmonary_sarcoidosis/sarcoidosis_gse16538_sampleinfo.txt)
@@ -112,13 +122,12 @@ _Three class comparison_. 15 Affymetrix expression arrays from two disease condi
 
 
 
+<br>
 
-- [sample_data/trained_sedentary/trained_sedentary_rma.txt](sample_data/trained_sedentary/trained_sedentary_rma.txt)
-- [sample_data/trained_sedentary/trained_sedentary_sampleinfo.txt](sample_data/trained_sedentary/trained_sedentary_sampleinfo.txt)
-- [sample_data/trained_sedentary/trained_sedentary.zip](sample_data/trained_sedentary/trained_sedentary.zip)
+#####7. Hypophariyngeal cancer
+
+- [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_rma.txt](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_rma.txt)
+- [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_sampleinfo.txt](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_sampleinfo.txt)
+- [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer.zip](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer.zip)
 
 
-
-- [sample_data/apocrine_tumours/apocrine_tumours_rma.txt](sample_data/apocrine_tumours/apocrine_tumours_rma.txt)
-- [sample_data/apocrine_tumours/apocrine_tumours_sampleinfo.txt](sample_data/apocrine_tumours/apocrine_tumours_sampleinfo.txt)
-- [sample_data/apocrine_tumours/apocrine_tumours.zip](sample_data/apocrine_tumours/apocrine_tumours.zip)
