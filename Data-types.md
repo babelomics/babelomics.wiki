@@ -27,7 +27,7 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
      * [[PED_MAPzipped]]
      * [[VCF 4.0]] 
 
-After uploading data in Babelomics, **is possible to change the kind of bioformat?**?.  Yes, you only have to select this data and _edit Bioformat_ to change it:
+After uploading data in Babelomics, **is possible to change the kind of bioformat?**.  Yes, you only have to select this data and _edit Bioformat_ to change it:
 
 
 
