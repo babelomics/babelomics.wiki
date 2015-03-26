@@ -29,8 +29,7 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
 
 After uploading data in Babelomics, **is possible to change the kind of bioformat?**.  Yes, you only have to select this data and _edit Bioformat_ to change it:
 
-[[images/data_administration/bioformat2.png|height=400px]]
-[[images/data_administration/bioformat2.png]]
+[[images/data_administration/bioiformat2.png]]
 
 
 
