@@ -65,10 +65,10 @@ Here you can download some example datasets to work with different analysis modu
 #####2. Human Embryonic Stem Cells Under Hypoxia Conditions
 A time course study. 16 Agilent one-color arrays.
 
-- [Raw data](sample_data/hypoxia/hypoxia.zip):  **16** [[Agilent]] arrays. [[raw data|Raw data]] files + **sample information** are provided in a **zip** file. (143 MB).
+- [Raw data](sample_data/hypoxia/hypoxia.zip):  16 Agilent arrays. Raw data files + sample information are provided in a zip file. (143 MB).
 - [Design of experiment](sample_data/hypoxia/development_design.xls)
-- [Sample information](sample_data/hypoxia/hypoxia_sampleinfo.txt): classification information of each sample (array). In a **tab** delimited **text** file.
-- [Normalized data](sample_data/hypoxia/development_agilent_quantiles.txt): using **agilent** background correction and **quantiles** between array normalization.  **Tab** delimited **text** file. (8.000 genes)
+- [Sample information](sample_data/hypoxia/hypoxia_sampleinfo.txt): classification information of each sample (array). In a _tab_ delimited _text_ file.
+- [Normalized data](sample_data/hypoxia/development_agilent_quantiles.txt): using _agilent_ background correction and _quantiles_ between array normalization.  _Tab_ delimited _text_ file. (8.000 genes)
 
 <br>
 
