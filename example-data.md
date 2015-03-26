@@ -54,7 +54,20 @@ Available Data for Examples
 
 Here you can download some example datasets to work with different analysis modules  in Babelomics:
 
-#####1.     
+
+
+##### 1. Human Embryonic Stem Cells Under Hypoxia Conditions
+A time course study. 16 Agilent one-color arrays.
+
+- [Raw data](sample_data/hypoxia/hypoxia.zip):  16 Agilent arrays. Raw data files + sample information are provided in a _zip_ file. (143 MB).
+- [Design of experiment](sample_data/hypoxia/development_design.xls)
+- [Sample information](sample_data/hypoxia/hypoxia_sampleinfo.txt): classification information of each sample (array). In a _tab_ delimited _text_ file.
+- [Normalized data](sample_data/hypoxia/development_agilent_quantiles.txt): using _agilent_ background correction and _quantiles_ between array normalization.  _Tab_ delimited _text_ file. (8.000 genes)
+
+<br>
+
+
+#####2.     
 
 - [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_rma.txt](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_rma.txt)
 - [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_sampleinfo.txt](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_sampleinfo.txt)
@@ -62,17 +75,23 @@ Here you can download some example datasets to work with different analysis modu
 
 <br>
 
-#####2. Human Embryonic Stem Cells Under Hypoxia Conditions
-A time course study. 16 Agilent one-color arrays.
 
-- [Raw data](sample_data/hypoxia/hypoxia.zip):  16 Agilent arrays. Raw data files + sample information are provided in a zip file. (143 MB).
-- [Design of experiment](sample_data/hypoxia/development_design.xls)
-- [Sample information](sample_data/hypoxia/hypoxia_sampleinfo.txt): classification information of each sample (array). In a _tab_ delimited _text_ file.
-- [Normalized data](sample_data/hypoxia/development_agilent_quantiles.txt): using _agilent_ background correction and _quantiles_ between array normalization.  _Tab_ delimited _text_ file. (8.000 genes)
+#####3. Rheumatoid Arthritis and Osteoarthritis Study
 
-<br>
+_Three class comparison_. 15 Affymetrix expression arrays from two disease conditions and a control. Data taken from [GEO GSE1786](http:_www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE1786).
 
-**3. **
+**Rheumatoid Arthritis and Osteoarthritis Study
+- [Raw data](sample_data/rheumatoid_arthritis/rheumatoid_arthritis.zip): 15 Affymetrix U133A raw data files (CEL files) + sample information are provided in a zip file. (46 MB).
+
+
+- [Sample information](sample_data/rheumatoid_arthritis/rheumatoid_arthritis_sampleinfo.txt): Array classification in a tab delimited text file.
+- [Design of experiment](sample_data/rheumatoid_arthritis/arthritis_design.xls)
+- [Sample information](sample_data/rheumatoid_arthritis/arthritis_rma.txt):Array classification in a tab delimited text file.
+- [Normalized data](sample_data/rheumatoid_arthritis/rheumatoid_arthritis_rma.txt): using rma method. Tab delimited text file.
+
+
+
+
 
 - [sample_data/mononuclear_cells/mononuc_cells_sampleinfo.txt](sample_data/mononuclear_cells/mononuc_cells_sampleinfo.txt)
 - [sample_data/mononuclear_cells/mononuc_cells.zip](sample_data/mononuclear_cells/mononuc_cells.zip)
@@ -83,13 +102,9 @@ A time course study. 16 Agilent one-color arrays.
 
 <br>
 
-**4. Rheumatoid Arthritis and Osteoarthritis Study**
 
-**Rheumatoid Arthritis and Osteoarthritis Study
-- [sample_data/rheumatoid_arthritis/arthritis_rma.txt](sample_data/rheumatoid_arthritis/arthritis_rma.txt)
-- [sample_data/rheumatoid_arthritis/rheumatoid_arthritis_rma.txt](sample_data/rheumatoid_arthritis/rheumatoid_arthritis_rma.txt)
-- [sample_data/rheumatoid_arthritis/rheumatoid_arthritis_sampleinfo.txt](sample_data/rheumatoid_arthritis/rheumatoid_arthritis_sampleinfo.txt)
-- [sample_data/rheumatoid_arthritis/rheumatoid_arthritis.zip](sample_data/rheumatoid_arthritis/rheumatoid_arthritis.zip)
+
+
 - [sample_data/pulmonary_sarcoidosis/rma_sarcoidosis.txt](sample_data/pulmonary_sarcoidosis/rma_sarcoidosis.txt)
 - [sample_data/pulmonary_sarcoidosis/sarcoidosis_gse16538_sampleinfo.txt](sample_data/pulmonary_sarcoidosis/sarcoidosis_gse16538_sampleinfo.txt)
 - [sample_data/pulmonary_sarcoidosis/sarcoidosis_rma.summary.txt](sample_data/pulmonary_sarcoidosis/sarcoidosis_rma.summary.txt)
