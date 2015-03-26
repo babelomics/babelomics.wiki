@@ -1,17 +1,14 @@
 Available Data for Examples
 
-- [sample_data/apocrine_tumours/apocrine_tumours_rma.txt](sample_data/apocrine_tumours/apocrine_tumours_rma.txt)
-- [sample_data/apocrine_tumours/apocrine_tumours_sampleinfo.txt](sample_data/apocrine_tumours/apocrine_tumours_sampleinfo.txt)
-- [sample_data/apocrine_tumours/apocrine_tumours.zip](sample_data/apocrine_tumours/apocrine_tumours.zip)
 
 ------------------------------
-
+Clustering:
 - [sample_data/clustering/fibro.txt](sample_data/clustering/fibro.txt)
 - [sample_data/clustering/random_array.txt](sample_data/clustering/random_array.txt)
 - [sample_data/clustering/zebrafish_embryo.txt](sample_data/clustering/zebrafish_embryo.txt)
 
 ------------------------------
-
+Single Enrichment:
 - [sample_data/enrichment_analysis/diauxic.txt](sample_data/enrichment_analysis/diauxic.txt)
 - [sample_data/enrichment_analysis/fatigo_apoptosis.txt](sample_data/enrichment_analysis/fatigo_apoptosis.txt)
 - [sample_data/enrichment_analysis/fatigo_chr19.txt](sample_data/enrichment_analysis/fatigo_chr19.txt)
@@ -63,4 +60,8 @@ Available Data for Examples
 - [sample_data/trained_sedentary/trained_sedentary_sampleinfo.txt](sample_data/trained_sedentary/trained_sedentary_sampleinfo.txt)
 - [sample_data/trained_sedentary/trained_sedentary.zip](sample_data/trained_sedentary/trained_sedentary.zip)
 
+------------------------------
 
+- [sample_data/apocrine_tumours/apocrine_tumours_rma.txt](sample_data/apocrine_tumours/apocrine_tumours_rma.txt)
+- [sample_data/apocrine_tumours/apocrine_tumours_sampleinfo.txt](sample_data/apocrine_tumours/apocrine_tumours_sampleinfo.txt)
+- [sample_data/apocrine_tumours/apocrine_tumours.zip](sample_data/apocrine_tumours/apocrine_tumours.zip)
