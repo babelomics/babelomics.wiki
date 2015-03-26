@@ -8,6 +8,11 @@ Available Data for Examples
 - [sample_data/clustering/zebrafish_embryo.txt](sample_data/clustering/zebrafish_embryo.txt)
 
 ------------------------------
+**Class prediction**:
+- [sample_data/predictor/datatestgolub.txt](sample_data/predictor/datatestgolub.txt)
+- [sample_data/predictor/datatraingolub.txt](sample_data/predictor/datatraingolub.txt)
+
+------------------------------
 **Single enrichment**:
 - [sample_data/enrichment_analysis/diauxic.txt](sample_data/enrichment_analysis/diauxic.txt)
 - [sample_data/enrichment_analysis/fatigo_apoptosis.txt](sample_data/enrichment_analysis/fatigo_apoptosis.txt)
@@ -23,13 +28,14 @@ Available Data for Examples
 
 **Network enrichment**:
 - [sample_data/ranked/fluorouridine.txt](sample_data/ranked/fluorouridine.txt)
-- [sample_data/ranked/phenanthroline.txt](sample_data/ranked/phenanthroline.txt)
-- [sample_data/ranked/sulmazole.txt](sample_data/ranked/sulmazole.txt)
+
 
 ------------------------------
 
 **Gene set enrichment and & Gene set network enrichment**:
-- [sample_data/clustering/fibro.txt](sample_data/clustering/fibro.txt)
+- [sample_data/ranked/fluorouridine.txt](sample_data/ranked/fluorouridine.txt)
+- [sample_data/ranked/phenanthroline.txt](sample_data/ranked/phenanthroline.txt)
+- [sample_data/ranked/sulmazole.txt](sample_data/ranked/sulmazole.txt)
 
 
 
