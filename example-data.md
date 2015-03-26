@@ -54,7 +54,7 @@ Available Data for Examples
 
 Here you can download some example datasets to work with different analysis modules  in Babelomics:
 
-**1.     **
+#####1.     
 
 - [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_rma.txt](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_rma.txt)
 - [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_sampleinfo.txt](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_sampleinfo.txt)
