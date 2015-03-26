@@ -50,19 +50,30 @@ Available Data for Examples
 
 
 ------------------------------
-More example datasets
+**More example datasets**
+
+Here you can download some example datasets to work with different analysis modules  in Babelomics:
+
+**1.     **
+
 - [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_rma.txt](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_rma.txt)
 - [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_sampleinfo.txt](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_sampleinfo.txt)
 - [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer.zip](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer.zip)
 
-------------------------------
+<br>
+
+**2. Human Embryonic Stem Cells Under Hypoxia Conditions**
+
+A time course study. 16 Agilent one-color arrays.
 
 - [sample_data/hypoxia/development_agilent_quantiles.txt](sample_data/hypoxia/development_agilent_quantiles.txt)
 - [sample_data/hypoxia/development_design.xls](sample_data/hypoxia/development_design.xls)
 - [sample_data/hypoxia/hypoxia_sampleinfo.txt](sample_data/hypoxia/hypoxia_sampleinfo.txt)
 - [sample_data/hypoxia/hypoxia.zip](sample_data/hypoxia/hypoxia.zip)
 
-------------------------------
+<br>
+
+**3. **
 
 - [sample_data/mononuclear_cells/mononuc_cells_sampleinfo.txt](sample_data/mononuclear_cells/mononuc_cells_sampleinfo.txt)
 - [sample_data/mononuclear_cells/mononuc_cells.zip](sample_data/mononuclear_cells/mononuc_cells.zip)
@@ -71,26 +82,28 @@ More example datasets
 - [sample_data/mononuclear_cells/mononuclearcells_sampleinfo.txt](sample_data/mononuclear_cells/mononuclearcells_sampleinfo.txt)
 - [sample_data/mononuclear_cells/mononuclear_cells.zip](sample_data/mononuclear_cells/mononuclear_cells.zip)
 
-------------------------------
+<br>
 
-- [sample_data/pulmonary_sarcoidosis/rma_sarcoidosis.txt](sample_data/pulmonary_sarcoidosis/rma_sarcoidosis.txt)
-- [sample_data/pulmonary_sarcoidosis/sarcoidosis_gse16538_sampleinfo.txt](sample_data/pulmonary_sarcoidosis/sarcoidosis_gse16538_sampleinfo.txt)
-- [sample_data/pulmonary_sarcoidosis/sarcoidosis_rma.summary.txt](sample_data/pulmonary_sarcoidosis/sarcoidosis_rma.summary.txt)
+**4. Rheumatoid Arthritis and Osteoarthritis Study**
 
-------------------------------
-
+**Rheumatoid Arthritis and Osteoarthritis Study
 - [sample_data/rheumatoid_arthritis/arthritis_rma.txt](sample_data/rheumatoid_arthritis/arthritis_rma.txt)
 - [sample_data/rheumatoid_arthritis/rheumatoid_arthritis_rma.txt](sample_data/rheumatoid_arthritis/rheumatoid_arthritis_rma.txt)
 - [sample_data/rheumatoid_arthritis/rheumatoid_arthritis_sampleinfo.txt](sample_data/rheumatoid_arthritis/rheumatoid_arthritis_sampleinfo.txt)
 - [sample_data/rheumatoid_arthritis/rheumatoid_arthritis.zip](sample_data/rheumatoid_arthritis/rheumatoid_arthritis.zip)
+- [sample_data/pulmonary_sarcoidosis/rma_sarcoidosis.txt](sample_data/pulmonary_sarcoidosis/rma_sarcoidosis.txt)
+- [sample_data/pulmonary_sarcoidosis/sarcoidosis_gse16538_sampleinfo.txt](sample_data/pulmonary_sarcoidosis/sarcoidosis_gse16538_sampleinfo.txt)
+- [sample_data/pulmonary_sarcoidosis/sarcoidosis_rma.summary.txt](sample_data/pulmonary_sarcoidosis/sarcoidosis_rma.summary.txt)
 
-------------------------------
+
+
+
 
 - [sample_data/trained_sedentary/trained_sedentary_rma.txt](sample_data/trained_sedentary/trained_sedentary_rma.txt)
 - [sample_data/trained_sedentary/trained_sedentary_sampleinfo.txt](sample_data/trained_sedentary/trained_sedentary_sampleinfo.txt)
 - [sample_data/trained_sedentary/trained_sedentary.zip](sample_data/trained_sedentary/trained_sedentary.zip)
 
-------------------------------
+
 
 - [sample_data/apocrine_tumours/apocrine_tumours_rma.txt](sample_data/apocrine_tumours/apocrine_tumours_rma.txt)
 - [sample_data/apocrine_tumours/apocrine_tumours_sampleinfo.txt](sample_data/apocrine_tumours/apocrine_tumours_sampleinfo.txt)
