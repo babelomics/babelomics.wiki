@@ -54,4 +54,4 @@
   - [Network Enrichment] (https://github.com/babelomics/babelomics/wiki/network-enrichment-(snow))
   - [Gene Set Network Enrichment] (https://github.com/babelomics/babelomics/wiki/Functional%20Gene%20Set%20Network%20Enrichment)
 
-- [[example-data]]
+- [[Example-data]]
