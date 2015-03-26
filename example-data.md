@@ -20,7 +20,15 @@ Available Data for Examples
 - [sample_data/enrichment_analysis/sporulation_clu42.txt](sample_data/enrichment_analysis/sporulation_clu42.txt)
 
 ------------------------------
+**Network enrichment**:
+- [sample_data/clustering/fibro.txt](sample_data/clustering/fibro.txt)
+
+------------------------------
+
 **Gene set enrichment and & Gene set network enrichment**:
+- [sample_data/clustering/fibro.txt](sample_data/clustering/fibro.txt)
+
+
 
 ------------------------------
 
