@@ -10,4 +10,6 @@
 
   * [Here](http://www.affymetrix.com/support/developer/powertools/changelog/gcos-agcc/cel.html) you can find more information about Affymetrix CEL files format.
 
+  * You can download some examples data [here](Example-data).
+
   * Information about some other Affymetrix data files can be found [here](http://www.affymetrix.com/support/developer/powertools/changelog/gcos-agcc/index.html).
