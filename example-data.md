@@ -7,6 +7,8 @@ Available Data for Examples
 - [sample_data/clustering/random_array.txt](sample_data/clustering/random_array.txt)
 - [sample_data/clustering/zebrafish_embryo.txt](sample_data/clustering/zebrafish_embryo.txt)
 
+_Data type_: Data matrix, [Expression](data-matrix-expression)
+
 ------------------------------
 **Class prediction**:
 - [sample_data/predictor/datatestgolub.txt](sample_data/predictor/datatestgolub.txt)
