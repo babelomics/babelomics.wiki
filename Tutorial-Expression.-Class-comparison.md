@@ -138,7 +138,7 @@ This option performs, for each gene, a t-test for the difference in mean express
 
 In the **output file** as well as in the **image**, genes are ranked according to the t-statistic. Genes in the top of the results list are those more expressed in _group 0_ (control). Genes in the bottom part of the list are those more expressed in the _group 1_ (disease).
 
-
+<br>
 
 ##### Example 2. Molecular Apocrine Breast Tumor  
 * Download the data from the [Molecular Apocrine Breast Tumor](sample_data/apocrine_tumours/apocrine_tumours_rma.txt). This data correspond to **49 tumors** of breast cancer patients. The tumors are classified into 3 **classes**: apocrine, basal and luminal.
