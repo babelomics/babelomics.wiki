@@ -97,7 +97,6 @@ _Three class comparison_. 15 Affymetrix expression arrays from two disease condi
 
 - [Raw data](sample_data/rheumatoid_arthritis/rheumatoid_arthritis.zip): 15 Affymetrix U133A raw data files (CEL files) + sample information are provided in a zip file. (46 MB).
 - [Sample information](sample_data/rheumatoid_arthritis/rheumatoid_arthritis_sampleinfo.txt): array classification in a tab delimited text file.
-- [Design of experiment](sample_data/rheumatoid_arthritis/arthritis_design.xls)
 - [Normalized data](sample_data/rheumatoid_arthritis/rheumatoid_arthritis_rma.txt): using rma method. Tab delimited text file.
 
 <br>
