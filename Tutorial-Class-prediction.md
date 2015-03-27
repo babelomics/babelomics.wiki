@@ -182,8 +182,8 @@ Using *Class prediction* we are going to build a predictor to try to distinguish
 
 You can find the dataset for this exercise in the following files:
 
-  * The first one is the file to train the predictor:  [[datatraingolub.txt]]
-  * The second one will be used to predict the classes (test dataset): [[datatestgolub.txt]]
+  * The first one is the file to train the predictor:  [datatraingolub.txt](sample_data/predictor/datatraingolub.txt)
+  * The second one will be used to predict the classes (test dataset): [datatestgolub.txt](sample_data/predictor/datatestgolub.txt)
 
 
 #### Training exercises 

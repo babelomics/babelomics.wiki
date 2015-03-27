@@ -15,3 +15,5 @@
   * [Here](http://mdc.custhelp.com/app/answers/detail/a_id/17120/~/genepix%3A-gpr-file) you can find more information about GenePix GPR file format.
 
   * Information about some other GenePix data files can be found [here](http://mdc.custhelp.com/app/answers/detail/a_id/18883/related/1/session/L2F2LzEvdGltZS8xNDI2NzEyMjA3L3NpZC9jdVVBREVobQ%3D%3D).
+
+  * From this  [link](Example-data) you can download some examples data.

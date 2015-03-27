@@ -53,7 +53,7 @@ If you have a non-ranked list of genes or proteins, because you have already pre
 
 ## Interpreting the output results
 
-Gene Set Network Analysis looks for significant subnetworks of protein-protein interactions within a **list of ranked genes/proteins** to find out their possible role as a protein complex, as a signalling pathway, etc. Specifically, the tool subdivides the ranked list into a sequence of additives partitions. For any partition Network Miner maps the proteins onto the interactome scaffold and finds the Minimum Connected Network (MCN). The partition of interest is the sublist that provides a new protein capable to improve the connectivity of the subnetwork formed by the precedent proteins. This can be identified through the relative maxima for a parameter that account for the connectivity ofWorked examples and exercises proteins in the MCN (average nodes per component). These relative maxima are used to select the MCNs of interest and, for each of them, a score is calculated (a balance between the connectivity of the network and the position in the ranked). This score account how well you subnetwork represents a top ranked proteins in your ranked list as well as how interconnected are them. Based on the score, we select the MCN of interest and obtain a p-value that accounts how likely is to expect such MCN by chance. MCN p-value is obtained by comparing the MCNs selected versus 1000 random MCNs with the same number of proteins/genes (which corrects the effect of size). 
+Gene Set Network Analysis looks for significant subnetworks of protein-protein interactions within a **list of ranked genes/proteins** to find out their possible role as a protein complex, as a signalling pathway, etc. Specifically, the tool subdivides the ranked list into a sequence of additives partitions. For any partition Network Miner maps the proteins onto the interactome scaffold and finds the Minimum Connected Network (MCN). The partition of interest is the sublist that provides a new protein capable to improve the connectivity of the subnetwork formed by the precedent proteins. This can be identified through the relative maximum for a parameter that account for the connectivity of proteins in the MCN (average nodes per component). These relative maxima are used to select the MCNs of interest and, for each of them, a score is calculated (a balance between the connectivity of the network and the position in the ranked). This score account how well you subnetwork represents a top ranked proteins in your ranked list as well as how interconnected are them. Based on the score, we select the MCN of interest and obtain a p-value that accounts how likely is to expect such MCN by chance. MCN p-value is obtained by comparing the MCNs selected versus 1000 random MCNs with the same number of proteins/genes (which corrects the effect of size). 
 
 The program also offers the option of defining, a part from the ranked list, **seed genes** (optional). These seed genes are genes known to be associated with the phenotype of interest and the tool analyses the network relationship between you ranked list and them. In this second type of analysis, the selection procedure is the same than describe above, but keeping always the seed molecules within the list i.e. the ranked list of n molecules is subdivided into a sequence of additives partitions that always contains the seed list.
 
@@ -101,9 +101,10 @@ The output of Expression Differencial Analysis is a set of lists of genes, sorte
 
 Examples of Gene Set Network Enrichment input list files:
 
-1. **[AML + sulmazole](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/sulmazole/input_file.txt)**
-1. **[AML + fluorouridine](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/fluorouridine/input_file.txt)**
-1. **[AML + phenanthroline](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/phenanthroline/input_file.txt)**
+1. **[AML + sulmazole](sample_data/ranked/sulmazole.txt)**
+1. **[AML + fluorouridine](sample_data/ranked/fluorouridine.txt)**
+1. **[AML + phenanthroline](sample_data/ranked/phenanthroline.txt)**
+
 
 For each input list file, create a new project (e.g. AML_sulmazole) and start a new Gene Set Network Enrichment Analysis job in the Functional analysis >> Gene Set Network Enrichment  section of the tools.
 Theses are the steps:

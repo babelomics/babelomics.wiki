@@ -1,4 +1,4 @@
-**Gene set methods** are much more sensitive than single enrichment methods in detecting gene sets (defined as sets of genes with a common annotation) with a collective behavior in a genomic experiment. This method very efficiently detects gene sets (functional annotations) that are consistently associated to high or low values in a ranked list of genes. For further information about these topics see Gene Set Enrichment.
+**Logistic model**. Gene set methods are much more sensitive than single enrichment methods in detecting gene sets (defined as sets of genes with a common annotation) with a collective behavior in a genomic experiment. This method very efficiently detects gene sets (functional annotations) that are consistently associated to high or low values in a ranked list of genes. For further information about these topics see Gene Set Enrichment.
 
 
 * [Input data](Gene-Set-Enrichment#input-data)
@@ -119,9 +119,9 @@ The output of Expression Differencial Analysis is a set of lists of genes, sorte
 
 Examples of Gene Set Enrichment input list files:
 
-1. **[AML + sulmazole](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/sulmazole/input_file.txt)**
-1. **[AML + fluorouridine](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/fluorouridine/input_file.txt)**
-1. **[AML + phenanthroline](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/phenanthroline/input_file.txt)**
+1. **[AML + sulmazole](sample_data/ranked/sulmazole.txt)**
+1. **[AML + fluorouridine](sample_data/ranked/fluorouridine.txt)**
+1. **[AML + phenanthroline](sample_data/ranked/phenanthroline.txt)**
 
 For each input list file:
   - Create a new project (e.g. AML_sulmazole) and start a new Gene Set Enrichment Analysis job in the Functional analysis >> Gene Set Enrichment  section of the tools.

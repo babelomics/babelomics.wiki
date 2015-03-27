@@ -52,6 +52,6 @@
   - [Single Enrichment] (https://github.com/babelomics/babelomics/wiki/Single%20Enrichment)
   - [Gene Set Enrichment] (https://github.com/babelomics/babelomics/wiki/Gene%20Set%20Enrichment)
   - [Network Enrichment] (https://github.com/babelomics/babelomics/wiki/network-enrichment-(snow))
-  - [Gene Set Network Enrichment] (https://github.com/babelomics/babelomics/wiki/Functional%20Gene%20Set%20Network%20Enrichment)
+  - [Gene Set Network Enrichment] (Gene Set Network Enrichment (Network Miner))
 
 - [[Example-data]]

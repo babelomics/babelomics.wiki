@@ -8,7 +8,7 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
 
 **Babelomics** defines and uses different *bioformat types* for internal usage and validation:
 
-   * **Microarray raw data**:
+   * **Microarray Expression (raw data)**:
      * One channel:
           * [[Affymetrix]]
           * [[Agilent]]
@@ -18,18 +18,22 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
           * [[Genepix]]
    * **Data matrix**:
      * [Expression](data-matrix-expression)
-   * **ID lists**:
+   * **ID list**:
      * [[Id]]
      * [[Ranked]]
    * **Annotation**:
      * [[Gene vs annotation]]
    * **Other**:
      * [[PED_MAPzipped]]
+     * [[PED]]
      * [[VCF 4.0]] 
 
-After uploading data in Babelomics, **is possible to change the kind of bioformat?**.  Yes, you only have to select this data and _edit Bioformat_ to change it:
+<br>
 
-[[images/data_administration/bioformat2.png|height=400px]]
+After uploading data in Babelomics, **is possible to change the kind of bioformat?**.  Yes, you only have to select the file, click the pencil and _edit Bioformat_ to modify it:
+
+[[images/data_administration/bioformat_editor.png]]
+
 
 
 

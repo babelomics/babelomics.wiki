@@ -83,17 +83,17 @@ Here are several examples of lists of genes selected to differentiate two sample
 
 |Example number|Dataset|Description|
 |--------------|:------|:---------:|
-|1|brca1_overexp_up |Upregulated by induction of exogenous BRCA1 in EcR-293 cells|
-|2|brca1_overexp_dn |Downregulated by induction of exogenous BRCA1 in EcR-293 cells|
-|3|serum_fibroblast_cellcycle |Cell-cycle dependent genes regulated following exposure to serum in a variety of human fibroblast cell lines|
-|4|ageing_brain_dn |Age-downregulated in the human frontal cortex|
-|5|brca1_sw480_up |Up-regulated by infection of human colon adenocarcinoma cells (SW480) with Ad-BRCA1, versus Ad-LacZ control|
-|6|et743_resist_dn |Down-regulated in two Et-743-resistant cell lines (chondrosarcoma and ovarian carcinoma) compared to sensitive parental lines|
-|7|hematop_stem_all_up |Up-regulated in populations of human hematopoietic stem cells (CD34+/CD38-/Lin-) from bone marrow, umbilical cord blood, and peripheral blood stem-progenitor cells, compared to the stem cell-depleted population (CD34+/[CD38/Lin++])|
-|8|oldage_dn |Downregulated in fibroblasts from old individuals, compared to young|
-|9|brca2_brca1_up |Genes up-regulated in BRCA2-linked breast tumors, relative to BRCA1-linked tumors |
-|10|hdaci_colon_cur2hrs_up |Upregulated by curcumin at 2 hrs in SW260 colon carcinoma cells|
-|11|p21_p53_any_dn |Down-regulated at any timepoint (4-24 hrs) following ectopic expression of p21 (CDKN1A) in OvCa cells, p53-dependent|
+|1|[brca1_overexp_up](sample_data/snow/brca1_overexp_up.txt) |Upregulated by induction of exogenous BRCA1 in EcR-293 cells|
+|2|[brca1_overexp_dn](sample_data/snow/brca1_overexp_dn.txt) |Downregulated by induction of exogenous BRCA1 in EcR-293 cells|
+|3|[serum_fibroblast_cellcycle](sample_data/snow/serum_fibroblast_cellcycle.txt) |Cell-cycle dependent genes regulated following exposure to serum in a variety of human fibroblast cell lines|
+|4|[ageing_brain_dn](sample_data/snow/ageing_brain_dn.txt) |Age-downregulated in the human frontal cortex|
+|5|[brca1_sw480_up](sample_data/snow/brca1_sw480_up.txt) |Up-regulated by infection of human colon adenocarcinoma cells (SW480) with Ad-BRCA1, versus Ad-LacZ control|
+|6|[et743_resist_dn](sample_data/snow/et743_resist_dn.txt) |Down-regulated in two Et-743-resistant cell lines (chondrosarcoma and ovarian carcinoma) compared to sensitive parental lines|
+|7|[hematop_stem_all_up](sample_data/snow/hematop_stem_all_up.txt) |Up-regulated in populations of human hematopoietic stem cells (CD34+/CD38-/Lin-) from bone marrow, umbilical cord blood, and peripheral blood stem-progenitor cells, compared to the stem cell-depleted population (CD34+/[CD38/Lin++])|
+|8|[oldage_dn](sample_data/snow/oldage_dn.txt) |Downregulated in fibroblasts from old individuals, compared to young|
+|9|[brca2_brca1_up](sample_data/snow/brca2_brca1_up.txt) |Genes up-regulated in BRCA2-linked breast tumors, relative to BRCA1-linked tumors |
+|10|[hdaci_colon_cur2hrs_up](sample_data/snow/hdaci_colon_cur2hrs_up.txt) |Upregulated by curcumin at 2 hrs in SW260 colon carcinoma cells|
+|11|[p21_p53_any_dn](sample_data/snow/p21_p53_any_dn.txt) |Down-regulated at any timepoint (4-24 hrs) following ectopic expression of p21 (CDKN1A) in OvCa cells, p53-dependent|
 
 
 

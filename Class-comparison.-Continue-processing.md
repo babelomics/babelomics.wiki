@@ -1,1 +1,0 @@
-In this section you will send directly your results to  other tools in Babelomics.

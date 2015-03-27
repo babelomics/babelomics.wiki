@@ -112,7 +112,7 @@ You can redirect the output data to other Babelomics tools to continue with your
 
 ##### Example 1.   Rheumatoid Arthritis and Osteoarthritis Study 
 
-* Download the data from the {{:example_data:rheumatoid_arthritis:arthritis_rma.txt|Rheumatoid Arthritis dataset}}. Open the file with a text editor and see how it looks like. This data correspond to  15 samples from two conditions: disease and control.
+* Download the data from the [Rheumatoid Arthritis](sample_data/rheumatoid_arthritis/rheumatoid_arthritis_rma.txt). Open the file with a text editor and see how it looks like. This data correspond to  15 samples from two conditions: disease and control.
 
 * Affymetrix (GeneChip Human Genome U95A Array) platform was used to do the hybridization. The data here presented have been normalized using **rma** methodology implemented in Babelomics normalization tools.
 
@@ -125,7 +125,7 @@ You can redirect the output data to other Babelomics tools to continue with your
 
 1. Upload data. Data type is "Data matrix expression".
 
-2. Go to the two-classes section of the http:babelomics.bioinfo.cipf.es/expression.html#classcomparison | Babelomics /Expression/Class comparison choosing:
+2. Go to the _Class comparison_ section of the  Babelomics /Expression /Differential Expression Microarrays:
 * _select your data_: arthritis_rma.txt.
 * _select the class to analyze_: arthritis (this variable differenciate two groups: 0 is control, 1 is disease).
 * _select test_: ttest.
@@ -138,12 +138,11 @@ This option performs, for each gene, a t-test for the difference in mean express
 
 In the **output file** as well as in the **image**, genes are ranked according to the t-statistic. Genes in the top of the results list are those more expressed in _group 0_ (control). Genes in the bottom part of the list are those more expressed in the _group 1_ (disease).
 
-
+<br>
 
 ##### Example 2. Molecular Apocrine Breast Tumor  
+Download the data from the [Molecular Apocrine Breast Tumor](sample_data/apocrine_tumours/apocrine_tumours_rma.txt). This data correspond to **49 tumors** of breast cancer patients. The tumors are classified into 3 **classes**: apocrine, basal and luminal.
 
-Download the data from the {{:example_data:apocrine_rma.txt|Molecular Apocrine Breast Tumor dataset}}. Open the file with a text editor and see how it looks like.
-This data correspond to **49 tumors** of breast cancer patients. The tumors are classified into 3 **classes**: apocrine, basal and luminal.
 
 Affymetrix (GeneChip Human Genome U133 Array Set HG-U133A) platform was used to do the hybridization. The data here presented have been normalized using **rma** methodology implemented in Babelomics normalization tools.
 
@@ -160,18 +159,19 @@ As in the two classes analysis, rows of the grid represents genes and columns re
 Genes are ranked according to the significance of the differential expression among groups. Genes on the top of the table are those with more differentiated pattern across tumors. Genes on the bottom of the table are those showing less different pattern between tumors. If you see the results file you will see that genes are ranked in the same way they are in the graph. The results of Babelomics Differential Gene Expression module in this case arranges the genes from more differentially expressed among the classes to no differentially expressed among them.
 
 
+<br>
 
 #### B. Exercises 
 
 ##### Exercise 1.  Aged Muscle Dataset 
 
-  *Download the data from [here](). Open the file with a text editor and see how it looks like. 
+* Download the data from [here]((sample_data/trained_sedentary/trained_sedentary_rma.txt)). Open the file with a text editor and see how it looks like. 
 
-  *This data corresponds to 12 samples of human tissue. They were taken from 6 healthy men, aged from 56 to 76, before and after 3 months of physical training.
+* This data corresponds to 24 samples of human tissue. They were taken from healthy men, aged from 56 to 76, before and after 3 months of physical training.
 
-  *Affymetrix (GeneChip Human Genome U133 Array Set HG-U133A) platform was used to do the hybridization. The data here presented have been normalized using **rma** as implemented in Babelomics Affymetrix Normalization Tools.
+* Affymetrix (GeneChip Human Genome U133 Array Set HG-U133A) platform was used to do the hybridization. The data here presented have been normalized using **rma** as implemented in Babelomics Affymetrix Normalization Tools.
 
-  *The original data, including .CEL files and information about the samples, can be downloaded from the NCBI repository called Gene Expression Omnibus. They correspond to the series GSE1786.
+* The original data, including .CEL files and information about the samples, can be downloaded from the NCBI repository called Gene Expression Omnibus. They correspond to the series GSE1786.
 
 
 **Questions**
@@ -186,7 +186,7 @@ Genes are ranked according to the significance of the differential expression am
 * Compare the ranking of the genes given by the different methods. Are they very different?
 * How many significant genes do you have?
 * Change the adj.p-value: 0.1, using "Other actions/Open input form" from the form. Now, how many significant genes do you have?
-v Redirect some of the results to FatiGO or FatiScan (the only parameters you need to select is the "Homo sapiens" label in the Organism box and some biological database, for example "GO Biological Process"). Don't worry! We will see these interesting functional tools in the next session.
+v Redirect some of the results to FatiGO or Logistic models (the only parameters you need to select is the "Homo sapiens" label in the Organism box and some biological database, for example "GO Biological Process"). Don't worry! We will see these interesting functional tools in the next session.
 
 
 
@@ -194,13 +194,14 @@ v Redirect some of the results to FatiGO or FatiScan (the only parameters you ne
 - What tool do you have to use in Babelomics to evaluate the relationship between the expression of the genes and the age of the men?
 - Use different tests. How is the arrangement of the genes in the heatmap?
 
-
+<br>
 
 ##### Exercise 2. Molecular Apocrine Breast Tumor Dataset 
 
 This is dataset that we used in the worked example 2. 
 
 **Questions**
+
 **1. Before we used _anova_ test to evaluate expression gene between experimental conditions. Repeat the analysis using _limma_ test.** (Input parameters. Adj. p-value: 0.01, multiple test correction:FDR) 
 * How is the arrangement of the genes in the heatmap? 
 * How many significant genes do you have?
@@ -227,4 +228,3 @@ This is dataset that we used in the worked example 2.
 
 |Go back to the [Worked examples for all tools](https://github.com/babelomics/babelomics/wiki/Worked-examples) page|
 | -----------:|
-
