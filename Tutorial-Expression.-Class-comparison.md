@@ -112,7 +112,7 @@ You can redirect the output data to other Babelomics tools to continue with your
 
 ##### Example 1.   Rheumatoid Arthritis and Osteoarthritis Study 
 
-* Download the data from the {{:example_data:rheumatoid_arthritis:arthritis_rma.txt|Rheumatoid Arthritis dataset}}. Open the file with a text editor and see how it looks like. This data correspond to  15 samples from two conditions: disease and control.
+* Download the data from the [Rheumatoid Arthritis](sample_data/rheumatoid_arthritis/rheumatoid_arthritis_rma.txt). Open the file with a text editor and see how it looks like. This data correspond to  15 samples from two conditions: disease and control.
 
 * Affymetrix (GeneChip Human Genome U95A Array) platform was used to do the hybridization. The data here presented have been normalized using **rma** methodology implemented in Babelomics normalization tools.
 
@@ -125,7 +125,7 @@ You can redirect the output data to other Babelomics tools to continue with your
 
 1. Upload data. Data type is "Data matrix expression".
 
-2. Go to the two-classes section of the http:babelomics.bioinfo.cipf.es/expression.html#classcomparison | Babelomics /Expression/Class comparison choosing:
+2. Go to the _Class comparison_ section of the  Babelomics /Expression /Differential Expression Microarrays:
 * _select your data_: arthritis_rma.txt.
 * _select the class to analyze_: arthritis (this variable differenciate two groups: 0 is control, 1 is disease).
 * _select test_: ttest.
@@ -141,9 +141,8 @@ In the **output file** as well as in the **image**, genes are ranked according t
 
 
 ##### Example 2. Molecular Apocrine Breast Tumor  
+* Download the data from the [Molecular Apocrine Breast Tumor](sample_data/apocrine_tumours/apocrine_tumours_rma.txt). This data correspond to **49 tumors** of breast cancer patients. The tumors are classified into 3 **classes**: apocrine, basal and luminal.
 
-Download the data from the {{:example_data:apocrine_rma.txt|Molecular Apocrine Breast Tumor dataset}}. Open the file with a text editor and see how it looks like.
-This data correspond to **49 tumors** of breast cancer patients. The tumors are classified into 3 **classes**: apocrine, basal and luminal.
 
 Affymetrix (GeneChip Human Genome U133 Array Set HG-U133A) platform was used to do the hybridization. The data here presented have been normalized using **rma** methodology implemented in Babelomics normalization tools.
 
@@ -165,9 +164,9 @@ Genes are ranked according to the significance of the differential expression am
 
 ##### Exercise 1.  Aged Muscle Dataset 
 
-  *Download the data from [here](). Open the file with a text editor and see how it looks like. 
+  *Download the data from [here]((sample_data/trained_sedentary/trained_sedentary_rma.txt)). Open the file with a text editor and see how it looks like. 
 
-  *This data corresponds to 12 samples of human tissue. They were taken from 6 healthy men, aged from 56 to 76, before and after 3 months of physical training.
+  *This data corresponds to 24 samples of human tissue. They were taken from healthy men, aged from 56 to 76, before and after 3 months of physical training.
 
   *Affymetrix (GeneChip Human Genome U133 Array Set HG-U133A) platform was used to do the hybridization. The data here presented have been normalized using **rma** as implemented in Babelomics Affymetrix Normalization Tools.
 
@@ -186,7 +185,7 @@ Genes are ranked according to the significance of the differential expression am
 * Compare the ranking of the genes given by the different methods. Are they very different?
 * How many significant genes do you have?
 * Change the adj.p-value: 0.1, using "Other actions/Open input form" from the form. Now, how many significant genes do you have?
-v Redirect some of the results to FatiGO or FatiScan (the only parameters you need to select is the "Homo sapiens" label in the Organism box and some biological database, for example "GO Biological Process"). Don't worry! We will see these interesting functional tools in the next session.
+v Redirect some of the results to FatiGO or Logistic models (the only parameters you need to select is the "Homo sapiens" label in the Organism box and some biological database, for example "GO Biological Process"). Don't worry! We will see these interesting functional tools in the next session.
 
 
 
@@ -227,4 +226,3 @@ This is dataset that we used in the worked example 2.
 
 |Go back to the [Worked examples for all tools](https://github.com/babelomics/babelomics/wiki/Worked-examples) page|
 | -----------:|
-
