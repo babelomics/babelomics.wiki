@@ -58,6 +58,8 @@ _Data type_: [ID list, Id](Id)
 _Data type_: [ID list, Ranked](Ranked)
 
 ------------------------------
+<br>
+
 **More example datasets**
 
 Here you can download some example datasets to work with different analysis modules  in Babelomics:
