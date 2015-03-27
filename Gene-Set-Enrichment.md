@@ -119,9 +119,9 @@ The output of Expression Differencial Analysis is a set of lists of genes, sorte
 
 Examples of Gene Set Enrichment input list files:
 
-1. **[AML + sulmazole](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/sulmazole/input_file.txt)**
-1. **[AML + fluorouridine](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/fluorouridine/input_file.txt)**
-1. **[AML + phenanthroline](http://bioinfo.cipf.es/babelomicswiki/examples/marmitescan-examples/chemicals/phenanthroline/input_file.txt)**
+1. **[AML + sulmazole](sample_data/ranked/sulmazole.txt)**
+1. **[AML + fluorouridine](sample_data/ranked/fluorouridine.txt)**
+1. **[AML + phenanthroline](sample_data/ranked/phenanthroline.txt)**
 
 For each input list file:
   - Create a new project (e.g. AML_sulmazole) and start a new Gene Set Enrichment Analysis job in the Functional analysis >> Gene Set Enrichment  section of the tools.
