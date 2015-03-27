@@ -81,14 +81,10 @@ A time course study. 16 Agilent one-color arrays.
 Two class comparison using two color microarray with a common reference design. 10 GenePix GPR two color expression arrays from van [Heerden et al.](http://bioinfo.cipf.es/node/730)
 
 - [Raw data](sample_data/mononuclear_cells/mononuclear_cells.zip)
-- [Sample information](sample_data/mononuclear_cells/mononuc_cells_sampleinfo.txt)
-- [Normalized data](sample_data/mononuclear_cells/mononuclear_cells_normexp_printtiploess_quantiles.txt)
+- [Sample information](sample_data/mononuclear_cells/mononuc_cells_sampleinfo.txt): classification information of each sample (array). In a _tab_ delimited _text_ file.
+- [Normalized data](sample_data/mononuclear_cells/mononuclear_cells_normexp_printtiploess_quantiles.txt): using these normalizations methods: _normexp, printtiploess_ and _quantiles_ between arrays.  _Tab_ delimited _text_ file. 
 
 
-- [Raw data](sample_data/mononuclear_cells/mononuc_cells.zip)
-- [Sample information](sample_data/mononuclear_cells/mononuc_cells_sampleinfo.txt)
-- [Sample information](sample_data/mononuclear_cells/mononuclear_cells_sampleinfo.txt)
-- [Sample information](sample_data/mononuclear_cells/mononuclearcells_sampleinfo.txt)
 
    
 <br>
