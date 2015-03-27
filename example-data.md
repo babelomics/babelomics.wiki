@@ -14,6 +14,9 @@ _Data type_:  [Data matrix, Expression](data-matrix-expression)
 - [sample_data/predictor/datatestgolub.txt](sample_data/predictor/datatestgolub.txt)
 - [sample_data/predictor/datatraingolub.txt](sample_data/predictor/datatraingolub.txt)
 
+_Data type_:  [Data matrix, Expression](data-matrix-expression)
+
+
 ------------------------------
 **Single enrichment**:
 - [sample_data/enrichment_analysis/diauxic.txt](sample_data/enrichment_analysis/diauxic.txt)
@@ -25,6 +28,8 @@ _Data type_:  [Data matrix, Expression](data-matrix-expression)
 - [sample_data/enrichment_analysis/init_genes_cluster2.txt](sample_data/enrichment_analysis/init_genes_cluster2.txt)
 - [sample_data/enrichment_analysis/sporulation_all_but_clu42.txt](sample_data/enrichment_analysis/sporulation_all_but_clu42.txt)
 - [sample_data/enrichment_analysis/sporulation_clu42.txt](sample_data/enrichment_analysis/sporulation_clu42.txt)
+
+_Data type_: [ID list, Id](Id)
 
 ------------------------------
 
@@ -41,6 +46,7 @@ _Data type_:  [Data matrix, Expression](data-matrix-expression)
 - [sample_data/snow/p21_p53_any_dn.txt](sample_data/snow/p21_p53_any_dn.txt)
 - [sample_data/snow/serum_fibroblast_cellcycle.txt](sample_data/snow/serum_fibroblast_cellcycle.txt)
 
+_Data type_: [ID list, Id](Id)
 
 ------------------------------
 
@@ -49,7 +55,7 @@ _Data type_:  [Data matrix, Expression](data-matrix-expression)
 - [sample_data/ranked/phenanthroline.txt](sample_data/ranked/phenanthroline.txt)
 - [sample_data/ranked/sulmazole.txt](sample_data/ranked/sulmazole.txt)
 
-
+_Data type_: [ID list, Ranked](Ranked)
 
 ------------------------------
 **More example datasets**
@@ -131,5 +137,4 @@ _Three class comparison_. 15 Affymetrix expression arrays from two disease condi
 - [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_rma.txt](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_rma.txt)
 - [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_sampleinfo.txt](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_sampleinfo.txt)
 - [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer.zip](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer.zip)
-
 
