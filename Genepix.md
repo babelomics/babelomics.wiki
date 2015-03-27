@@ -16,4 +16,4 @@
 
   * Information about some other GenePix data files can be found [here](http://mdc.custhelp.com/app/answers/detail/a_id/18883/related/1/session/L2F2LzEvdGltZS8xNDI2NzEyMjA3L3NpZC9jdVVBREVobQ%3D%3D).
 
-  * You can download some examples data [here](Example-data).
+  * From this  [link](Example-data) you can download some examples data.
