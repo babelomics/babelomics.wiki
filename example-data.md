@@ -62,7 +62,7 @@ _Data type_: [ID list, Ranked](Ranked)
 
 **More example datasets**
 
-Here you can download some example datasets to work with different analysis modules  in Babelomics:
+Here you can download some example datasets to work with different analysis modules  in Babelomics. For example, **normalized data** are the input for pre-processing, clustering, differential expression or  class  prediction analysis. You can find several **raw data** of several platforms (Agilent, Affymetrix,...) to try several normalization methods:
 
 
 
