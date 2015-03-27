@@ -159,18 +159,19 @@ As in the two classes analysis, rows of the grid represents genes and columns re
 Genes are ranked according to the significance of the differential expression among groups. Genes on the top of the table are those with more differentiated pattern across tumors. Genes on the bottom of the table are those showing less different pattern between tumors. If you see the results file you will see that genes are ranked in the same way they are in the graph. The results of Babelomics Differential Gene Expression module in this case arranges the genes from more differentially expressed among the classes to no differentially expressed among them.
 
 
+<br>
 
 #### B. Exercises 
 
 ##### Exercise 1.  Aged Muscle Dataset 
 
-  *Download the data from [here]((sample_data/trained_sedentary/trained_sedentary_rma.txt)). Open the file with a text editor and see how it looks like. 
+* Download the data from [here]((sample_data/trained_sedentary/trained_sedentary_rma.txt)). Open the file with a text editor and see how it looks like. 
 
-  *This data corresponds to 24 samples of human tissue. They were taken from healthy men, aged from 56 to 76, before and after 3 months of physical training.
+* This data corresponds to 24 samples of human tissue. They were taken from healthy men, aged from 56 to 76, before and after 3 months of physical training.
 
-  *Affymetrix (GeneChip Human Genome U133 Array Set HG-U133A) platform was used to do the hybridization. The data here presented have been normalized using **rma** as implemented in Babelomics Affymetrix Normalization Tools.
+* Affymetrix (GeneChip Human Genome U133 Array Set HG-U133A) platform was used to do the hybridization. The data here presented have been normalized using **rma** as implemented in Babelomics Affymetrix Normalization Tools.
 
-  *The original data, including .CEL files and information about the samples, can be downloaded from the NCBI repository called Gene Expression Omnibus. They correspond to the series GSE1786.
+* The original data, including .CEL files and information about the samples, can be downloaded from the NCBI repository called Gene Expression Omnibus. They correspond to the series GSE1786.
 
 
 **Questions**
@@ -193,7 +194,7 @@ v Redirect some of the results to FatiGO or Logistic models (the only parameters
 - What tool do you have to use in Babelomics to evaluate the relationship between the expression of the genes and the age of the men?
 - Use different tests. How is the arrangement of the genes in the heatmap?
 
-
+<br>
 
 ##### Exercise 2. Molecular Apocrine Breast Tumor Dataset 
 
