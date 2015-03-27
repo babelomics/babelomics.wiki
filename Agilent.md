@@ -14,5 +14,5 @@ More information about [Agilent platform](http://www.agilent.com):
   * [Agilent Feature Extraction Software](http://www.chem.agilent.com/Scripts/PDS.asp?lPage=2547)
   * [Agilent Feature Extraction Software User Guide](http://www.chem.agilent.com/Library/usermanuals/Public/G4460-90026_FE_Reference.pdf)
 
-
+<br>
 You can download some examples data [here](Example-data).
