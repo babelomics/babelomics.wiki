@@ -18,7 +18,7 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
           * [[Genepix]]
    * **Data matrix**:
      * [Expression](data-matrix-expression)
-   * **ID lists**:
+   * **ID list**:
      * [[Id]]
      * [[Ranked]]
    * **Annotation**:
