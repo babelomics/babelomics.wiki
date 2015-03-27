@@ -141,7 +141,7 @@ In the **output file** as well as in the **image**, genes are ranked according t
 <br>
 
 ##### Example 2. Molecular Apocrine Breast Tumor  
-* Download the data from the [Molecular Apocrine Breast Tumor](sample_data/apocrine_tumours/apocrine_tumours_rma.txt). This data correspond to **49 tumors** of breast cancer patients. The tumors are classified into 3 **classes**: apocrine, basal and luminal.
+Download the data from the [Molecular Apocrine Breast Tumor](sample_data/apocrine_tumours/apocrine_tumours_rma.txt). This data correspond to **49 tumors** of breast cancer patients. The tumors are classified into 3 **classes**: apocrine, basal and luminal.
 
 
 Affymetrix (GeneChip Human Genome U133 Array Set HG-U133A) platform was used to do the hybridization. The data here presented have been normalized using **rma** methodology implemented in Babelomics normalization tools.
