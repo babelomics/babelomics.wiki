@@ -201,6 +201,7 @@ v Redirect some of the results to FatiGO or Logistic models (the only parameters
 This is dataset that we used in the worked example 2. 
 
 **Questions**
+
 **1. Before we used _anova_ test to evaluate expression gene between experimental conditions. Repeat the analysis using _limma_ test.** (Input parameters. Adj. p-value: 0.01, multiple test correction:FDR) 
 * How is the arrangement of the genes in the heatmap? 
 * How many significant genes do you have?
