@@ -8,7 +8,7 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
 
 **Babelomics** defines and uses different *bioformat types* for internal usage and validation:
 
-   * **Microarray raw data**:
+   * **Microarray Expression (raw data)**:
      * One channel:
           * [[Affymetrix]]
           * [[Agilent]]
@@ -25,6 +25,7 @@ You cannot use all data files within all **Babelomics** tools. Only certain data
      * [[Gene vs annotation]]
    * **Other**:
      * [[PED_MAPzipped]]
+     * [[PED]]
      * [[VCF 4.0]] 
 
 <br>
