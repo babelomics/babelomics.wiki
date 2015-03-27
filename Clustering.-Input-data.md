@@ -1,1 +1,0 @@
-In this section you will find a reminder of the parameters or settings you have used to run the analysis.
