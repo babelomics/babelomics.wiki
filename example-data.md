@@ -69,7 +69,7 @@ Here you can download some example datasets to work with different analysis modu
 ##### 1. Human Embryonic Stem Cells Under Hypoxia Conditions
 A time course study. 16 Agilent one-color arrays.
 
-- [Raw data](sample_data/hypoxia/hypoxia.zip):  16 Agilent arrays. Raw data files + sample information are provided in a _zip_ file. (143 MB).
+- [Raw data](sample_data/hypoxia/hypoxia.zip):  16 Agilent arrays. Raw data files + sample information are provided in a _zip_ file. (143 MB). 
 - [Design of experiment](sample_data/hypoxia/development_design.xls)
 - [Sample information](sample_data/hypoxia/hypoxia_sampleinfo.txt): classification information of each sample (array). In a _tab_ delimited _text_ file.
 - [Normalized data](sample_data/hypoxia/development_agilent_quantiles.txt): using _agilent_ background correction and _quantiles_ between array normalization.  _Tab_ delimited _text_ file. (8.000 genes)
@@ -82,13 +82,11 @@ Two class comparison using two color microarray with a common reference design. 
 
 - [Raw data](sample_data/mononuclear_cells/mononuclear_cells.zip)
 - [Sample information](sample_data/mononuclear_cells/mononuc_cells_sampleinfo.txt)
-- [Design of experiment]
-- [Normalized data]
-
-
-- [Sample information](sample_data/mononuclear_cells/mononuc_cells_sampleinfo.txt)
-- [Raw data](sample_data/mononuclear_cells/mononuc_cells.zip)
 - [Normalized data](sample_data/mononuclear_cells/mononuclear_cells_normexp_printtiploess_quantiles.txt)
+
+
+- [Raw data](sample_data/mononuclear_cells/mononuc_cells.zip)
+- [Sample information](sample_data/mononuclear_cells/mononuc_cells_sampleinfo.txt)
 - [Sample information](sample_data/mononuclear_cells/mononuclear_cells_sampleinfo.txt)
 - [Sample information](sample_data/mononuclear_cells/mononuclearcells_sampleinfo.txt)
 
@@ -139,4 +137,3 @@ _Three class comparison_. 15 Affymetrix expression arrays from two disease condi
 - [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_rma.txt](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_rma.txt)
 - [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_sampleinfo.txt](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer_sampleinfo.txt)
 - [sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer.zip](sample_data/hypopharyngeal_cancer/hypopharyngeal_cancer.zip)
-
