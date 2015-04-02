@@ -1,4 +1,6 @@
-* This file is a **plain text ** and tab-separated file as following (excel files are not allowed): 
+* This file is a **plain text** and tab-separated file as following (excel files are not allowed
+***
+): 
 
 ```
 #NAMES Cond1 Cond2 Cond3 Cond4 Cond5 Cond6
