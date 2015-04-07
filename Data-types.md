@@ -24,7 +24,6 @@ Babelomics defines and uses different *bioformat types* for internal usage and v
    * **Annotation**:
      * [[Gene vs annotation]]
    * **Other**:
-     * [[PED_MAPzipped]]
      * [[PED_MAP zipped]]
      * [[PED]]
      * [[VCF 4.0]] 
