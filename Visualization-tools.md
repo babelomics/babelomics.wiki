@@ -71,6 +71,7 @@ The Network Viewer panel displays all the nodes and edges of the network and it 
 ## Genome browser
 
 Babelomics integrates [[GenomeMaps | http://bioinfo.cipf.es/apps-beta/genome-maps/beta/ ]] as the genome browser for genomic data visualization. Users can navigate through the chromosomes and explore variants in the context of genomic features (genes, transcripts, SNPs, etc.).
+
 If you are using Firefox take into account that you can't use this component when using private window mode. Also, if in your Firefox preferences under privacy tab in the history section, you don't have "Remember history selected" the genome browser won't work well. 
 
 When analysing genomic data with Babelomics, results will generally show a table containing the significant variants from your analysis (a) and the genome browser (b):
