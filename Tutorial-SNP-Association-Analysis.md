@@ -82,7 +82,7 @@ After use one of the five proposed methods *Chi-square*, *Fisher*, *Linear*, *Lo
 Most files will have the same number of fields per line and will have the field names in the first line, facilitating use of a spreadsheet to view and process the results.
 
 * *Association result file* (the output files can be [[plink.assoc]], [[plink.fisher]], [[plink.assoc.linear]], [[plink.assoc.logistic]] or [[plink.tdt]]):
-This file contains the statistics obtained for all SNPs when applying any test (remember that we do a test par each SNP). When we use the linear or logistic test we obtain a model for each SNP.
+This file contains the statistics obtained for all SNPs when applying any test (remember that we do a test par each SNP). When we use the linear or logistic test we obtain a model for each SNP. Then, for any test we see:
    *  *[Manhattan plot ](http://en.wikipedia.org/wiki/Manhattan_plot)* represents the  association for each SNP. Values between 3 and 5 (-log10 p-value) represent strong association.
    *  *top hits.txt* shows signficant SNPs. This table includes detailed information about each position: p-value, Odds Ratio,... 
    *  When selecting a SNP, you can visualize this position from *[Genome Maps](http://www.genomemaps.org/)*.
