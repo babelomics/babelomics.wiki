@@ -85,7 +85,7 @@ Most files will have the same number of fields per line and will have the field 
 This file contains the statistics obtained for all SNPs when applying any test (remember that we do a test par each SNP). When we use the linear or logistic test we obtain a model for each SNP.
    *  *[Manhattan plot ](http://en.wikipedia.org/wiki/Manhattan_plot)* represents the  association for each SNP. Values between 3 and 5 (-log10 p-value) represent strong association.
    *  *top hits.txt* shows signficant SNPs. This table includes detailed information about each position.
-   *  When selecting a SNP, you can visualize this position from *(Genome Maps)[http://www.genomemaps.org/]*.
+   *  When selecting a SNP, you can visualize this position from *[Genome Maps](http://www.genomemaps.org/)*.
 
 * *List of heterozygous haploid genotypes* ([[plink.hh]]) 
 This file contains a list of heterozygous haploid genotypes as the name itself indicates.
