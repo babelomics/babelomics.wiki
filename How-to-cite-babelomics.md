@@ -18,7 +18,7 @@ Or something with a similar meaning that acknowledges both the method and Babelo
 ## References for Babelomics 
 Use one of these, preferentially most recent one:
 
-* Alonso R, Salavert F, Garcia-Garcia F, Carbonell-Caballero J, Bleda M, Garcia-Alonso L, Sanchis-Juan A, Perez-Gil D, Marin-Garcia P, Sanchez R, Cubuk C, Hidalgo MR, Amadoz A, Hernansaiz-Ballesteros RD, Alemán A, Tarraga J, Montaner D, Medina I, Dopazo J. (2015) Babelomics 5.0: functional interpretation for new generations of genomic data. [Nucleic Acids Res.] (http://www.ncbi.nlm.nih.gov/pubmed/25897133) (Web Server issue)
+* Alonso R, Salavert F, Garcia-Garcia F, Carbonell-Caballero J, Bleda M, Garcia-Alonso L, Sanchis-Juan A, Perez-Gil D, Marin-Garcia P, Sanchez R, Cubuk C, Hidalgo MR, Amadoz A, Hernansaiz-Ballesteros RD, Alemán A, Tarraga J, Montaner D, Medina I, Dopazo J. (2015) Babelomics 5.0: functional interpretation for new generations of genomic data. [Nucleic Acids Res.] (http://www.ncbi.nlm.nih.gov/pubmed/25897133) (2015 Apr 20. pii: gkv384.)
 
 * Medina, I., Carbonell, J., Pulido, L., Madeira, S.C., Goetz, S., Conesa, A., Tarraga, J., Pascual-Montano, A., Nogales-Cadenas, R., Santoyo, J.,  García F, Marbà M, Montaner D, Dopazo J. (2010) Babelomics: an integrative platform for the analysis of transcriptomics, proteomics and genomic data with advanced functional profiling. [Nucleic Acids Res.] (http://www.ncbi.nlm.nih.gov/pubmed/20478823) 38(Web Server issue):W210-213
 
