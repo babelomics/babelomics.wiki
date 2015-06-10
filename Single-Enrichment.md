@@ -68,6 +68,9 @@ The input for the **Single Enrichment Analysis** is a list of genes, transcripts
 
   * **Your annotations**. This is an useful option for users working on species that our database does not support or that want to use their own annotation.
 
+  * **Options**. You can change any of the option in the next form, as well as if you want propagated GOs or not.
+
+
 6. **Job information**. Fill the information of this job. Give a name to the job and tell the folder where the resulting files should be saved. 
 
   * Select the output folder
