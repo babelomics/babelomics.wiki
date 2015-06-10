@@ -53,8 +53,10 @@ The input for the **Single Enrichment Analysis** is a list of genes, transcripts
     * **GO - biological process**:
 
       **Options**
-      Filter terms by number of annotated ids in DB: Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. 
-      Propagation of functional annotation: You can change if you want propagated GOs or not in the options form. By default propagated is selected.  
+
+      **Filter terms by number of annotated ids in DB**: Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. 
+
+      **Propagation of functional annotation**: You can change if you want propagated GOs or not in the options form. By default propagated is selected.  
 
     * **GO - molecular function**. You can define a filter with the same parameters as described above in _GO -biological process_ section.
 
