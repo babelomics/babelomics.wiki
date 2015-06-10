@@ -52,7 +52,7 @@ The input for the **Single Enrichment Analysis** is a list of genes, transcripts
 
     * **GO - biological process**:
 
-      **Options**
+      **Options Form:**
 
       **Filter terms by number of annotated ids in DB**: Introduce a minimum and maximum number of annotated ids in the gene set to filter out smaller and bigger terms. 
 
