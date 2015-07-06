@@ -95,7 +95,9 @@ The **results** page contains the following sections:
     - **Term size (in genome)** number of genes in the whole genome.
     - **Annotated genes** genes annotated to the functional term in each list. 
     - **Converged ids**
-    - **lor**: logarithm Odds Ratio 
+    - **LOR**: Logarithm Odds Ratio. When comparing two groups or experimental conditions, LOR > 0 indicates a functional term is  over-represented for genes up-expressed in the first condition (genes down-expressed in the second condition) and LOR < 0 indicates a functional term is  over-represented for genes down-expressed in the first condition (genes up-expressed in the second condition).
+
+  
     - **Adjusted p-value** adjusted p-value from the logistic regression.
 
   * **GO network**.  A representation of the Directed Acyclic Graph (DAG) in GO databases for the significant GO terms. Colored nodes represent the significant results (red for GOs overrepresented and blue for GOs underrepresented in the list 1), whereas white GOs represent the parents of the significant GOs. Intensity of the color represents smaller adjusted p-value (high statistical significance). You can choose different options to visualize in the tool bar of the embedded application. For further information about how to use Network Viewer Maps, visit the [Network viewer documentation](Visualization-tools#network-viewer).
