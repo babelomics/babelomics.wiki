@@ -14,5 +14,5 @@ Babelomics 5.0 has been mainly written in Java, but for some of the functionalit
 ## Databases
 
 For many of the analysis a cross reference database and a regulatory and pathway information is needed, here you can find which genomics and functional databases we have integrated to build Babelomics 5.0: 
-    *[_Ensembl 78 (December 2014)_](http://www.ensembl.org/index.html) and  [_Biomart_](http://www.biomart.org/) were used as main biological databases.
-    *[_RECON1 (December 2014)_](http://bigg.ucsd.edu/models/RECON1) for Genome-Scale Metabolic Network.
+* [_Ensembl 78 (December 2014)_](http://www.ensembl.org/index.html) and  [_Biomart_](http://www.biomart.org/) were used as main biological databases.
+* [_RECON1 (December 2014)_](http://bigg.ucsd.edu/models/RECON1) for Genome-Scale Metabolic Network.
