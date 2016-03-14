@@ -135,15 +135,19 @@ These are some questions that you should be able to answer about the previous ex
 <br>
 #### B. Exercises
 **Exercise 1. Random dataset**
-* Download [this random dataset](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/clustering/random_array.txt) and perform a clustering analysis.
+* Download [this random dataset](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/clustering/random_array.txt) and explore this dataset. 
+* Perform a clustering analysis.
 * What would we obtain for an analysis of data with no structure?
 * Do you obtain a result?
+* Could you download this image?
 * What can you say about this result?
 
 
 **Exercise 2. Zebrafish embryogenesis data**
 * Download [this file](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/clustering/zebrafish_embryo.txt) and perform a hierarchical clustering analysis of its genes. This example file contains the first 999 genes of the 3,657 genes that showed significant levels of differential expression in Mathavan et al. study (2005).
 * Do you see any patterns of gene expression between different developmental stages?
+* Could you download this image?
+* Could you download files with newick format? Do you know this format?
 * Are gene clusters of different developmental stages functionally enriched?
 
 
