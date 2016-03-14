@@ -152,18 +152,20 @@ These are some questions that you should be able to answer about the previous ex
 
 
 **Exercise 3. RNA-Seq data from Breast Invasive Carcinoma (BRCA)**
-- Open this file and explore the content: tcga_rnaseq.txt. Description: 
+1.  Open this file and explore the content: tcga_rnaseq.txt. Description: 
   *RNA-Seq data of BRCA samples taken from The Cancer Genome Atlas (TCGA) data portal. (http://cancergenome.nih.gov/) 
   *Contains 10 normal samples, 20 tumor samples with 2 subtypes (Basal-like and Her2-enriched). 
--  Upload your file to Babelomics 5.0. 
-- Go to section Expression > Clustering  and try several clustering strategies: 
-  *UPGMA + Euclidean (square) 
-UPGMA + Correlation coeff. (Spearman) 
-Which distance parameter is better for proper clustering?
+
+2.  Upload your file to Babelomics 5.0. 
+
+3.  Go to section Expression > Clustering  and try several clustering strategies: 
+* UPGMA + Euclidean (square) 
+* UPGMA + Correlation coeff. (Spearman) 
+* Which distance parameter is better for proper clustering?
 
 4. Repeat the analysis using the same distance parameters and SOTA method. 
-SOTA + Euclidean (square) 
-SOTA + Correlation coeff. (Spearman) 
+* SOTA + Euclidean (square) 
+* SOTA + Correlation coeff. (Spearman) 
 Do the results change based on the method or the distance parameter? 
 
 5.  Try to cluster your samples with K-means. 
