@@ -153,7 +153,7 @@ These are some questions that you should be able to answer about the previous ex
 
 **Exercise 3. RNA-Seq data from Breast Invasive Carcinoma (BRCA)**
 
-1.Open this file and explore the content: tcga_rnaseq.txt. Description: 
+1.Open [this file](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/clustering/tcga_rnaseq.txt) and explore the content: tcga_rnaseq.txt. Description: 
 * RNA-Seq data of BRCA samples taken from The Cancer Genome Atlas (TCGA) data portal. (http://cancergenome.nih.gov/) 
 * Contains 10 normal samples, 20 tumor samples with 2 subtypes (Basal-like and Her2-enriched). 
 <br>
