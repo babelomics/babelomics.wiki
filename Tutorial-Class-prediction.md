@@ -213,11 +213,13 @@ You can find the dataset for this exercise in the following files:
 **Data description**. RNA-Seq data of Lung squamous cell carcinoma (LUSC) samples taken from The Cancer Genome Atlas (TCGA) data portal.
 
 
+**Goal**.  We want to train several classification models. After this step, we are evaluating the best way of classifying our data from a test dataset.
+
 1) Download [TCGA_gene_LUSC_train.txt](sample_data/predictor/tca_gene_lusc_train.txt). 
 Contains 11 Normal and 150 Tumor samples.
 
 2) Download [TCGA_gene_LUSC_test.txt](sample_data/predictor/tca_gene_lusc_test.txt).
-Contains 6 Normal and 75 Tumor samples. We want to know if there is  a good way of classifying our data!
+Contains 6 Normal and 75 Tumor samples. 
 
 3) Upload your files to Babelomics 5.0.
 Go to section Expression > Class Prediction
@@ -243,7 +245,6 @@ Go to section Expression > Class Prediction
 
 |Go back to the [Worked examples for all tools](https://github.com/babelomics/babelomics/wiki/Worked-examples) page|
 | -----------:|
-
 
 
 
