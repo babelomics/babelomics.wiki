@@ -213,7 +213,7 @@ You can find the dataset for this exercise in the following files:
 **Data description**. RNA-Seq data of Lung squamous cell carcinoma (LUSC) samples taken from The Cancer Genome Atlas (TCGA) data portal.
 
 
-**Goal**.  We want to train several classification models. After this step, we are evaluating the best way of classifying our data from a test dataset.
+**Goals**.  We want to train several classification models. After this step, we are evaluating the best way of classifying our data from a test dataset.
 
 1) Download [TCGA_gene_LUSC_train.txt](sample_data/predictor/tca_gene_lusc_train.txt). 
 Contains 11 Normal and 150 Tumor samples.
