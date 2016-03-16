@@ -215,10 +215,10 @@ You can find the dataset for this exercise in the following files:
 
 **Goals**.  We want to train several classification models. After this step, we are evaluating the best way of classifying our data from a test dataset.
 
-1) Download [tca_gene_lusc_train.txt](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/tca_gene_lusc_train.txt). 
+1) Download [tca_gene_lusc_train.txt](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/predictor/tca_gene_lusc_train.txt). 
 Contains 11 Normal and 150 Tumor samples.
 
-2) Download [tca_gene_lusc_test.txt](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/tca_gene_lusc_test.txt).
+2) Download [tca_gene_lusc_test.txt](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/predictor/tca_gene_lusc_test.txt).
 Contains 6 Normal and 75 Tumor samples. 
 
 3) Upload your files to Babelomics 5.0.
