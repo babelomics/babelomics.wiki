@@ -175,6 +175,8 @@ Class prediction for 5 best classifiers  by selected algorithms.
 
 ### Worked examples and exercises  
 
+#### Exercise 1
+
 
 In this example we are going to analyse a dataset from *Golub et al. (1999)*. In that paper they were studying two different types of leukemia (acute myeloid leukemia (AML) and acute lymphoblastic leukemia (ALL) in order to detect differences between them. This dataset have 3051 genes and 38 arrays, 27 of them labeled as ALL and 11 of them as AML.
 
@@ -186,7 +188,7 @@ You can find the dataset for this exercise in the following files:
   * The second one will be used to predict the classes (test dataset): [datatestgolub.txt](sample_data/predictor/datatestgolub.txt)
 
 
-#### Training exercises 
+##### A. Training  
 
 - Train with _KNN algorithm_.  Upload the datafile and select the variable TUMOR. In order to get the exercises fast select **5 repeats of 5-fold cross validation**. In this exercise do not select any *feature selection* method.
 - Repeat the exercise but select CFS *feature selection* method, which one works better?  why? how many genes were selected
@@ -196,7 +198,7 @@ You can find the dataset for this exercise in the following files:
 
 
 
-#### Test exercises 
+#### B. Test 
 
 * Now we select the option **Train and test** and select _datatraingolub_ and _datatestgolub_.
 * We can select KNN without *feaure method* to speed up the exercise.
@@ -205,9 +207,32 @@ You can find the dataset for this exercise in the following files:
  ALL	ALL	ALL	ALL	ALL	ALL	AML	AML
 ```
 * Are the predictions right? Do you get the same results with SVM?
+<br><br>
+
+#### Exercise 2
+**Data description**. RNA-Seq data of Lung squamous cell carcinoma (LUSC) samples taken from The Cancer Genome Atlas (TCGA) data portal.
 
 
-<br>
+1) Download [TCGA_gene_LUSC_train.txt](sample_data/predictor/tca_gene_lusc_train.txt). 
+Contains 11 Normal and 150 Tumor samples.
+
+2) Download [TCGA_gene_LUSC_test.txt](sample_data/predictor/tca_gene_lusc_test.txt).
+Contains 6 Normal and 75 Tumor samples. We want to know if there is  a good way of classifying our data!
+
+3) Upload your files to Babelomics 5.0.
+Go to section Expression > Class Prediction
+
+4) Try several classification strategies:
+* Select SVM, KNN and Random Forest
+* Select Leave-one-out for error estimation
+* Select Correlation-based Feature Selection (CFS)
+
+5) Download test_result.txt
+* Which supervised classification method(s) works better?
+* How many genes were used for the prediction?
+* Are the selected genes same for all methods?
+
+
 
 ***
 |Go back to the [Class Prediction](https://github.com/babelomics/babelomics/wiki/Class-prediction) page|
@@ -218,8 +243,6 @@ You can find the dataset for this exercise in the following files:
 
 |Go back to the [Worked examples for all tools](https://github.com/babelomics/babelomics/wiki/Worked-examples) page|
 | -----------:|
-
-
 
 
 
