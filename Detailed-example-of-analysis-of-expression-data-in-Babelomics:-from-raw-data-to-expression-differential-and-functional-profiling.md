@@ -57,8 +57,7 @@ GSM34402.CEL GSM34402 RA_z RA rheumatoid_arthritis
 - To remove systematic variations arising from the measurement process and to obtain a common measure for all chips, will make the **normalization   data** from _Processing / Normalization / Microarray One Channel / Affymetrix_.  We choose default parameters.  Would it make sense to normalize data in our experiment into several groups or better all at once in a single process normalization?
 - So far the tool does not know which group each array. I would have to say it from _Processing / Edit_ . Here, select the data that we have normalized and generate a new variable called **class** (for example) and will include three categories: osteo, reu and normal. [More information  to edit variables](https://github.com/babelomics/babelomics/wiki/Edit).
 - Before beginning the analysis of differential expression, we would like to explore the data again now that are already normalized. At the begining, we think  patients belonging to each of the three groups listed, showing a regular expression pattern for each group. To verify this, we will make a clustering analysis: 
-
-    * **Clustering**. From _Expression / Clustering_. We select our normalized data. We use default parameters in clustering and select **SOTA** method. Have more detailed information clustering methods in this [link] (https://github.com/babelomics/babelomics/wiki/Tutorial%20Clustering). **Samples are grouped as we thought before clustering?**  Interpret these results.
+* **Clustering**. From _Expression / Clustering_. We select our normalized data. We use default parameters in clustering and select **SOTA** method. Have more detailed information clustering methods in this [link] (https://github.com/babelomics/babelomics/wiki/Tutorial%20Clustering). **Samples are grouped as we thought before clustering?**  Interpret these results.
 
 
 Some more questions:
