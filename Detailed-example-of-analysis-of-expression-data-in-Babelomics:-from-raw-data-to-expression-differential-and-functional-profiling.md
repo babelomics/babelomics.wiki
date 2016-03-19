@@ -12,10 +12,10 @@ We would use the same data expression arrays used by the authors and play the an
 
 This is the article (no need to download): [Molecular signatures and new candidates to target the pathogenesis of rheumatoid arthritis] (http://physiolgenomics.physiology.org/content/42A/4/267.long). Physiol Genomics2010 November 29, 42A (4): 267-82.
 
-**Raw data** for the study are in the repository Gene Expression Omnibus, specifically in this [link] (http://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE1919&format=file ). You have to download a compressed folder called GSE1919_RAW.tar (takes a while, because it weighs 45.9 Mb). 
+**Raw data** for the study are in the repository Gene Expression Omnibus. The code in GEO is GSE1919. Could you find and download these data?. This is a good way to get contact with GEO!  In any case, it is possible to download raw data from this [link] (http://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE1919&format=file ). You have to download a compressed folder called GSE1919_RAW.tar (takes a while, because it weighs 45.9 Mb). 
 
 
-### Objective 
+### Goals 
 
 Performing a bioinformatic analysis of expression data [Babelomics] (http://bioinfo.cipf.es/apps-beta/babelomics/5.0.0/) designed to show that genes are differentially expressed between groups of subjects listed above. We are also interested in the functional interpretation of the results.
 
@@ -57,7 +57,8 @@ GSM34402.CEL GSM34402 RA_z RA rheumatoid_arthritis
 - To remove systematic variations arising from the measurement process and to obtain a common measure for all chips, will make the **normalization   data** from _Processing / Normalization / Microarray One Channel / Affymetrix_.  We choose default parameters.  Would it make sense to normalize data in our experiment into several groups or better all at once in a single process normalization?
 - So far the tool does not know which group each array. I would have to say it from _Processing / Edit_ . Here, select the data that we have normalized and generate a new variable called **class** (for example) and will include three categories: osteo, reu and normal. [More information  to edit variables](https://github.com/babelomics/babelomics/wiki/Edit).
 - Before beginning the analysis of differential expression, we would like to explore the data again now that are already normalized. At the begining, we think  patients belonging to each of the three groups listed, showing a regular expression pattern for each group. To verify this, we will make a clustering analysis: 
-     * **Clustering**. From _Expression / Clustering_. We select our normalized data. We use default parameters in clustering and select **SOTA** method. Have more detailed information clustering methods in this [link] (https://github.com/babelomics/babelomics/wiki/Tutorial%20Clustering). **Samples are grouped as we thought before clustering?**  Interpret these results.
+
+    * **Clustering**. From _Expression / Clustering_. We select our normalized data. We use default parameters in clustering and select **SOTA** method. Have more detailed information clustering methods in this [link] (https://github.com/babelomics/babelomics/wiki/Tutorial%20Clustering). **Samples are grouped as we thought before clustering?**  Interpret these results.
 
 
 Some more questions:
