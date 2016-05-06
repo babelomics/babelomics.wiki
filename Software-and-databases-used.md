@@ -18,3 +18,18 @@ For many of the analysis a cross reference database and a regulatory and pathway
 * [_TAIR10 2010-09_](https://www.arabidopsis.org/) for Arabidopsis Thaliana.
 * [_RECON1 (December 2014)_](http://bigg.ucsd.edu/models/RECON1) for Genome-Scale Metabolic Network.
 
+
+Protein-Protein Interaction databases in SNOW tool:
+* IntAct (IntAct Molecular Interaction Database, http://www.ebi.ac.uk/intact/, doi: 10.1093/nar/gkp878)
+* MINT (Molecular INTeraction database, PMCID: PMC1751541)
+* BIND (Biomolecular Interaction Network Database, PMID: 12519993)
+* DIP (Database of Interacting Proteins, PMCID: PMC102387)
+* HPRD (Human Protein Reference Database, doi: 10.1093/nar/gkn892.)
+
+
+Protein-Protein Interaction databases in NetworkMiner tool:
+* IntAct (2011-01-19 version)
+* MINT (2011-01-19 version)
+* BioGRID (version 3.1.72)
+
+
