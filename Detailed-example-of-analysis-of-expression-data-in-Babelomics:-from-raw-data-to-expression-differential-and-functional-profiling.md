@@ -85,7 +85,7 @@ As we work with pairwise comparisons, Babelomics display the 3 categories (norma
 For each of these three comparisons launch a job to show us the corresponding results of differential expression. The values ​​of the parameters will leave them with what appears by default.
 
 ##### Questions
-**A. In comparison vs. Osteoarthritis Normal using the limma test:**
+**A. In comparison  Osteoarthritis vs.Normal using the limma test:**
 - How many differentially expressed genes detected?
 - How are sorted the genes in the heatmap?
 - What is the relationship between statistic **p-value and adj.p-value**?
