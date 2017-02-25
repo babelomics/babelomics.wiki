@@ -17,7 +17,7 @@ This is the article (no need to download): [Molecular signatures and new candida
 
 ### Goals 
 
-Performing a bioinformatic analysis of expression data [Babelomics] (http://bioinfo.cipf.es/apps-beta/babelomics/5.0.0/) designed to show that genes are differentially expressed between groups of subjects listed above. We are also interested in the functional interpretation of the results.
+Performing a bioinformatic analysis of expression data [Babelomics] (http://courses.babelomics.org/) designed to show that genes are differentially expressed between groups of subjects listed above. We are also interested in the functional interpretation of the results.
 
 
 ### Data
