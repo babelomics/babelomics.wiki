@@ -51,7 +51,7 @@ GSM34402.CEL GSM34402 RA_z RA rheumatoid_arthritis
    * 3. Functional Profiling
 
 <br>
-##### 1. Processing
+#### 1. Processing
 
 - We upload **raw data** in Babelomics. So we got a compressed folder containing all samples. As we download raw data from the GEO repository, we could load it in Babelomics on the _Upload data_. Note that the data is from Affymetrix. In the tutorial there are some [clues](https://github.com/babelomics/babelomics/wiki/Upload-your-data) to upload data.
 - To remove systematic variations arising from the measurement process and to obtain a common measure for all chips, will make the **normalization   data** from _Processing / Normalization / Microarray One Channel / Affymetrix_.  We choose default parameters.  Would it make sense to normalize data in our experiment into several groups or better all at once in a single process normalization?
@@ -68,7 +68,7 @@ Some more questions:
 
 
 <br>
-##### 2. Differential expression analysis
+#### 2. Differential expression analysis
 
 Data are already normalized and ready for differential expression analysis. We would like to find genes differentially expressed in the following comparisons:
 * Osteoarthritis vs. Normal
@@ -104,7 +104,7 @@ For each of these three comparisons launch a job to show us the corresponding re
 
 
 <br>
-##### 3. Functional Profiling
+#### 3. Functional Profiling
 Differential Expression Analysis gives us significant genes for each comparison of interest described above. This information is very useful, but also we would like to know which biological functions are _behind_ these genes and even know if there are groups of genes with a common expression pattern that shares these features.
 
 From the results of differential expression analysis in comparison **Osteoarthritis  vs. Normal**:
