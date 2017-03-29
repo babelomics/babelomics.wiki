@@ -6,7 +6,7 @@ Babelomics is an integrative platform for the analysis of Transcriptomics, Prote
 Babelomics has been extensively re-engineered and now it includes the use of web services and HMTL5 technology features, a new user interface with persistent sessions and a new extended database of gene identifiers. Babelomics is available at http://www.babelomics.org 
 
 
-###**Some rationale about the name...**
+### **Some rationale about the name...**
 
 This resource is named after the tale The Babel library, by the famous Argentinean writer [Jorge Luis Borges] (http://en.wikipedia.org/wiki/Jorge_Luis_Borges). In the tale an infinite library is described:
 
