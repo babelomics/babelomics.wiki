@@ -8,7 +8,7 @@ Babelomics has been extensively re-engineered and now it includes the use of web
 
 ### **Some rationale about the name...**
 
-This resource is named after the tale The Babel library, by the famous Argentinean writer [Jorge Luis Borges] (http://en.wikipedia.org/wiki/Jorge_Luis_Borges). In the tale an infinite library is described:
+This resource is named after the tale The Babel library, by the famous Argentinean writer [[Jorge Luis Borges|http://en.wikipedia.org/wiki/Jorge_Luis_Borges]]. In the tale an infinite library is described:
 
 _"The universe (which others call the Library) is composed of an indefinite and perhaps infinite number of hexagonal galleries... There are five shelves for each of the hexagon's walls; each shelf contains thirty-five books of uniform format; each book is of four hundred and ten pages; each page, of forty lines, each line, of some eighty letters which are black in color."_ 
 
