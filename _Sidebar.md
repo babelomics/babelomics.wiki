@@ -31,7 +31,7 @@
     - [Diferential expression for RNA-Seq](Tutorial-Differential-Expression-for-RNA-Seq)
 - [[Genomics]]
     - [[Association Analysis for SNPs microarrays|Tutorial SNP Association Analysis]] 
-    - [Association Analysis for sequence data](Tutorial Burden test)
+    - [[Association Analysis for sequence data|Tutorial Burden test]]
 - [[Cancer]]
 - [[Functional]]
     - [FatiGO: Single Enrichment](Single Enrichment)
