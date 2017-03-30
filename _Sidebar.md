@@ -34,10 +34,10 @@
     - [[Association Analysis for sequence data|Tutorial Burden test]]
 - [[Cancer]]
 - [[Functional]]
-    - [FatiGO: Single Enrichment](Single Enrichment)
-    - [LogisticModel: Gene Set Enrichment](Gene Set Enrichment)
-    - [SNOW: Network Enrichment](https://github.com/babelomics/babelomics/wiki/network-enrichment-(snow))
-    - [NetworkMiner: Gene Set Network Enrichment](Gene Set Network Enrichment (Network Miner))
+    - [[FatiGO: Single Enrichment|Single Enrichment]]
+    - [[LogisticModel: Gene Set Enrichment|Gene Set Enrichment]]
+    - [[SNOW: Network Enrichment|https://github.com/babelomics/babelomics/wiki/network-enrichment-(snow)]]
+    - [[NetworkMiner: Gene Set Network Enrichment|Gene Set Network Enrichment (Network Miner)]]
 
 [[Worked examples]]
 ====================
