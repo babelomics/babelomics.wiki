@@ -30,7 +30,7 @@
     - [Diferential expression for arrays](Tutorial-Differential-Expression-for-arrays)
     - [Diferential expression for RNA-Seq](Tutorial-Differential-Expression-for-RNA-Seq)
 - [[Genomics]]
-    - [Association Analysis for SNPs microarrays](Tutorial SNP Association Analysis) 
+    - [[Association Analysis for SNPs microarrays|Tutorial SNP Association Analysis]] 
     - [Association Analysis for sequence data](Tutorial Burden test)
 - [[Cancer]]
 - [[Functional]]
