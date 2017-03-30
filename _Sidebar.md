@@ -49,9 +49,9 @@
   - [Class prediction] (https://github.com/babelomics/babelomics/wiki/Tutorial-Class-prediction#worked-examples-and-exercises)
 
 - Functional
-  - [Single Enrichment] (https://github.com/babelomics/babelomics/wiki/Single%20Enrichment)
-  - [Gene Set Enrichment] (https://github.com/babelomics/babelomics/wiki/Gene%20Set%20Enrichment)
-  - [Network Enrichment] (https://github.com/babelomics/babelomics/wiki/network-enrichment-(snow))
-  - [Gene Set Network Enrichment] (Gene Set Network Enrichment (Network Miner))
+  - [[Single Enrichment|https://github.com/babelomics/babelomics/wiki/Single%20Enrichment]]
+  - [[Gene Set Enrichment| (https://github.com/babelomics/babelomics/wiki/Gene%20Set%20Enrichment]]
+  - [[Network Enrichment| (https://github.com/babelomics/babelomics/wiki/network-enrichment-(snow)]]
+  - [[Gene Set Network Enrichment| (Gene Set Network Enrichment (Network Miner)]]
 
 - [[Example-data]]
