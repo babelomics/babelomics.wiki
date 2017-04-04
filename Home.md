@@ -23,19 +23,19 @@ The general pipeline of the Babelomics main working areas can be easily visualiz
 
 * **[[Processing|Main areas. Processing]]**. You can find in this menu all tools for data preprocessing (transformations, missing value imputation, merging replicates...), microarray and RNA-seq *normalization*. From here you can edit variables for your uploaded data.
 
-* **[Expression](Main areas. Expression)**. Under this section you will find the tools for *gene expression* analysis as *differential gene expression* (RNA-Seq and microarrays data), supervised and unsupervised analysis (*class discovery* and *clustering*).  
+* **[[Expression|Main areas. Expression]]**. Under this section you will find the tools for *gene expression* analysis as *differential gene expression* (RNA-Seq and microarrays data), supervised and unsupervised analysis (*class discovery* and *clustering*).  
 
-* **[Genomics](Main areas. Genomics)**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs.  Also there is an approach in association studies when using sequence data.
+* **[[Genomics|Main areas. Genomics]]**. Tools to analyze SNP data from GWAS (Genome-Wide Association Studies) and TDTs.  Also there is an approach in association studies when using sequence data.
 
-* **[Cancer](Main areas. Cancer)**.  Two different approaches to analyse cancer genomic sequences.
+* **[[Cancer|Main areas. Cancer]]**.  Two different approaches to analyse cancer genomic sequences.
 
-* **[Functional](Main areas. Functional)**.  Different options for the functional interpretation of the genomic data previously analyzed in the above sections. 
+* **[[Functional|Main areas. Functional]]**.  Different options for the functional interpretation of the genomic data previously analyzed in the above sections. 
 
 
 <br>
 
 ## Tutorial
-In the [tutorial](wiki/Tutorial) you will learn how to use Babelomics. Tutorial covers main functionalities such as:
+In the [[tutorial|wiki/Tutorial]] you will learn how to use Babelomics. Tutorial covers main functionalities such as:
 * User interface functionality.
 * Creating an account.
 * WEB forms:  inputs, steps and outputs.
@@ -46,7 +46,7 @@ In the [tutorial](wiki/Tutorial) you will learn how to use Babelomics. Tutorial 
 
 ## Frequently asked questions
 
-You can browse the most typical questions [FAQ](wiki/FAQ). 
+You can browse the most typical questions [[FAQ|wiki/FAQ]]. 
 
 
 
@@ -54,9 +54,9 @@ You can browse the most typical questions [FAQ](wiki/FAQ).
 
 ## Technical information
 
-* [Requirements](wiki/Requirements).  What do you need for using Babelomics 5.0? 
+* [[Requirements|wiki/Requirements]].  What do you need for using Babelomics 5.0? 
 
-* [Software and databases used](wiki/Software and databases used). Here you will find information about the software and databases that have been used for building Babelomics.
+* [[Software and databases used|wiki/Software and databases used]]. Here you will find information about the software and databases that have been used for building Babelomics.
 
 
 
@@ -75,4 +75,4 @@ You can browse the most typical questions [FAQ](wiki/FAQ).
 
 ## Citation
 
-Alonso R, Salavert F, Garcia-Garcia F, Carbonell-Caballero J, Bleda M, Garcia-Alonso L, Sanchis-Juan A, Perez-Gil D, Marin-Garcia P, Sanchez R, Cubuk C, Hidalgo MR, Amadoz A, Hernansaiz-Ballesteros RD, Alemán A, Tarraga J, Montaner D, Medina I and  Dopazo J. **Babelomics 5.0: functional interpretation for new generations of genomic data**. *Nucl. Acids Res. (2015) 43 (W1): W117-W121. doi: doi: 10.1093/nar/gkv384* - [NAR](https://nar.oxfordjournals.org/content/43/W1/W117.full) - [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/25897133) - [Google Scholar](https://scholar.google.es/scholar?hl=en&q=Babelomics+5.0%3A+functional+interpretation+for+new+generations+of+genomic+data.&btnG=&as_sdt=1%2C5)
+Alonso R, Salavert F, Garcia-Garcia F, Carbonell-Caballero J, Bleda M, Garcia-Alonso L, Sanchis-Juan A, Perez-Gil D, Marin-Garcia P, Sanchez R, Cubuk C, Hidalgo MR, Amadoz A, Hernansaiz-Ballesteros RD, Alemán A, Tarraga J, Montaner D, Medina I and  Dopazo J. **Babelomics 5.0: functional interpretation for new generations of genomic data**. *Nucl. Acids Res. (2015) 43 (W1): W117-W121. doi: doi: 10.1093/nar/gkv384* - [NAR](https://nar.oxfordjournals.org/content/43/W1/W117.full) - [[PubMed|http://www.ncbi.nlm.nih.gov/pubmed/25897133]] - [[Google Scholar|https://scholar.google.es/scholar?hl=en&q=Babelomics+5.0%3A+functional+interpretation+for+new+generations+of+genomic+data.&btnG=&as_sdt=1%2C5]]
