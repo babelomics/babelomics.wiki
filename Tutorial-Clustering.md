@@ -24,6 +24,7 @@
 ***
 
 <br><br><br>
+
 ### INPUT 
 #####Input data
 * *Input data* should be a  matrix upload as the data type *Data matrix expression*. See data types [here](Data Types).
@@ -60,6 +61,7 @@ gen10	0.71	1.03	-0.25		1.03
 Here you can load  a small dataset from our server. You can use them to run this example and see how the tool works. Click on the links to load the data: *fibroblasts k-means clustering.* 
 
 <br>
+
 ### STEPS
 #####Select your data 
 First step is to select your data to analyze.
@@ -97,6 +99,7 @@ Press launch button and wait until the results is finished. A normal job may las
 [[images/snow/input/launch.png]]
 
 <br>
+
 ### OUTPUT 
 #### Input parameters 
 In this section you will find a reminder of the parameters or settings you have used to run the analysis.
@@ -117,6 +120,7 @@ For each type of clustering method used, Babelomics will provide a graphical rep
 
 
 <br>
+
 ### Worked examples and exercises
 
 #### A. Online example
@@ -133,6 +137,7 @@ These are some questions that you should be able to answer about the previous ex
 * Launch this online example using different clustering methods and compare the results. Which are the differences between the results of these results for different methods?
 
 <br>
+
 #### B. Exercises
 **Exercise 1. Random dataset**
 * Download [this random dataset](https://raw.githubusercontent.com/wiki/babelomics/babelomics/sample_data/clustering/random_array.txt) and explore this dataset. 
@@ -186,12 +191,13 @@ These are some questions that you should be able to answer about the previous ex
 * Can we say that K-means is good to distinguish tumor from normal?
 
 <br>
+
 ***
-|Go back to the [Clustering](https://github.com/babelomics/babelomics/wiki/Clustering) page|
+|Go back to the [[Clustering|https://github.com/babelomics/babelomics/wiki/Clustering]] page|
 | -----------:|
 
-|Go back to the [Home](https://github.com/babelomics/babelomics/wiki) page|
+|Go back to the [[Home|https://github.com/babelomics/babelomics/wiki]] page|
 | -----------:|
 
-|Go back to the [Worked examples for all tools](https://github.com/babelomics/babelomics/wiki/Worked-examples) page|
+|Go back to the [[Worked examples for all tools|https://github.com/babelomics/babelomics/wiki/Worked-examples]] page|
 | -----------:|
