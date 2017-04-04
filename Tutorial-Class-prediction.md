@@ -20,6 +20,7 @@
 ***
 
 <br><br><br>
+
 ### INPUT 
 #####Input data
 Input data matrix should be in a plain text and tab-separated file as following: 
@@ -56,6 +57,7 @@ Here you can load a small dataset from our server. You can use them to run this 
 
 
 <br>
+
 ### STEPS
 ##### Select train data
 First step is to select your data to analyze.
@@ -151,6 +153,7 @@ Press launch button and wait until the results is finished. A normal job may las
 
 
 <br>
+
 ### OUTPUT 
 #### Train
 #####Summary
