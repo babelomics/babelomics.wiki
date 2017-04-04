@@ -11,14 +11,14 @@ To do this, authors designed an experiment using  **expression arrays**, disting
  
 We would use the same data expression arrays used by the authors and play the analysis of microarray data.
 
-This is the article (no need to download): [Molecular signatures and new candidates to target the pathogenesis of rheumatoid arthritis] (http://physiolgenomics.physiology.org/content/42A/4/267.long). Physiol Genomics2010 November 29, 42A (4): 267-82.
+This is the article (no need to download): [[Molecular signatures and new candidates to target the pathogenesis of rheumatoid arthritis|http://physiolgenomics.physiology.org/content/42A/4/267.long]]. Physiol Genomics2010 November 29, 42A (4): 267-82.
 
-**Raw data** for the study are in the repository Gene Expression Omnibus. The code in GEO is GSE1919. Could you find and download these data?. This is a good way to get contact with GEO!  In any case, it is possible to download raw data from this [link] (http://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE1919&format=file ). You have to download a compressed folder called GSE1919_RAW.tar (takes a while, because it weighs 45.9 Mb). 
+**Raw data** for the study are in the repository Gene Expression Omnibus. The code in GEO is GSE1919. Could you find and download these data?. This is a good way to get contact with GEO!  In any case, it is possible to download raw data from this [[link|http://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE1919&format=file]]. You have to download a compressed folder called GSE1919_RAW.tar (takes a while, because it weighs 45.9 Mb). 
 
 
 ### Goals 
 
-Performing a bioinformatic analysis of expression data [Babelomics] (http://courses.babelomics.org/) designed to show that genes are differentially expressed between groups of subjects listed above. We are also interested in the functional interpretation of the results.
+Performing a bioinformatic analysis of expression data [[Babelomics|http://courses.babelomics.org/]] designed to show that genes are differentially expressed between groups of subjects listed above. We are also interested in the functional interpretation of the results.
 
 
 ### Data
@@ -52,13 +52,14 @@ GSM34402.CEL GSM34402 RA_z RA rheumatoid_arthritis
    * 3. Functional Profiling
 
 <br>
+
 #### 1. Processing
 
-- We upload **raw data** in Babelomics. So we got a compressed folder containing all samples. As we download raw data from the GEO repository, we could load it in Babelomics on the _Upload data_. Note that the data is from Affymetrix. In the tutorial there are some [clues](https://github.com/babelomics/babelomics/wiki/Upload-your-data) to upload data.
+- We upload **raw data** in Babelomics. So we got a compressed folder containing all samples. As we download raw data from the GEO repository, we could load it in Babelomics on the _Upload data_. Note that the data is from Affymetrix. In the tutorial there are some [[clues|https://github.com/babelomics/babelomics/wiki/Upload-your-data]] to upload data.
 - To remove systematic variations arising from the measurement process and to obtain a common measure for all chips, will make the **normalization   data** from _Processing / Normalization / Microarray One Channel / Affymetrix_.  We choose default parameters.  Would it make sense to normalize data in our experiment into several groups or better all at once in a single process normalization?
-- So far the tool does not know which group each array. I would have to say it from _Processing / Edit_ . Here, select the data that we have normalized and generate a new variable called **class** (for example) and will include three categories: osteo, reu and normal. [More information  to edit variables](https://github.com/babelomics/babelomics/wiki/Edit).
+- So far the tool does not know which group each array. I would have to say it from _Processing / Edit_ . Here, select the data that we have normalized and generate a new variable called **class** (for example) and will include three categories: osteo, reu and normal. [[More information  to edit variables|https://github.com/babelomics/babelomics/wiki/Edit]].
 - Before beginning the analysis of differential expression, we would like to explore the data again now that are already normalized. At the begining, we think  patients belonging to each of the three groups listed, showing a regular expression pattern for each group. To verify this, we will make a clustering analysis: 
-* **Clustering**. From _Expression / Clustering_. We select our normalized data. We use default parameters in clustering and select **SOTA** method. Have more detailed information clustering methods in this [link] (https://github.com/babelomics/babelomics/wiki/Tutorial%20Clustering). **Samples are grouped as we thought before clustering?**  Interpret these results.
+* **Clustering**. From _Expression / Clustering_. We select our normalized data. We use default parameters in clustering and select **SOTA** method. Have more detailed information clustering methods in this [[link| https://github.com/babelomics/babelomics/wiki/Tutorial%20Clustering]]. **Samples are grouped as we thought before clustering?**  Interpret these results.
 
 
 Some more questions:
@@ -69,6 +70,7 @@ Some more questions:
 
 
 <br>
+
 #### 2. Differential expression analysis
 
 Data are already normalized and ready for differential expression analysis. We would like to find genes differentially expressed in the following comparisons:
@@ -95,7 +97,7 @@ For each of these three comparisons launch a job to show us the corresponding re
 - Open the text file with significant results. Do you know each statistical indicators appear? (**Significant results /  Statistic table values**).
 - Genes differentially expressed, are the same in both methods?. To quantify this intersection there are several ways, both need to use the txt files with significant genes in both jobs (they are in the section **significative results**):
  * Unload both text files and read from R. The function **intersect** gets  the common genes.
- * Another option to intersect two sets of identifiers (genes, miRNAs ....) is [Venny](http://bioinfogp.cnb.csic.es/tools/venny/): a tool very useful and easy to use to assess intersections. To do this open each of the two preceding text file with a spreadsheet and select ids genes and paste it into Venny, same for the second file and determines the number of genes that are differentially expressed in both scenarios.
+ * Another option to intersect two sets of identifiers (genes, miRNAs ....) is [[Venny|http://bioinfogp.cnb.csic.es/tools/venny/]]: a tool very useful and easy to use to assess intersections. To do this open each of the two preceding text file with a spreadsheet and select ids genes and paste it into Venny, same for the second file and determines the number of genes that are differentially expressed in both scenarios.
 - Why both methods give different results?
 
 **B. Can you reproduce the above process for all other comparisons?**
@@ -105,12 +107,13 @@ For each of these three comparisons launch a job to show us the corresponding re
 
 
 <br>
+
 #### 3. Functional Profiling
 Differential Expression Analysis gives us significant genes for each comparison of interest described above. This information is very useful, but also we would like to know which biological functions are _behind_ these genes and even know if there are groups of genes with a common expression pattern that shares these features.
 
 From the results of differential expression analysis in comparison **Osteoarthritis  vs. Normal**:
-- Perform **Single Enrichment Analysis** in genes that are  **UP expressed in osteoarthritis**, using biological databases: GO biological process, molecular function GO and GO cellular component. **Note**: from the results of the analysis of differential expression, you can forward this output directly as input enrichment analysis (**significative results vs. genome top list Send to Single Enrichment tool**). Already in Single Enrichment form, you will have to complete the fields: **organism**  and **databases** of interest for you. Finally assign a name to the job and launch the job!
- * Are there functions that are overrepresented in this group of genes UP expressed in osteoarthritis?
+- Perform **Single Enrichment Analysis** in genes that are  **UP expressed in osteoarthritis**, using biological databases: GO biological process, molecular function GO and GO cellular component. **Note**: from the results of the analysis of differential expression, you can forward this output directly as input enrichment analysis (**significant results vs. genome top list Send to Single Enrichment tool**). Already in Single Enrichment form, you will have to complete the fields: **organism**  and **databases** of interest for you. Finally assign a name to the job and launch the job!
+ * Are there functions that are over-represented in this group of genes UP expressed in osteoarthritis?
  * Repeat enrichment analysis by changing the p-value adjusted to 0.1. Are there significant variations in results?
  * **Interpret graphical representation of the GO biological process**
 
