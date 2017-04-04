@@ -26,7 +26,7 @@
 <br><br><br>
 
 ### INPUT 
-#####Input data
+##### Input data
 * *Input data* should be a  matrix upload as the data type *Data matrix expression*. See data types [here](Data Types).
 
 * This file is a plain text and tab-separated file as following: 
@@ -57,19 +57,19 @@ gen10	0.71	1.03	-0.25		1.03
 * There is no special character for missing values, simply leave these places empty. 
 * All lines beginning with "#" are treated as commentaries. The first one with *#NAMES* is *mandatory*.
 
-#####Online example
+##### Online example
 Here you can load  a small dataset from our server. You can use them to run this example and see how the tool works. Click on the links to load the data: *fibroblasts k-means clustering.* 
 
 <br>
 
 ### STEPS
-#####Select your data 
+##### Select your data 
 First step is to select your data to analyze.
 
-#####Select type of clustering
+##### Select type of clustering
 Select how you want to cluster input data. You can choose samples and/or genes.
 
-#####Select method
+##### Select method
 Select the method you want to use for the analysis:
 * *UPGMA*
 * *SOTA* 
@@ -78,7 +78,7 @@ Select the method you want to use for the analysis:
 See **[Clustering](Clustering)** section for detailed information about methods.
 
 
-#####Choose distance
+##### Choose distance
 Select the distance you want to use for the analysis.
 
 * *Euclidean (normal)*
@@ -89,12 +89,12 @@ Select the distance you want to use for the analysis.
 
 See **[Clustering](Clustering)** section for details on the algorithms.
 
-#####Fill information job 
+##### Fill information job 
 * Select the output folder
 * Choose a job name
 * Specify a description for the job if desired.
 
-#####Press Launch job button
+##### Press Launch job button
 Press launch button and wait until the results is finished. A normal job may last approximately few minutes but the time may vary depending on the size of data. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. When the analysis is finished, you will see the label "Ready". Then, click on it and you will be redirected to the results page.
 [[images/snow/input/launch.png]]
 
