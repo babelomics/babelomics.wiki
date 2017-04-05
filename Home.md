@@ -58,7 +58,7 @@ You can browse the most typical questions [[FAQ|wiki/FAQ]].
 
 * [[Software and databases used|wiki/Software and databases used]]. Here you will find information about the software and databases that have been used for building Babelomics.
 
-
+[[Software and databases used|Software and databases used]]
 
  
 
