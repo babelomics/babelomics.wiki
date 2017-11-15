@@ -35,7 +35,7 @@ The general pipeline of the Babelomics main working areas can be easily visualiz
 <br>
 
 ## Tutorial
-In the [[tutorial|wiki/Tutorial]] you will learn how to use Babelomics. Tutorial covers main functionalities such as:
+In the [tutorial](https://github.com/babelomics/babelomics/wiki/tutorial) you will learn how to use Babelomics. Tutorial covers main functionalities such as:
 * User interface functionality.
 * Creating an account.
 * WEB forms:  inputs, steps and outputs.
@@ -46,7 +46,7 @@ In the [[tutorial|wiki/Tutorial]] you will learn how to use Babelomics. Tutorial
 
 ## Frequently asked questions
 
-You can browse the most typical questions [[FAQ|wiki/FAQ]]. 
+You can browse the most typical questions [FAQ](https://github.com/babelomics/babelomics/wiki/FAQ). 
 
 
 
