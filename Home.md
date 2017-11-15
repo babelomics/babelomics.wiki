@@ -66,7 +66,7 @@ You can browse the most typical questions [[FAQ|wiki/FAQ]].
 <br>
 
 ## Contact
-* To report an **error** or **suggestion**, please contact us at: babelomics@cipf.es
+* To report an **error** or **suggestion**, please contact us at: babelomics@clinbioinfosspa.es
 
 * If you are using Babelomics in **training activities**, we would like to know to provide additional documentation, exercises and other information of interest for you.
 
