@@ -15,10 +15,13 @@
 
 ### Chrome
 
+[Download Old Chrome versions](https://www.slimjet.com/chrome/google-chrome-old-version.php)
+
 * 36.0.1985.18 - **Supported**
 * 37.0.2062.120 - **Supported**
 * 38.0.2125 - **Supported**
 * 39.0.2171 - **Supported**
 * 48.0.2564.97 - **Supported**
 * 59.0.30.71.109 - **Supported**
+* 62.0.3202.75 - **Supported** Recommended version
 * 64.0.3282.162 - **Not supported**
