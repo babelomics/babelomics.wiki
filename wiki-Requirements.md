@@ -2,6 +2,10 @@
 
 ## Known supported versions of browsers
 
+### Internet Explorer
+
+* We don't provide support for Internet Explorer in any version.
+
 ### Firefox
 
 * Firefox 28.0 Debian 6.0 - **Supported**
@@ -25,4 +29,8 @@
 * 48.0.2564.97 - **Supported**
 * 59.0.30.71.109 - **Supported**
 * 62.0.3202.75 - **Supported** Recommended version
+
+#### On top of that version is not working, because Polymer compatibility layer is not supporting that version anymore.
+
 * 64.0.3282.162 - **Not supported**
+* 67.0.3396.99 (Official Build) (64-bit) - **Not supported** 
