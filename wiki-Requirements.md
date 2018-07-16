@@ -12,6 +12,7 @@
 * Version 38 - **Supported**
 * Version 40 - **Supported**
 * Version 58.0.2 - **Supported**
+* Version 61.0.1 - Quantum (tested in Mint) **Supported**
 
 ### Chrome
 
