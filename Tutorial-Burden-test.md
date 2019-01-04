@@ -6,7 +6,6 @@
 
 
 
-<br>
 #### STEPS
 [1. Select your data](tutorial-burden-test#select-your-data)<br>
 [2. Select regions of interest](tutorial-burden-test#select-regions)<br>
@@ -14,7 +13,6 @@
 [4. Fill information job](tutorial-burden-test#fill-information-job)<br>
 [5. Press *Launch job* button](tutorial-burden-test#press-launch-job-button)<br>
 
-<br>
 #### OUTPUT 
 - [Input parameters](tutorial-burden-test#input-parameters)
 - [Output files](tutorial-burden-test#output-files)
