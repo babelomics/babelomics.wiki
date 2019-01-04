@@ -22,7 +22,6 @@
 
 ***
 
-<br><br><br>
 ### INPUT 
 #####Input data
 * *Input data* should be a  zip file contains the *PED* and *VCF*  files. See data types [here](Data Types).
@@ -35,7 +34,6 @@
 
  
 
-<br>
 ### STEPS
 #####Select your data 
 First step is to select your data to analyze.
@@ -65,7 +63,6 @@ First step is to select your data to analyze.
 Press launch button and wait until the results is finished. A normal job may last approximately few minutes but the time may vary depending on the size of data. See the state of your job by clicking the jobs button in the top right at the panel menu. A box will appear at the right of the web browser with all your jobs. When the analysis is finished, you will see the label "Ready". Then, click on it and you will be redirected to the results page.
 [[images/snow/input/launch.png]]
 
-<br>
 ### OUTPUT 
 #### Input parameters 
 In this section you will find a reminder of the parameters or settings you have used to run the analysis.
@@ -80,7 +77,6 @@ In this section you will find a reminder of the parameters or settings you have 
 
 
 
-<br>
 
 ***
 |Go back to the [Genomics](genomics) page|
